@@ -1,0 +1,1806 @@
+{
+   "description" : "RTE Analyzer configuration file",
+   "version" : "1.12.0",
+   "BswOsApplication" : "SystemApplication_OsCore0",
+   "COMDirectory" : "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/Com/Implementation",
+   "DataConsistencyAPIGroupList" : [
+      {
+         "CanBeNested" : "0",
+         "HandleIndex" : "-1",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "DisableAllInterrupts",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "0",
+         "LocksSameCore" : "1",
+         "ProhibitedAPIFunctions" : [
+            "^(Wait|Set)Event",
+            "^(Activate|Chain|Terminate)Task",
+            "^Suspend(All|OS)Interrupts",
+            "^GetResource",
+            "^osDisable.",
+            "^Schedule"
+         ],
+         "Type" : "INTERRUPT",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "EnableAllInterrupts",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      },
+      {
+         "CanBeNested" : "0",
+         "HandleIndex" : "-1",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osDisableGlobalAM",
+               "RequiresTrustedContext" : "0"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osDisableGlobalKM",
+               "RequiresTrustedContext" : "1"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osDisableGlobalUM",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "0",
+         "LocksSameCore" : "1",
+         "ProhibitedAPIFunctions" : [
+            "^(Wait|Set)Event",
+            "^(Activate|Chain|Terminate)Task",
+            "^DisableAllInterrupts",
+            "^GetResource",
+            "^osDisable.",
+            "^Schedule"
+         ],
+         "Type" : "INTERRUPT",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osEnableGlobalAM",
+               "RequiresTrustedContext" : "0"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osEnableGlobalKM",
+               "RequiresTrustedContext" : "1"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osEnableGlobalUM",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      },
+      {
+         "CanBeNested" : "0",
+         "HandleIndex" : "-1",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osDisableLevelAM",
+               "RequiresTrustedContext" : "0"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osDisableLevelKM",
+               "RequiresTrustedContext" : "1"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osDisableLevelUM",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "0",
+         "LocksSameCore" : "1",
+         "ProhibitedAPIFunctions" : [
+            "^(Wait|Set)Event",
+            "^(Activate|Chain|Terminate)Task",
+            "^DisableAllInterrupts",
+            "^GetResource",
+            "^osDisable.",
+            "^Schedule"
+         ],
+         "Type" : "INTERRUPT",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osEnableLevelAM",
+               "RequiresTrustedContext" : "0"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osEnableLevelKM",
+               "RequiresTrustedContext" : "1"
+            },
+            {
+               "CanBeUsedInISRContext" : "0",
+               "Name" : "osEnableLevelUM",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      },
+      {
+         "CanBeNested" : "1",
+         "HandleIndex" : "-1",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "SuspendAllInterrupts",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "0",
+         "LocksSameCore" : "1",
+         "ProhibitedAPIFunctions" : [
+            "^(Wait|Set)Event",
+            "^(Activate|Chain|Terminate)Task",
+            "^DisableAllInterrupts",
+            "^GetResource",
+            "^osDisable.",
+            "^Schedule"
+         ],
+         "Type" : "INTERRUPT",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "ResumeAllInterrupts",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      },
+      {
+         "CanBeNested" : "1",
+         "HandleIndex" : "-1",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "SuspendOSInterrupts",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "0",
+         "LocksSameCore" : "1",
+         "ProhibitedAPIFunctions" : [
+            "^(Wait|Set)Event",
+            "^(Activate|Chain|Terminate)Task",
+            "^DisableAllInterrupts",
+            "^GetResource",
+            "^osDisable.",
+            "^Schedule"
+         ],
+         "Type" : "INTERRUPT",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "ResumeOSInterrupts",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      },
+      {
+         "CanBeNested" : "0",
+         "HandleIndex" : "0",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "GetResource",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "0",
+         "LocksSameCore" : "1",
+         "ProhibitedAPIFunctions" : [
+            "^WaitEvent",
+            "^(Chain|Terminate)Task",
+            "^Schedule"
+         ],
+         "Type" : "RESOURCE",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "ReleaseResource",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      },
+      {
+         "CanBeNested" : "0",
+         "HandleIndex" : "0",
+         "LockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "GetSpinlock",
+               "RequiresTrustedContext" : "0"
+            }
+         ],
+         "LocksOtherCores" : "1",
+         "LocksSameCore" : "0",
+         "ProhibitedAPIFunctions" : [
+            "^(Wait|Set)Event",
+            "^(Activate|Chain|Terminate)Task",
+            "^Schedule"
+         ],
+         "Type" : "SPINLOCK",
+         "UnlockAPIList" : [
+            {
+               "CanBeUsedInISRContext" : "1",
+               "Name" : "ReleaseSpinlock",
+               "RequiresTrustedContext" : "0"
+            }
+         ]
+      }
+   ],
+   "ISRList" : [
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_GetMirror.*",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_SetMirror.*",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_NvMNotifyJobFinished.*",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_NvMNotifyInitBlock.*",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbk_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTAck_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTErr_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTxTOut_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTOut_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkRxTOut_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkInv_SG_G_DbgForce_oEMB_Dbg_oCAN00_f524cebe_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbk_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTAck_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTErr_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTxTOut_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTOut_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkRxTOut_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkInv_SG_G_DbgTemp_oEMB_Dbg_oCAN00_99ab2699_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbk_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTAck_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTErr_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTxTOut_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTOut_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkRxTOut_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkInv_SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00_61288340_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbk_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTAck_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTErr_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTxTOut_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTOut_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkRxTOut_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkInv_SG_G_TempSns_oEMB_CondFault_oCAN00_770c82aa_Tx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbk_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTAck_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTErr_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTxTOut_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkTOut_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkRxTOut_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      },
+      {
+         "ExecutedOnTaskLevel" : "1",
+         "NamePattern" : "Rte_COMCbkInv_SG_G_TstCmd_oTST_MotorCmd_oCAN00_3da5d58c_Rx",
+         "OsApplication" : "SystemApplication_OsCore0"
+      }
+   ],
+   "InitFunctionNamePatternList" : [
+      "Rte_InitMemory",
+      "SchM_Init",
+      "Rte_Start",
+      "Rte_StartTiming",
+      "E2EXf_Init",
+      "Rte_SetMirror_",
+      "SomeIpXf_InitMemory",
+      "SchM_Start",
+      "SchM_StartTiming"
+   ],
+   "InlineFunctionNamePatternList" : [
+      "Rte_QAddElement.*",
+      "Rte_QUnqueueElement.*",
+      "Rte_MemCmp.*",
+      "Rte_DecDisableFlags.*",
+      "Rte_IncDisableFlags.*",
+      "^E2EXf_.*",
+      "TSC_Inline.*",
+      "Rte_IocReceive_Rte_M.*",
+      "Rte_IocPeek_Rte_M.*",
+      "Rte_IocSend_Rte_M.*",
+      "^Rte_IWrite_.*$",
+      "^Rte_IRead_.*$",
+      "^ComXf_Copy.*$",
+      "^DiagXf_Copy.*$",
+      "^SomeIpXf_Copy.*$",
+      "^SomeIpXf_GetIndex.*$",
+      "^SomeIpXf_ReadLength.*$"
+   ],
+   "MemCpyFunctionNamePatternList" : [
+      "^llvm.memcpy",
+      "^memcpy",
+      "^Rte_MemCpy.*",
+      "^Rte_PartialMemCpy",
+      "^SomeIpXf_MemCpy.*",
+      "^VStdMemCpy_Func",
+      "^CanTSyn_MemCpy",
+      "^CanTp_Util_MemCpy",
+      "^IpBase_Copy"
+   ],
+   "MemSetFunctionNamePatternList" : [
+      "^.*memset",
+      "^.*MemSet",
+      "^Rte_MemClr"
+   ],
+   "MemmapSectionNamePatternList" : [
+      "(RTE)_(START|STOP)_SEC_(.*)",
+      "(E2EXF|COMXF|DIAGXF|SOMEIPXF)_(START|STOP)_SEC_(.*)"
+   ],
+   "NonReentrantFunctionList" : [
+      {
+         "HandleIndex" : "0",
+         "NamePatternList" : [
+            "Com_SendSignal",
+            "Com_InvalidateSignal",
+            "Com_UpdateShadowSignal",
+            "Com_InvalidateSignalGroup"
+         ],
+         "NoConcurrentCallsOnDifferentCores" : "0",
+         "NoConcurrentCallsOnSameCore" : "1"
+      },
+      {
+         "HandleIndex" : "0",
+         "NamePatternList" : [
+            "Com_ReceiveShadowSignal",
+            "^Com_ReceiveSignalGroup"
+         ],
+         "NoConcurrentCallsOnDifferentCores" : "0",
+         "NoConcurrentCallsOnSameCore" : "1"
+      },
+      {
+         "HandleIndex" : "0",
+         "NamePatternList" : [
+            "LdCom_TriggerTransmit"
+         ],
+         "NoConcurrentCallsOnDifferentCores" : "0",
+         "NoConcurrentCallsOnSameCore" : "1"
+      },
+      {
+         "HandleIndex" : "-1",
+         "NamePatternList" : [
+            "^IocSend_(.+)(_[:digit:]+)?",
+            "^IocWrite_(.+)(_[:digit:]+)?",
+            "^IocReceive_(.+)",
+            "^IocRead_(.+)"
+         ],
+         "NoConcurrentCallsOnDifferentCores" : "1",
+         "NoConcurrentCallsOnSameCore" : "1"
+      }
+   ],
+   "NotReportedConcurrentAccessList" : [
+      {
+         "Justification" : "Accesses to the server queue are synchronized with SetEvent and WaitEvent",
+         "NamePattern" : "Rte_CS_ServerQueue_.*",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "Accesses to the client queue are synchronized with SetEvent and WaitEvent",
+         "NamePattern" : "Rte_CS_ClientQueue_.*",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "Accesses to the client queue are synchronized with SetEvent and WaitEvent",
+         "NamePattern" : "Rte_CS_ClientQueue2_.*",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "Only error in runnable stubs. Will be fixed with ESCAN00085617",
+         "NamePattern" : ".*_FctPtr",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "LDCOM TP API Buffers are protected with a separate busy flag",
+         "NamePattern" : "^Rte_LdComTp_.*",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "Indices are only modified in the TP Callbacks",
+         "NamePattern" : "^Rte_.*LdComTpIndices.*",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "Accesses to the waiting task list are synchronized with SetEvent and WaitEvent",
+         "NamePattern" : "Rte_CS_WaitingTaskList_.*",
+         "Type" : "VARIABLE"
+      },
+      {
+         "Justification" : "Concurrent access is prevented by idle flags and sequence",
+         "NamePattern" : "^Ioc(Read|Write)_Rte_CS_OutParams_",
+         "Type" : "FUNCTION"
+      }
+   ],
+   "NvMBswOsApplication" : "SystemApplication_OsCore0",
+   "OsAPIFunctions" : [
+      "^os.",
+      "^Com_.",
+      "^LdCom_.",
+      "^(Get|Wait|Clear|Set)Event$",
+      "^(Disable|Enable|Suspend|Resume)AllInterrupts$",
+      "^(Suspend|Resume)OSInterrupts$",
+      "^(Activate|Terminate|Chain)Task$",
+      "^(SetRel|Cancel)Alarm$",
+      "^Get(Core|Task)ID$",
+      "^(Get|Release)(Resource|Spinlock)$",
+      "^Schedule$"
+   ],
+   "OsApplicationList" : [
+      {
+         "CoreId" : "1",
+         "IsPrivileged" : "1",
+         "IsTrusted" : "1",
+         "OsApplicationName" : "OsApplication_OsCore1",
+         "SafetyLevel" : "5"
+      },
+      {
+         "CoreId" : "0",
+         "IsPrivileged" : "1",
+         "IsTrusted" : "1",
+         "OsApplicationName" : "SystemApplication_OsCore0",
+         "SafetyLevel" : "5"
+      }
+   ],
+   "PlatformSettings" : {
+      "MaxAtomicMemoryAccess" : "4"
+   },
+   "SIPDirectories" : [
+      "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/"
+   ],
+   "SourceFileList" : [
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TestControl"
+         ],
+         "SourceFile" : "Source/TestControl.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Rte"
+         ],
+         "SourceFile" : "../Rte.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Rte_OsApplication_OsCore1"
+         ],
+         "SourceFile" : "../Rte_OsApplication_OsCore1.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Rte_SystemApplication_OsCore0"
+         ],
+         "SourceFile" : "../Rte_SystemApplication_OsCore0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Adc"
+         ],
+         "SourceFile" : "Source/Adc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Adc"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Adc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/BswM"
+         ],
+         "SourceFile" : "Source/BswM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_BswM"
+         ],
+         "SourceFile" : "Source/TSC_SchM_BswM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Can"
+         ],
+         "SourceFile" : "Source/Can.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Can"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Can.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/CanIf"
+         ],
+         "SourceFile" : "Source/CanIf.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_CanIf"
+         ],
+         "SourceFile" : "Source/TSC_SchM_CanIf.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/CanNm"
+         ],
+         "SourceFile" : "Source/CanNm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_CanNm"
+         ],
+         "SourceFile" : "Source/TSC_SchM_CanNm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/CanSM"
+         ],
+         "SourceFile" : "Source/CanSM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_CanSM"
+         ],
+         "SourceFile" : "Source/TSC_SchM_CanSM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/CanTp"
+         ],
+         "SourceFile" : "Source/CanTp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_CanTp"
+         ],
+         "SourceFile" : "Source/TSC_SchM_CanTp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Com"
+         ],
+         "SourceFile" : "Source/Com.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Com"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Com.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/ComM"
+         ],
+         "SourceFile" : "Source/ComM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_ComM"
+         ],
+         "SourceFile" : "Source/TSC_SchM_ComM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/ComXf"
+         ],
+         "SourceFile" : "Source/ComXf.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_ComXf"
+         ],
+         "SourceFile" : "Source/TSC_SchM_ComXf.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Crc"
+         ],
+         "SourceFile" : "Source/Crc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Crc"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Crc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Dcm"
+         ],
+         "SourceFile" : "Source/Dcm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Dcm"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Dcm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Dem"
+         ],
+         "SourceFile" : "Source/Dem.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Dem"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Dem.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Det"
+         ],
+         "SourceFile" : "Source/Det.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Det"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Det.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Dio"
+         ],
+         "SourceFile" : "Source/Dio.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Dio"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Dio.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Dma"
+         ],
+         "SourceFile" : "Source/Dma.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Dma"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Dma.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Dsadc"
+         ],
+         "SourceFile" : "Source/Dsadc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Dsadc"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Dsadc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/E2EXf"
+         ],
+         "SourceFile" : "Source/E2EXf.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_E2EXf"
+         ],
+         "SourceFile" : "Source/TSC_SchM_E2EXf.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/EcuM"
+         ],
+         "SourceFile" : "Source/EcuM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_EcuM"
+         ],
+         "SourceFile" : "Source/TSC_SchM_EcuM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Fee"
+         ],
+         "SourceFile" : "Source/Fee.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Fee"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Fee.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Fls_17_Dmu"
+         ],
+         "SourceFile" : "Source/Fls_17_Dmu.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Fls_17_Dmu"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Fls_17_Dmu.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Irq"
+         ],
+         "SourceFile" : "Source/Irq.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Irq"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Irq.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/McalLib"
+         ],
+         "SourceFile" : "Source/McalLib.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_McalLib"
+         ],
+         "SourceFile" : "Source/TSC_SchM_McalLib.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Mcu"
+         ],
+         "SourceFile" : "Source/Mcu.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Mcu"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Mcu.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Nm"
+         ],
+         "SourceFile" : "Source/Nm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Nm"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Nm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/NvM"
+         ],
+         "SourceFile" : "Source/NvM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_NvM"
+         ],
+         "SourceFile" : "Source/TSC_SchM_NvM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/PduR"
+         ],
+         "SourceFile" : "Source/PduR.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_PduR"
+         ],
+         "SourceFile" : "Source/TSC_SchM_PduR.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Port"
+         ],
+         "SourceFile" : "Source/Port.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Port"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Port.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Pwm_17_GtmCcu6"
+         ],
+         "SourceFile" : "Source/Pwm_17_GtmCcu6.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Pwm_17_GtmCcu6"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Pwm_17_GtmCcu6.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Sbc_30_Tlf35584"
+         ],
+         "SourceFile" : "Source/Sbc_30_Tlf35584.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Sbc_30_Tlf35584"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Sbc_30_Tlf35584.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Spi"
+         ],
+         "SourceFile" : "Source/Spi.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Spi"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Spi.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Uart"
+         ],
+         "SourceFile" : "Source/Uart.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Uart"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Uart.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/WdgM"
+         ],
+         "SourceFile" : "Source/WdgM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_WdgM"
+         ],
+         "SourceFile" : "Source/TSC_SchM_WdgM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Wdg_17_Scu"
+         ],
+         "SourceFile" : "Source/Wdg_17_Scu.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Wdg_17_Scu"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Wdg_17_Scu.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Xcp"
+         ],
+         "SourceFile" : "Source/Xcp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_SchM_Xcp"
+         ],
+         "SourceFile" : "Source/TSC_SchM_Xcp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_Det"
+         ],
+         "SourceFile" : "Source/TSC_Det.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Os_OsCore0_swc"
+         ],
+         "SourceFile" : "Source/Os_OsCore0_swc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_Os_OsCore0_swc"
+         ],
+         "SourceFile" : "Source/TSC_Os_OsCore0_swc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/StartApp"
+         ],
+         "SourceFile" : "Source/StartApp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_StartApp"
+         ],
+         "SourceFile" : "Source/TSC_StartApp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_ComM"
+         ],
+         "SourceFile" : "Source/TSC_ComM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_EcuM"
+         ],
+         "SourceFile" : "Source/TSC_EcuM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/MotorControll"
+         ],
+         "SourceFile" : "Source/MotorControll.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_MotorControll"
+         ],
+         "SourceFile" : "Source/TSC_MotorControll.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/MotorCdd"
+         ],
+         "SourceFile" : "Source/MotorCdd.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_MotorCdd"
+         ],
+         "SourceFile" : "Source/TSC_MotorCdd.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_NvM"
+         ],
+         "SourceFile" : "Source/TSC_NvM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/Os_OsCore1_swc"
+         ],
+         "SourceFile" : "Source/Os_OsCore1_swc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_Os_OsCore1_swc"
+         ],
+         "SourceFile" : "Source/TSC_Os_OsCore1_swc.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/DemMaster_0"
+         ],
+         "SourceFile" : "Source/DemMaster_0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_DemMaster_0"
+         ],
+         "SourceFile" : "Source/TSC_DemMaster_0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/DemSatellite_0"
+         ],
+         "SourceFile" : "Source/DemSatellite_0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_DemSatellite_0"
+         ],
+         "SourceFile" : "Source/TSC_DemSatellite_0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_Dcm"
+         ],
+         "SourceFile" : "Source/TSC_Dcm.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/DigApp"
+         ],
+         "SourceFile" : "Source/DigApp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_DigApp"
+         ],
+         "SourceFile" : "Source/TSC_DigApp.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/WdgM_SystemApplication_OsCore0"
+         ],
+         "SourceFile" : "Source/WdgM_SystemApplication_OsCore0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_WdgM_SystemApplication_OsCore0"
+         ],
+         "SourceFile" : "Source/TSC_WdgM_SystemApplication_OsCore0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/PowerMgr"
+         ],
+         "SourceFile" : "Source/PowerMgr.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_PowerMgr"
+         ],
+         "SourceFile" : "Source/TSC_PowerMgr.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_BswM"
+         ],
+         "SourceFile" : "Source/TSC_BswM.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/IoHwAb_core0"
+         ],
+         "SourceFile" : "Source/IoHwAb_core0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_IoHwAb_core0"
+         ],
+         "SourceFile" : "Source/TSC_IoHwAb_core0.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/MosTempSnsr"
+         ],
+         "SourceFile" : "Source/MosTempSnsr.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_MosTempSnsr"
+         ],
+         "SourceFile" : "Source/TSC_MosTempSnsr.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/EmbCanTx"
+         ],
+         "SourceFile" : "Source/EmbCanTx.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_EmbCanTx"
+         ],
+         "SourceFile" : "Source/TSC_EmbCanTx.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/PressureSensor"
+         ],
+         "SourceFile" : "Source/PressureSensor.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_PressureSensor"
+         ],
+         "SourceFile" : "Source/TSC_PressureSensor.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/IoHwAb_core1"
+         ],
+         "SourceFile" : "Source/IoHwAb_core1.c"
+      },
+      {
+         "IncludeDirectoryList" : [
+            "F:/workFiles/TC367/TC367/CBD2200508_D00/CBD2200508_D00/Components/RteAnalyzer/Generator/include",
+            "Source",
+            "..",
+            "../Components",
+            "../Components/TSC_IoHwAb_core1"
+         ],
+         "SourceFile" : "Source/TSC_IoHwAb_core1.c"
+      }
+   ],
+   "TaskList" : [
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "0",
+         "Priority" : "20",
+         "TaskName" : "Appl_Task_5ms"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "0",
+         "Priority" : "30",
+         "TaskName" : "BSW_Task_10ms"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "0",
+         "Priority" : "40",
+         "TaskName" : "BSW_Task_5ms"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "1",
+         "Priority" : "2",
+         "TaskName" : "BrsMainBackgroundTask"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "1",
+         "Priority" : "39",
+         "TaskName" : "BrsMainTask"
+      },
+      {
+         "OsApplication" : "OsApplication_OsCore1",
+         "Preemptive" : "0",
+         "Priority" : "20",
+         "TaskName" : "BswCore1Task"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "0",
+         "Priority" : "45",
+         "TaskName" : "Default_Appl_Init_Task"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "1",
+         "Priority" : "50",
+         "TaskName" : "Default_Init_Task"
+      },
+      {
+         "OsApplication" : "OsApplication_OsCore1",
+         "Preemptive" : "1",
+         "Priority" : "50",
+         "TaskName" : "Default_Init_Task_Core1"
+      },
+      {
+         "OsApplication" : "OsApplication_OsCore1",
+         "Preemptive" : "1",
+         "Priority" : "49",
+         "TaskName" : "Default_Init_Task_Core1_Trusted"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "0",
+         "Priority" : "49",
+         "TaskName" : "Default_Init_Task_Trusted"
+      },
+      {
+         "OsApplication" : "OsApplication_OsCore1",
+         "Preemptive" : "1",
+         "Priority" : "0",
+         "TaskName" : "Default_MotorInitTask"
+      },
+      {
+         "OsApplication" : "SystemApplication_OsCore0",
+         "Preemptive" : "1",
+         "Priority" : "4294967295",
+         "TaskName" : "IdleTask_OsCore0"
+      },
+      {
+         "OsApplication" : "OsApplication_OsCore1",
+         "Preemptive" : "1",
+         "Priority" : "4294967295",
+         "TaskName" : "IdleTask_OsCore_1"
+      },
+      {
+         "OsApplication" : "OsApplication_OsCore1",
+         "Preemptive" : "1",
+         "Priority" : "100",
+         "TaskName" : "MotorTask"
+      }
+   ],
+   "TemplateDataBaseDirectory" : "F:\\workFiles\\TC367\\TC367\\CBD2200508_D00\\CBD2200508_D00\\Components\\Rte\\Generator"
+}

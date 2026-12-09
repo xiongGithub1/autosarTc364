@@ -1,0 +1,260 @@
+﻿==== 19 ====
+TLF35584
+General Product Characteristics  
+Data Sheet 19 Rev. 2.0, 2017-03-16
+ 
+4 General Product Characteristics
+4.1 Absolute Maximum Ratings
+Table 1 Absolute Maximum Ratings 1)
+Tj = -40掳C to +150掳C, all voltages with respect to ground, positive current flowing into pin
+(unless otherwise specified)
+Parameter Symbol Values Unit Note / 
+Test Condition
+Number
+Min. Typ. Max.
+Voltages
+Boost driver ground VBSG -0.3 鈥?0.3 V 鈥?P_4.1.1
+Input standby LDO VVST -0.3 鈥?40 V 2) 3) P_4.1.2
+Input voltage pin 1 (pre 
+regulator)
+VVS1 -0.3 鈥?40 V 2) 3) P_4.1.3
+Input voltage pin 2 (pre 
+regulator)
+VVS2 -0.3 鈥?40 V 2) 3)
+PG-LQFP-64 only
+P_4.1.4
+External step up power stage, 
+gate
+VDRG -0.3 鈥?40 V 2) 3) P_4.1.5
+External power stage, sense 
+resistor high
+VRSH -0.3 鈥?40 V 2) 3) P_4.1.6
+External power stage, sense 
+resistor low
+VRSL -0.3 鈥?6.0 V 鈥?P_4.1.7
+Enable VENA -0.3 鈥?40 V 2) 3) P_4.1.8
+Enable IENA -5 鈥?鈥?mA 4) P_4.1.9
+Wake/Inhibit VWAK -0.3 鈥?40 V 2) 3) P_4.1.10
+Wake/Inhibit IWAK -5 鈥?鈥?mA 4) P_4.1.11
+Reset output VROT -0.3 鈥?6.0 V 鈥?P_4.1.12
+SPI: Chip select CS VSCS -0.3 鈥?6.0 V 鈥?P_4.1.13
+SPI: Clock CLK VSCL -0.3 鈥?6.0 V 鈥?P_4.1.14
+SPI: Data_In DI VSDI -0.3 鈥?6.0 V 鈥?P_4.1.15
+SPI: Data_Out DO VSDO -0.3 鈥?6.0 V 鈥?P_4.1.16
+Interrupt VINT -0.3 鈥?6.0 V 鈥?P_4.1.17
+Window watchdog trigger VWDI -0.3 鈥?6.0 V 鈥?P_4.1.18
+Error pin VERR -0.3 鈥?6.0 V 鈥?P_4.1.19
+Safe state 1 VSS1 -0.3 鈥?6.0 V 鈥?P_4.1.20
+Safe state 2 VSS2 -0.3 鈥?6.0 V 鈥?P_4.1.21
+Output voltage reference VQVR -0.3 鈥?6.0 V 鈥?P_4.1.22
+Output tracker 2 VQT2 -0.3 鈥?40 V 鈥?P_4.1.23
+Sense Pin for tracker 2 VSQT2 -0.3 鈥?40 V PG-LQFP-64 only P_4.1.24
+Output tracker 1 VQT1 -0.3 鈥?40 V 鈥?P_4.1.25
+
+==== 26 ====
+TLF35584
+Wake Function  
+Data Sheet 26 Rev. 2.0, 2017-03-16
+ 
+5 Wake Function
+5.1 Introduction
+The TLF35584 is automatically turned on when connec ted to a battery (Power-On-Reset POR) and moves into
+INIT-state, where the device will be configured. After successful configuration, the device will be sent to NORMAL
+state via SPI command. From NORMAL or WAKE state, the device can be sent to a low power state (SLEEP or
+STANDBY) via SPI commands. The WAK and ENA signal are external triggers to leave the low power states (or
+the FAILSAFE state).
+Wake (pin WAK - level triggered) / Enable (pin ENA - edge triggered)
+The WAK and ENA input pins are battery voltage level capable. A signal, with a voltage higher than VWAK,hi applied
+at pin WAK for tWAK,min represents a valid Wake-Signal. A positive going edge at pin ENA with a rise time tENA,rise
+represents a valid Wake-Signal as well. 
+A valid Wake-Signal will brin g the device from STANDBY to INIT st ate, from SLEEP to WAKE state or from
+FAILSAFE to INIT state.
+A low signal V WAK,lo at pin WAK as well as a negative going edge at pin ENA will have no  impact on the state
+machine and will not initiate a transition between states.
+In case a valid Wake-Signal is detected during the transition phase from NORMAL to SLEEP state, the device will
+initiate a transition to WAKE state and generate an interrupt.
+In case a valid Wake-Signal is detected during the transition phase from NORMAL to STANDBY state, the device
+will initiate a transition to INIT state and a Reset (ROT) will be generated.
+Before sending a SPI transition command, pin ENA doesn鈥檛 have to be brought below VENA,thrlo. Even if pin ENA is
+high (above VENA,thrhi), the SPI transition command will still send the device into SLEEP or STANDBY state.
+For further details please refer to Chapter 11 State Machine.
+Figure 4 Principle of the enable function
+ENA
+WAK
+鈮?1 State 
+Machine
+
+==== 27 ====
+TLF35584
+Wake Function  
+Data Sheet 27 Rev. 2.0, 2017-03-16
+ 
+5.2 Electrical Characteristics Enable Signal
+Figure 5 Valid enable signal
+Table 5 Electrical Characteristics: Enable signal
+VVS =6.0 V to 40 V, Tj = -40掳C to +150掳C, all voltages with respect to ground, positive current flowing into pin
+(unless otherwise specified)
+Parameter Symbol Values Unit Note / 
+Test Condition
+Number
+Min. Typ. Max.
+Enable EN
+Enable upper threshold VENA,thrhi 鈥?鈥?2.00 V VENAincreasing P_5.2.1
+Enable lower threshold VENA,thrlo 0.8 鈥?鈥?V VENA decreasing P_5.2.2
+Enable threshold hysteresis VENA,hyst 鈥?400 鈥?mV - P_5.2.3
+Enable signal, rise time tENA,rise 鈥撯€? 0 碌 s 鈥?P_5.2.4
+Enable signal, minimum high 
+time
+tENA,high 20 鈥?鈥?碌s 鈥?P_5.2.5
+Enable high input current IENA,hi 鈥?1 1 碌 A VENA = 16 V P_5.2.6
+Enable low input current IENA,lo 鈥? . 1 2碌 A VENA = 0.5 V P_5.2.7
+t
+V
+VS
+VENA,thrhi
+tENA,rise
+VENA,thrlo
+
+==== 28 ====
+TLF35584
+Wake Function  
+Data Sheet 28 Rev. 2.0, 2017-03-16
+ 
+5.3 Electrical Charact eristics Wake Signal
+Figure 6 Valid wake signal
+Table 6 Electrical Characteristics: Wake signal
+VVS =6.0 V to 40 V, Tj = -40掳C to +150掳C, all voltages with respect to ground, positive current flowing into pin
+(unless otherwise specified)
+Parameter Symbol Values Unit Note / 
+Test Condition
+Number
+Min. Typ. Max.
+Wake/Inhibit
+Wake upper threshold VWAK,hi 鈥?鈥?2.00 V VWAK increasing P_5.3.1
+Wake lower threshold VWAK,lo 0.8 鈥?鈥?V VWAK decreasing P_5.3.2
+Wake signal hysteresis VWAK,hyst 鈥?400 鈥?mV 鈥?P_5.3.3
+Wake signal, minimum length tWAK,min 40 鈥?鈥?碌s 鈥?P_5.3.4
+Wake high input current IWAK,hi 鈥?1 1 碌 A VWAK = 5.0V P_5.3.5
+Wake low input current IWAK,lo 鈥? . 1 2碌 A VWAK = 0.5V P_5.3.6
+t
+V
+VWAK,hi
+VWAK,lo
+tWAK,min
+t
+V
+VWAK,hi
+VWAK,lo
+tWAK,min
+
+==== 29 ====
+TLF35584
+Wake Function  
+Data Sheet 29 Rev. 2.0, 2017-03-16
+ 
+5.4 Typical Performance Characteristics
+Enable Input Threshold Voltage VENA,th versus
+Junction Temperature Tj 
+Wake Input Threshold Voltage VWAK,th versus
+Junction Temperature Tj 
+鈭?0 0 50 100 1500.8
+1
+1.2
+1.4
+1.6
+1.8
+2
+Tj [掳C]
+VENA,th [V]
+ 
+ 
+VENA increasing (upper threshold)
+VENA decreasing (lower threshold)
+鈭?0 0 50 100 1500.8
+1
+1.2
+1.4
+1.6
+1.8
+2
+Tj [掳C]
+VWAK,th [V]
+ 
+ 
+VWAK increasing (upper threshold)
+VWAK decreasing (lower threshold)
+
+==== 110 ====
+TLF35584
+State Machine  
+Data Sheet 110 Rev. 2.0, 2017-03-16
+ 
+11.3.4.2 STANDBY -> INIT state
+Prerequisites:
+鈥 o n e
+Triggering Events:
+鈥?Valid ENA (edge) or WAK (level) signal.
+鈥?Wake-up timer expired, if enabled
+Exceptions:
+鈥 o n e
+Timing Diagram
+Figure 38 Transition from STANDBY to INIT state
+鈥?All pre regulators and all post regu lators are switched on according to the power sequencing, except the 
+LDO_Stby is kept ON or OFF according to its configuration (simplified in figure above).
+鈥?The power on reset delay time is started as so on as the latest of the 碌C related regulators VQUC or VVCI (if 
+enabled) crosses the related under voltage reset threshold VRT,xxx,low on the way up.
+鈥?After the power on reset delay time has expired the reset (ROT) is set to HIGH.
+鈥?The safe signals SS1 and SS2 will stay LO W in STANDBY state and in INIT state.
+ROT
+SS1
+SS2
+t
+NORMALTransitionSTANDBY
+VQUC  and VVCI
+VRT,xxx,low
+INIT
+ENA
+WAK
+tENA,rise
+tWAK,min
+tRD
+
+==== 117 ====
+TLF35584
+State Machine  
+Data Sheet 117 Rev. 2.0, 2017-03-16
+ 
+11.3.8 FAILSAFE -> INIT state
+Prerequisites:
+鈥?FAILSAFE timer has expired.
+Triggering Events:
+鈥?Self triggered transition afte r the prerequisite is fulfilled.
+鈥?Valid ENA (edge) or WAK (level) signal (only needed if exception true)
+Exceptions:
+鈥?In case the FAILSAFE is entered three times in a row with the same failure the self-triggered transition is 
+blocked.
+Timing Diagram
+Figure 41 Transition from FAILSAFE to INIT state
+鈥?The device transition from FAILSAFE state to INIT state happens earliest after the minimum FAILSAFE time 
+tFAILSAFE,min, which is 20 ms for all failures except a thermal shutdown. In case of a thermal shutdown the 
+minimum FAILSAFE time tFAILSAFE,min is 1s. A command to transition before the minimum FAILSAFE time 
+tFAILSAFE,min has expired, will not be executed.
+鈥?After entering INIT state the voltage regulators will ramp up according to the power sequencing.
+ROT
+SLEEP
+VQUC, VVCI and VQST (if enabled)
+VRT,xxx,low
+INIT
+SS1
+SS2
+t
+tRD
+FAILSAFE
+Timer 
+expired
+ENA
+WAK
+tENA,rise
+tWAK,min
+tFAILSAFE,min
+

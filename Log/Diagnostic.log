@@ -1,530 +1,530 @@
-﻿[16:53:44] Info   ----> Process of diagnostic specification
-[16:53:44] Info   DDM-Version: 21.2.1 (Release)
-[16:53:44] Info   Importing CDD file E:\workFiles\TC367\TC367\workspace\last364\Config_Vector\MyEcu.cdd, ECU: MyEcu, variant: CommonDiagnostics
-[16:53:44] Warn   Migrate DIDs: DID "Example: WriteOnlyDID", 0x0004 and DID Diagnostic Instance "qpath:/Demo_FlexrayOnly/Stored_Data/Example_WriteOnlyDID" have different identifier: 0x4 <> 0x3
-[16:53:44] Warn   Migrate DIDs:  Use identifier of Diagnostic Instance 0x3
-[16:53:44] Warn   Migrate DIDs: DID "Example: WriteOnlyDID", 0x0004 and DID Diagnostic Instance "qpath:/Demo_Without_2A_UUDT/Stored_Data/Example_WriteOnlyDID" have different identifier: 0x4 <> 0x3
-[16:53:44] Warn   Migrate DIDs:  Use identifier of Diagnostic Instance 0x3
-[16:53:44] Warn   Migrate DIDs: DID "Example: IO Control", 0x0003 and DID Diagnostic Instance "qpath:/OBD/IOControl/Example_IO_Control" have different identifier: 0x3 <> 0x10
-[16:53:44] Warn   Migrate DIDs:  Use identifier of Diagnostic Instance 0x10
-[16:53:44] Info   Selecting ECU 'MyEcu'  Variant 'CommonDiagnostics'.
-[16:53:44] Info   Selecting Manufacturer 'Vector'.
-[16:53:44] Info   'Vector' was selected and 'Vector' was detected.
-[16:53:44] Info   Importing Database information.
-[16:53:44] Info   ----> Importing Variants
-[16:53:44] Info   <---- Importing Variants
-[16:53:44] Info   ----> Importing StateGroups
-[16:53:44] Info   Importing StateMachine information.
-[16:53:44] Info   <---- Importing StateGroups
-[16:53:44] Info   ----> Importing Services
-[16:53:44] Info   Importing Service '1001'.
-[16:53:44] Info   Importing Service '1002'.
-[16:53:44] Info   Importing Service '1003'.
-[16:53:44] Info   Importing Service '1101'.
-[16:53:44] Info   Importing Service '14'.
-[16:53:44] Info   Importing Service '1901'.
-[16:53:44] Info   Importing Service '1902'.
-[16:53:44] Info   Importing Service '1903'.
-[16:53:44] Info   Importing Service '1904'.
-[16:53:44] Info   Importing Service '1906'.
-[16:53:44] Info   Importing Service '1907'.
-[16:53:44] Info   Importing Service '1908'.
-[16:53:44] Info   Importing Service '1909'.
-[16:53:44] Info   Importing Service '190A'.
-[16:53:44] Info   Importing Service '190C'.
-[16:53:44] Info   Importing Service '190D'.
-[16:53:44] Info   Importing Service '1914'.
-[16:53:44] Info   Importing Service '220003'.
-[16:53:44] Info   Importing Service '220100'.
-[16:53:44] Info   Importing Service '220101'.
-[16:53:44] Info   Importing Service '22F180'.
-[16:53:44] Info   Importing Service '22F187'.
-[16:53:44] Info   Importing Service '22F189'.
-[16:53:44] Info   Importing Service '22F18C'.
-[16:53:44] Info   Importing Service '22F190'.
-[16:53:44] Info   Importing Service '22F193'.
-[16:53:44] Info   Importing Service '2701'.
-[16:53:44] Info   Importing Service '2702'.
-[16:53:44] Info   Importing Service '2703'.
-[16:53:44] Info   Importing Service '2704'.
-[16:53:44] Info   Importing Service '2800'.
-[16:53:44] Info   Importing Service '2801'.
-[16:53:44] Info   Importing Service '2802'.
-[16:53:44] Info   Importing Service '2803'.
-[16:53:44] Info   Importing Service '2E0100'.
-[16:53:44] Info   Importing Service '2E0101'.
-[16:53:44] Info   Importing Service '2EF180'.
-[16:53:44] Info   Importing Service '2EF187'.
-[16:53:44] Info   Importing Service '2EF189'.
-[16:53:44] Info   Importing Service '2EF18C'.
-[16:53:44] Info   Importing Service '2EF190'.
-[16:53:44] Info   Importing Service '2EF193'.
-[16:53:44] Info   Importing Service '2F000300'.
-[16:53:44] Info   Importing Service '2F000301'.
-[16:53:44] Info   Importing Service '2F000302'.
-[16:53:44] Info   Importing Service '2F000303'.
-[16:53:44] Info   Importing Service '31010100'.
-[16:53:44] Info   Importing Service '31010104'.
-[16:53:44] Info   Importing Service '31020100'.
-[16:53:44] Info   Importing Service '31030100'.
-[16:53:44] Info   Importing Service '31030104'.
-[16:53:44] Info   Importing Service '3E00'.
-[16:53:44] Info   Importing Service '8501'.
-[16:53:44] Info   Importing Service '8502'.
-[16:53:44] Info   <---- Importing Services
-[16:53:44] Info   ----> Importing FaultMemory
-[16:53:44] Info   Importing FaultMemory.
-[16:53:44] Warn   Could not extract DTC format.
-[16:53:45] Info   <---- Importing FaultMemory
-[16:53:45] Info   ----> Importing EnvironmentalConditions
-[16:53:45] Info   <---- Importing EnvironmentalConditions
-[16:53:45] Info   ----> Importing FreezeFrame
-[16:53:45] Info   <---- Importing FreezeFrame
-[16:53:45] Info   ----> Importing DiagSettings
-[16:53:45] Info   Importing DiagSettings
-[16:53:45] Info   <---- Importing DiagSettings
-[16:53:45] Info   ----> Importing DataCompProps
-[16:53:45] Info   <---- Importing DataCompProps
-[16:53:45] Info   <<<<<<<<<<<<< CDD Import finished successfully after 0.391
-[16:53:45] Info   Shaping imported model for diagnostic OEM 'Vector'
-[16:53:45] Info    - Used Diagnostic OEM:  Vector
-[16:53:45] Info    - OBD2-Support   (DCM): true
-[16:53:45] Info    - OBD2-Support   (DEM): true
-[16:53:45] Info    - WWHOBD-Support (DCM): true
-[16:53:45] Info    - Microsar:             true
-[16:53:45] Info    - Meta-Ecuc-Export:     true
-[16:53:45] Info   >>>>>>>>>>>>> SHAPING preparation >>>>>>>>>>>>>
-[16:53:45] Info   <<<<<<<<<<<<< SHAPING ready after 0.015s (15ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> SHAPING started >>>>>>>>>>>>>
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep ServiceSelection >>>>>>>>>>>>>
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep ServiceSelection (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep DataPreparation >>>>>>>>>>>>>
-[16:53:45] Info   * Shape Data Comp Collections
-[16:53:45] Info   * Shape Compu-Methods
-[16:53:45] Info   * Fix Unsigned Boolean
-[16:53:45] Info   * Convert XInt24/XInt64 to Byte-Array
-[16:53:45] Info   * Set Compu-Scale Symbols
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep DataPreparation (completed in 0.016s (16ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep ServiceDefinition >>>>>>>>>>>>>
-[16:53:45] Info   * Looking for duplicated services
-[16:53:45] Info   * Destroying duplicated services 
-[16:53:45] Info     - Service 0x19 - 'FaultMemory_ReadNumber deleted - cause: duplicate
-[16:53:45] Info   At Service 0x85 
-[16:53:45] Info     - Set 'control option record present' to 'false'
-[16:53:45] Info   * Looking for duplicated sub-services
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep ServiceDefinition (completed in 0.016s (16ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep DataDefinition >>>>>>>>>>>>>
-[16:53:45] Info   At Ecu 
-[16:53:45] Info     - Service: '0x2e 0x100 DevelopmentData_Write' shared data components linked to Service: '0x22 0x100 DevelopmentData_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0x101 DataDiagnosticIdentifier_DID_Write' shared data components linked to Service: '0x22 0x101 DataDiagnosticIdentifier_DID_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0xf180 Boot_Software_Write' shared data components linked to Service: '0x22 0xf180 Boot_Software_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0xf187 Spare_Part_Number_Write' shared data components linked to Service: '0x22 0xf187 Spare_Part_Number_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0xf189 EcuIdentification_Write' shared data components linked to Service: '0x22 0xf189 EcuIdentification_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0xf18c SerialNumber_Write' shared data components linked to Service: '0x22 0xf18c SerialNumber_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0xf190 Vehicle_Identification_Write' shared data components linked to Service: '0x22 0xf190 Vehicle_Identification_Read' !!!
-[16:53:45] Info     - Service: '0x2e 0xf193 Hardware_Version_Write' shared data components linked to Service: '0x22 0xf193 Hardware_Version_Read' !!!
-[16:53:45] Info   * Combine Pid Parameters
-[16:53:45] Info   * Building Service Dids
-[16:53:45] Info   * Building Routines
-[16:53:45] Info     - Routine 'SampleRoutineControl' created
-[16:53:45] Info     - Routine 'SampleRoutineControl_StartOnly' created
-[16:53:45] Info   * Shape Routine Parameter Names
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep DataDefinition (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep DataIdentifier >>>>>>>>>>>>>
-[16:53:45] Info   At Did 0xf190 - 'Vehicle_Identification' 
-[16:53:45] Info     - Set DID property 'IsVIN' to 'true'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep DataIdentifier (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep Service >>>>>>>>>>>>>
-[16:53:45] Info   * Building Diagnostic Event Memories
-[16:53:45] Info   * Checking Diagnostic Event Memories (DTC)
-[16:53:45] Info   * Checking Diagnostic Event Memories (EDR)
-[16:53:45] Info   * Checking Diagnostic Event Memories (SSR)
-[16:53:45] Info   At Service 0x10 
-[16:53:45] Info     - Qualifier changed from 'DefaultSession_Start' to 'DiagSessionControl'
-[16:53:45] Info     - Service action qualifier set to 'SessionControl'
-[16:53:45] Info   At Service 0x10 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'StartSession'
-[16:53:45] Info   At Service 0x10 SubService 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'StartSession'
-[16:53:45] Info   At Service 0x10 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'StartSession'
-[16:53:45] Info   At Service 0x10 SubService 0x1 
-[16:53:45] Info     - Qualifier changed from 'DefaultSession_Start' to 'Default'
-[16:53:45] Info   At Service 0x10 SubService 0x2 
-[16:53:45] Info     - Qualifier changed from 'ProgrammingSession_Start' to 'Programming'
-[16:53:45] Info   At Service 0x10 SubService 0x3 
-[16:53:45] Info     - Qualifier changed from 'ExtendedDiagnosticSession_Start' to 'Extended'
-[16:53:45] Info   At Service 0x11 
-[16:53:45] Info     - Qualifier changed from 'Hard_Reset_Reset' to 'EcuReset'
-[16:53:45] Info   At Service 0x11 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'EcuReset'
-[16:53:45] Info   At Service 0x11 SubService 0x1 
-[16:53:45] Info     - Qualifier changed from 'Hard_Reset_Reset' to 'Hard'
-[16:53:45] Info   At Service 0x14 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'
-[16:53:45] Info   At Service 0x14 SubService 
-[16:53:45] Info     - SubService action qualifier set to 'Clear'
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'
-[16:53:45] Info   At Service 0x19 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'ReadDtcInfo'
-[16:53:45] Info   At Service 0x19 SubService 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x4 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x6 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x7 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x8 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x9 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0xa 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0xc 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0xd 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x14 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDtc'
-[16:53:45] Info   At Service 0x19 SubService 0x1 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_ReadNumber' to 'RNODTCBSM'
-[16:53:45] Info   At Service 0x19 SubService 0x2 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'RDTCBSM'
-[16:53:45] Info   At Service 0x19 SubService 0x3 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_snapshot_ID' to 'RDTCSSI'
-[16:53:45] Info   At Service 0x19 SubService 0x4 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_snapshot' to 'RDTCSSBDTC'
-[16:53:45] Info   At Service 0x19 SubService 0x6 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_extended' to 'RDTCEDRBDN'
-[16:53:45] Info   At Service 0x19 SubService 0x7 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Report_nbr_of_DTC_bei_severity' to 'RNODTCBSMR'
-[16:53:45] Info   At Service 0x19 SubService 0x8 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_DTC_by_severity' to 'RDTCBSMR'
-[16:53:45] Info   At Service 0x19 SubService 0x9 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_severity_information' to 'RSIODTC'
-[16:53:45] Info   At Service 0x19 SubService 0xa 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_ReadAllSupported' to 'RSUPDTC'
-[16:53:45] Info   At Service 0x19 SubService 0xc 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_first_confirmed_DTC' to 'RFCDTC'
-[16:53:45] Info   At Service 0x19 SubService 0xd 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_most_recent_test_failed_DTC' to 'RMRTFDTC'
-[16:53:45] Info   At Service 0x19 SubService 0x14 
-[16:53:45] Info     - Qualifier changed from 'FaultMemory_Read_fault_detection_counter' to 'RDTCFDC'
-[16:53:45] Info   At Service 0x22 
-[16:53:45] Info     - Spec changed from '8' to 'Other'(12)
-[16:53:45] Info     - Qualifier changed from 'SampleIoControl_Read' to 'ReadDataById'
-[16:53:45] Info     - Service action qualifier set to 'Read'
-[16:53:45] Info   At Service 0x22 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0x100 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0x101 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0xf180 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0xf187 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0xf189 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0xf18c 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0xf190 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x22 SubService 0xf193 
-[16:53:45] Info     - SubService action qualifier set to 'ReadDid'
-[16:53:45] Info   At Service 0x27 
-[16:53:45] Info     - Qualifier changed from 'SeedLevel1_Request' to 'SecurityAccess'
-[16:53:45] Info     - Service action qualifier set to 'SecurityAccess'
-[16:53:45] Info   At Service 0x27 SubService 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'SendKey'
-[16:53:45] Info   At Service 0x27 SubService 0x4 
-[16:53:45] Info     - SubService action qualifier set to 'SendKey'
-[16:53:45] Info   At Service 0x27 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'GetSeed'
-[16:53:45] Info   At Service 0x27 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'GetSeed'
-[16:53:45] Info   At Service 0x28 
-[16:53:45] Info     - Qualifier changed from 'EnableRxAndEnableTx_Control' to 'CommunicationControl'
-[16:53:45] Info   At Service 0x28 SubService 0x0 
-[16:53:45] Info     - SubService action qualifier set to 'CommCtrl'
-[16:53:45] Info   At Service 0x28 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'CommCtrl'
-[16:53:45] Info   At Service 0x28 SubService 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'CommCtrl'
-[16:53:45] Info   At Service 0x28 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'CommCtrl'
-[16:53:45] Info   At Service 0x28 SubService 0x0 
-[16:53:45] Info     - Qualifier changed from 'EnableRxAndEnableTx_Control' to 'EnableRxAndTx'
-[16:53:45] Info   At Service 0x28 SubService 0x1 
-[16:53:45] Info     - Qualifier changed from 'EnableRxAndDisableTx_Control' to 'EnableRxAndDisableTx'
-[16:53:45] Info   At Service 0x28 SubService 0x2 
-[16:53:45] Info     - Qualifier changed from 'DisableRxAndEnableTx_Control' to 'DisableRxAndEnableTx'
-[16:53:45] Info   At Service 0x28 SubService 0x3 
-[16:53:45] Info     - Qualifier changed from 'DisableRxAndDisableTx_Control' to 'DisableRxAndTx'
-[16:53:45] Info   At Service 0x2e 
-[16:53:45] Info     - Qualifier changed from 'DevelopmentData_Write' to 'WriteDataById'
-[16:53:45] Info     - Service action qualifier set to 'Write'
-[16:53:45] Info   At Service 0x2e SubService 0x100 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0x101 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0xf180 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0xf187 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0xf189 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0xf18c 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0xf190 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2e SubService 0xf193 
-[16:53:45] Info     - SubService action qualifier set to 'WriteDid'
-[16:53:45] Info   At Service 0x2f 
-[16:53:45] Info     - Qualifier changed from 'SampleIoControl_ReturnControl' to 'IoControlById'
-[16:53:45] Info     - Service action qualifier set to 'IoCtrl'
-[16:53:45] Info   At Service 0x2f SubService 0x3 0x0 
-[16:53:45] Info     - SubService action qualifier set to 'IoCtrlRetCtrlToEcu'
-[16:53:45] Info   At Service 0x2f SubService 0x3 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'IoCtrlRstToDefault'
-[16:53:45] Info   At Service 0x2f SubService 0x3 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'IoCtrlFrzCurrState'
-[16:53:45] Info   At Service 0x2f SubService 0x3 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'IoCtrlShortTermAdj'
-[16:53:45] Info   At Service 0x31 
-[16:53:45] Info     - Spec changed from '8' to 'RoutineControl'(9)
-[16:53:45] Info     - Qualifier changed from 'SampleRoutineControl_Start' to 'RoutineControl'
-[16:53:45] Info   At Service 0x31 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'RtnCtrlStart'
-[16:53:45] Info   At Service 0x31 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'RtnCtrlStart'
-[16:53:45] Info   At Service 0x31 SubService 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'RtnCtrlStop'
-[16:53:45] Info   At Service 0x31 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'RtnCtrlReqRes'
-[16:53:45] Info   At Service 0x31 SubService 0x3 
-[16:53:45] Info     - SubService action qualifier set to 'RtnCtrlReqRes'
-[16:53:45] Info   At Service 0x3e 
-[16:53:45] Info     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'
-[16:53:45] Info   At Service 0x3e SubService 0x0 
-[16:53:45] Info     - SubService action qualifier set to 'Send'
-[16:53:45] Info     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'
-[16:53:45] Info   At Service 0x85 
-[16:53:45] Info     - Spec changed from '12' to 'FaultMemory'(2)
-[16:53:45] Info     - Qualifier changed from 'ControlDTCSetting_On' to 'ControlDtcSetting'
-[16:53:45] Info   At Service 0x85 SubService 0x1 
-[16:53:45] Info     - SubService action qualifier set to 'ControlDtcSetting'
-[16:53:45] Info   At Service 0x85 SubService 0x2 
-[16:53:45] Info     - SubService action qualifier set to 'ControlDtcSetting'
-[16:53:45] Info   At Service 0x85 SubService 0x1 
-[16:53:45] Info     - Qualifier changed from 'ControlDTCSetting_On' to 'Enable'
-[16:53:45] Info   At Service 0x85 SubService 0x2 
-[16:53:45] Info     - Qualifier changed from 'ControlDTCSetting_Off' to 'Disable'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep Service (completed in 0.047s (47ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep StateMachine >>>>>>>>>>>>>
-[16:53:45] Info   * Merging Environmental Modes
-[16:53:45] Info   * Merging Environmental Dids
-[16:53:45] Info   * Merging Environmental Rules
-[16:53:45] Info   * Merging Access Conditions
-[16:53:45] Info   * Checking Diagnostic Sessions
-[16:53:45] Info   * Building Diagnostic Sessions
-[16:53:45] Info     - Session 'Default' created
-[16:53:45] Info     - Session 'Programming' created
-[16:53:45] Info     - Session 'Extended' created
-[16:53:45] Info   * Checking Diagnostic Securities
-[16:53:45] WARN     - Service 0x27 0x2 not allowed in its own state 'UnlockedL1'
-[16:53:45] INFO       The service execution for this session state will be enabled
-[16:53:45] WARN     - Service 0x27 0x2 misses a transition from state 'Level_01' to state 'UnlockedL1'
-[16:53:45] INFO       The required transition will be added
-[16:53:45] WARN     - Service 0x27 0x4 not allowed in its own state 'Level_3'
-[16:53:45] INFO       The service execution for this session state will be enabled
-[16:53:45] WARN     - Security state 'Level_01' has no assigned security service
-[16:53:45] INFO       Security state 'Level_01' deleted
-[16:53:45] Info   * Building Diagnostic Securities
-[16:53:45] Info     - Security 'UnlockedL1' created
-[16:53:45] Info     - Security 'Level_3' created
-[16:53:45] Info   * Checking Authorizations
-[16:53:45] Info   * Building Authorizations
-[16:53:45] Info   * Checking Environmental Conditions
-[16:53:45] Info   * Building Environmental Conditions
-[16:53:45] Info   * Building Access Conditions
-[16:53:45] Info     - Access Cond '|' created
-[16:53:45] Info     - Access Cond 'S02;S03|' created
-[16:53:45] Info     - Access Cond 'S03|' created
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep StateMachine (completed in 0.015s (15ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep StateMachine2 >>>>>>>>>>>>>
-[16:53:45] Info   At Security 0x1 [serviceAttr(MaxAttemptsToDelay):  exists] 
-[16:53:45] Info     - Set property 'NumFailed' to '3'
-[16:53:45] Info   At Security 0x1 [serviceAttr(DelayTimeMs):  exists] 
-[16:53:45] Info     - Set property 'DelayTime' to '10000'
-[16:53:45] Info   At Security 0x1 [serviceAttr(DelayTimeOnPowerOnMs):  exists] 
-[16:53:45] Info     - Set property 'BootDelayTime' to '0'
-[16:53:45] Info   At Security 0x2 [serviceAttr(MaxAttemptsToDelay):  exists] 
-[16:53:45] Info     - Set property 'NumFailed' to '3'
-[16:53:45] Info   At Security 0x2 [serviceAttr(DelayTimeMs):  exists] 
-[16:53:45] Info     - Set property 'DelayTime' to '10000'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep StateMachine2 (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep StateMachine3 >>>>>>>>>>>>>
-[16:53:45] Info   At Session 0x1 [P2Time is Null] 
-[16:53:45] Info     - Set property 'P2Time' to '50'
-[16:53:45] Info   At Session 0x1 [P2ExTime is Null] 
-[16:53:45] Info     - Set property 'P2ExTime' to '5000'
-[16:53:45] Info   At Session 0x2 [P2Time is Null] 
-[16:53:45] Info     - Set property 'P2Time' to '50'
-[16:53:45] Info   At Session 0x2 [P2ExTime is Null] 
-[16:53:45] Info     - Set property 'P2ExTime' to '5000'
-[16:53:45] Info   At Session 0x3 [P2Time is Null] 
-[16:53:45] Info     - Set property 'P2Time' to '50'
-[16:53:45] Info   At Session 0x3 [P2ExTime is Null] 
-[16:53:45] Info     - Set property 'P2ExTime' to '5000'
-[16:53:45] Info   At Session 0x1 [JumpToBoot is Null] 
-[16:53:45] Info     - Set property 'JumpToBoot' to 'noBoot'
-[16:53:45] Info     - Set property 'Reset-to-FBL' to false
-[16:53:45] Info   At Session 0x3 [JumpToBoot is Null] 
-[16:53:45] Info     - Set property 'JumpToBoot' to 'noBoot'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep StateMachine3 (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep Settings >>>>>>>>>>>>>
-[16:53:45] Info   At Ecu 'MyEcu' 
-[16:53:45] Info     - Set 'periodic rate slow' to '1000'
-[16:53:45] Info     - Set 'periodic rate medium' to '100'
-[16:53:45] Info     - Set 'periodic rate fast' to '20'
-[16:53:45] Info     - Set 'maximum number of dynamically defined dids' to '5'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep Settings (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep FaultMemory >>>>>>>>>>>>>
-[16:53:45] Info   At DTC 0x2 
-[16:53:45] Info     - Set DTC-Prop 'DtcType' to default 'Fault'
-[16:53:45] Info     - Set DTC-Prop 'Priority' to '2'
-[16:53:45] Info     - Set DTC-Prop 'AgingCycle' to 'DEM_IGNITION'
-[16:53:45] Info     - Set DTC-Prop 'AgingCount' to '100'
-[16:53:45] Info   At DTC 0x2 DTC_SHORTNAME exists 
-[16:53:45] Info     - Set DTC-Prop 'Qualifier' to 'DTC_0x000002'
-[16:53:45] Info   At DTC 0x2 DTC_AGING_SUPPORTED == not supported 
-[16:53:45] Info     - Set DTC-Prop 'AgingAllowed' to 'false'
-[16:53:45] Info   At DTC 0x2 DTC_SEVERITY_VALUE == noSeverity 
-[16:53:45] Info     - Set DTC-Prop 'Severity' to '0'
-[16:53:45] Info   At DTC 0x3 
-[16:53:45] Info     - Set DTC-Prop 'DtcType' to default 'Fault'
-[16:53:45] Info     - Set DTC-Prop 'Priority' to '1'
-[16:53:45] Info     - Set DTC-Prop 'AgingCycle' to 'DEM_WARMUP'
-[16:53:45] Info     - Set DTC-Prop 'AgingCount' to '40'
-[16:53:45] Info   At DTC 0x3 DTC_SHORTNAME exists 
-[16:53:45] Info     - Set DTC-Prop 'Qualifier' to 'DTC_0x000003'
-[16:53:45] Info   At DTC 0x3 DTC_AGING_SUPPORTED == supported 
-[16:53:45] Info     - Set DTC-Prop 'AgingAllowed' to 'true'
-[16:53:45] Info   At DTC 0x3 DTC_SEVERITY_VALUE == noSeverity 
-[16:53:45] Info     - Set DTC-Prop 'Severity' to '0'
-[16:53:45] Info   At Faultmemory  
-[16:53:45] Info     - Set fault memory property 'ecgNaming' to 'singleElem'
-[16:53:45] Info   At Service 0x19 SubService 0x2 
-[16:53:45] Info     - Set primary memory property 'StatAvailMask' to '255'
-[16:53:45] Info   At Event-Memory  
-[16:53:45] Info     - Set primary memory property 'ssrUpdatable' to 'true'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep FaultMemory (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep FaultMemory1 >>>>>>>>>>>>>
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep FaultMemory1 (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep FaultMemory2 >>>>>>>>>>>>>
-[16:53:45] Info   * Building DidSets
-[16:53:45] Info   * Building Events
-[16:53:45] Info   At Event-Memory  SSR-Numeration is Null 
-[16:53:45] Info     - Set primary memory property 'SsrNumeration' to 'calculated'
-[16:53:45] Info   At Occurrence_Counter 
-[16:53:45] Info     - Set property 'DemDataType' to 'OccCtr'
-[16:53:45] Info   At Event 'DTC_0x000002_Event' EventKind is Null 
-[16:53:45] Info     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
-[16:53:45] Info   At Event 'DTC_0x000002_Event' EventImport: false 
-[16:53:45] Info     - Set Event-Prop 'OpCycle' to 'DEM_POWER'
-[16:53:45] Info     - Set Event-Prop 'EventFailureCount' to '0'
-[16:53:45] Info   At Event 'DTC_0x000003_Event' EventKind is Null 
-[16:53:45] Info     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
-[16:53:45] Info   At Event 'DTC_0x000003_Event' EventImport: false 
-[16:53:45] Info     - Set Event-Prop 'OpCycle' to 'DEM_OBD_DCY'
-[16:53:45] Info     - Set Event-Prop 'EventFailureCount' to '2'
-[16:53:45] Info   At DTC 0x2 DTC_INIT_MONITOR_REQUIRED == required 
-[16:53:45] Info     - Set Event-Prop 'InitMonitor' to 'true'
-[16:53:45] Info   At DTC 0x2 IsAnyObd == false EventImport: false DTC_WARNING_INDICATOR_FLAG == supported 
-[16:53:45] Info     - Warning Indicator 'WarningIndicator' with type 'Warning' created
-[16:53:45] Info     - Set Event-Prop 'WarnIndicator' to 'WarningIndicator' using 'Warning'
-[16:53:45] Info   At DTC 0x3 DTC_INIT_MONITOR_REQUIRED == not required 
-[16:53:45] Info     - Set Event-Prop 'InitMonitor' to 'false'
-[16:53:45] Info   At DTC 0x3 IsAnyObd == false EventImport: false DTC_WARNING_INDICATOR_FLAG == supported 
-[16:53:45] Info     - Set Event-Prop 'WarnIndicator' to 'WarningIndicator' using 'Warning'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep FaultMemory2 (completed in 0.016s (16ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep FaultMemory3 >>>>>>>>>>>>>
-[16:53:45] Info   At DTC 0x2 SsrNumerationType == calculated MaxSsrCount is Null 
-[16:53:45] Info     - Set DTC-Prop 'MaxSsrCount' to '1'
-[16:53:45] Info   At DTC 0x2 EventImport: false DTC_DEBOUNCING_ALGORITHM == Counter based DTC_JUMP_DOWN_PREPASSED == (Not NULL) DTC_JUMP_UP_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREPASSED == (Not NULL) 
-[16:53:45] Info     - Set Event-Prop 'DebounceType' to 'Counter'
-[16:53:45] Info   At DTC 0x3 SsrNumerationType == calculated MaxSsrCount is Null 
-[16:53:45] Info     - Set DTC-Prop 'MaxSsrCount' to '1'
-[16:53:45] Info   At DTC 0x3 EventImport: false DTC_DEBOUNCING_ALGORITHM == Counter based DTC_JUMP_DOWN_PREPASSED == (Not NULL) DTC_JUMP_UP_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREPASSED == (Not NULL) 
-[16:53:45] Info     - Set Event-Prop 'DebounceType' to 'Counter'
-[16:53:45] Info   At Event 'DTC_0x000002_Event' EventImport: false DebounceType == Counter 
-[16:53:45] Info     - Set Event-Prop 'JumpUp' to 'Yes'
-[16:53:45] Info     - Set Event-Prop 'JumpDown' to 'No'
-[16:53:45] Info     - Set Event-Prop 'IncStepSize' to '1'
-[16:53:45] Info     - Set Event-Prop 'DecStepSize' to '1'
-[16:53:45] Info     - Set Event-Prop 'Register' to default 'NULL'
-[16:53:45] Info   At Event 'DTC_0x000003_Event' EventImport: false DebounceType == Counter 
-[16:53:45] Info     - Set Event-Prop 'JumpUp' to 'Yes'
-[16:53:45] Info     - Set Event-Prop 'JumpDown' to 'No'
-[16:53:45] Info     - Set Event-Prop 'IncStepSize' to '1'
-[16:53:45] Info     - Set Event-Prop 'DecStepSize' to '1'
-[16:53:45] Info     - Set Event-Prop 'Register' to default 'NULL'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep FaultMemory3 (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep FaultMemory4 >>>>>>>>>>>>>
-[16:53:45] Info   At Event 'DTC_0x000002_Event' Microsar: true 
-[16:53:45] Info     - Set Event-Prop 'HealingCycle' to 'DEM_POWER' using 'Power'
-[16:53:45] Info   At Event 'DTC_0x000003_Event' Microsar: true 
-[16:53:45] Info     - Set Event-Prop 'HealingCycle' to 'DEM_OBD_DCY' using 'ObdDcy'
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep FaultMemory4 (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep FaultMemory5 >>>>>>>>>>>>>
-[16:53:45] Info   At DTC 0x2 
-[16:53:45] Info     - Set DTC-Prop 'AltQualifier' to ''
-[16:53:45] Info   At DTC 0x3 
-[16:53:45] Info     - Set DTC-Prop 'AltQualifier' to ''
-[16:53:45] Info   * Merging Debounce Algorithms
-[16:53:45] Info        - Algorithm 'DTC_0x000002_DebounceAlgorithmProperties' has 1 dublicate(s)
-[16:53:45] Info   * Merging Operation Cycles
-[16:53:45] Info   * Merging Warning Indicators
-[16:53:45] Info   * Merging Enable/Storage/Clear Conditions
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep FaultMemory5 (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep Obd >>>>>>>>>>>>>
-[16:53:45] Info   * Building OBD Service Pids
-[16:53:45] Info   * Building OBD Service Monitor Identifier
-[16:53:45] Info   * Building OBD Service Rids
-[16:53:45] Info   * Building OBD Service Vehicle Infos
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep Obd (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   >>>>>>>>>>>>> ShapingStep CleanUp >>>>>>>>>>>>>
-[16:53:45] Info   * Finding duplicated sub-services in clean-up... 
-[16:53:45] Info   * Shaping Memory Identifiers, use prefix: true
-[16:53:45] Info   <<<<<<<<<<<<< ShapingStep CleanUp (completed in 0.000s (0ms) <<<<<<<<<<<<<
-[16:53:45] Info   <<<<<<<<<<<<< SHAPING finished after 0.125s (125ms) <<<<<<<<<<<<<
-[16:53:45] Warn   Calling obsolete AR-Shaper
-[16:53:45] Info   Exporting ECUC module configurations to file: C:\Users\Qxiong\AppData\Local\Temp\DaVinci\Cfg-8980989\DiagnosticsImportService\1723366424254-0\DiagnosticsDescriptionData77302862524990461.xml
-[16:53:45] Info   ----> Create ECUC from imported diagnostic data.
-[16:53:45] Note   Using EcucEx-Parameter 'DemDidQualifierMode' = 'R19' (default)
-[16:53:45] Note   Using EcucEx-Parameter 'DcmQualifierMode' = 'R19' (default)
-[16:53:45] Info   ----> STEP 1: Create ECUC model.
-[16:53:45] Info   Creating Dcm module configuration...
-[16:53:45] Info   Creating Dem module configuration...
-[16:53:45] Info   <---- STEP 1: Finished.
-[16:53:45] Info   ----> STEP 2: Postprocess created ECUC model.
-[16:53:45] Info   ----> Transform imported object qualifiers/shortnames to match AUTOSAR IDENTIFIER pattern restriction (except length limit)
-[16:53:45] Info   <---- Finished transforming shortnames
-[16:53:45] Info   ----> Ensure uniqueness of container shortnames within their scope
-[16:53:45] Info   <---- Finished ensuring uniqueness of container shortnames
-[16:53:45] Info   ----> Truncate shortnames whose length exceeds the 128 character limit for AUTOSAR shortnames
-[16:53:45] Info   <---- Finished truncating shortnames
-[16:53:45] Info   ----> Resolve reference parameters
-[16:53:45] Info   <---- Finished resolving reference parameters
-[16:53:45] Info   <---- STEP 2: Finished.
-[16:53:45] Info   ----> STEP 3: Serialize ECUC model to XML.
-[16:53:45] Info   <---- STEP 3: Finished.
-[16:53:45] Info   <---- Finished creation of ECUC from imported diagnostic data.
-[16:53:45] Info   <<<<<<<<<<<<< Meta-EcuC Export finished after 0.016
-[16:53:45] Info   <---- Process of diagnostic specification.
+﻿[09:31:59] Info   ----> Process of diagnostic specification
+[09:31:59] Info   DDM-Version: 21.2.1 (Release)
+[09:31:59] Info   Importing CDD file F:\workFiles\TC367\TC367\workspace\last364\Config_Vector\MyEcu.cdd, ECU: MyEcu, variant: CommonDiagnostics
+[09:32:00] Warn   Migrate DIDs: DID "Example: WriteOnlyDID", 0x0004 and DID Diagnostic Instance "qpath:/Demo_FlexrayOnly/Stored_Data/Example_WriteOnlyDID" have different identifier: 0x4 <> 0x3
+[09:32:00] Warn   Migrate DIDs:  Use identifier of Diagnostic Instance 0x3
+[09:32:00] Warn   Migrate DIDs: DID "Example: WriteOnlyDID", 0x0004 and DID Diagnostic Instance "qpath:/Demo_Without_2A_UUDT/Stored_Data/Example_WriteOnlyDID" have different identifier: 0x4 <> 0x3
+[09:32:00] Warn   Migrate DIDs:  Use identifier of Diagnostic Instance 0x3
+[09:32:00] Warn   Migrate DIDs: DID "Example: IO Control", 0x0003 and DID Diagnostic Instance "qpath:/OBD/IOControl/Example_IO_Control" have different identifier: 0x3 <> 0x10
+[09:32:00] Warn   Migrate DIDs:  Use identifier of Diagnostic Instance 0x10
+[09:32:00] Info   Selecting ECU 'MyEcu'  Variant 'CommonDiagnostics'.
+[09:32:00] Info   Selecting Manufacturer 'Vector'.
+[09:32:00] Info   'Vector' was selected and 'Vector' was detected.
+[09:32:00] Info   Importing Database information.
+[09:32:00] Info   ----> Importing Variants
+[09:32:00] Info   <---- Importing Variants
+[09:32:00] Info   ----> Importing StateGroups
+[09:32:00] Info   Importing StateMachine information.
+[09:32:00] Info   <---- Importing StateGroups
+[09:32:00] Info   ----> Importing Services
+[09:32:00] Info   Importing Service '1001'.
+[09:32:00] Info   Importing Service '1002'.
+[09:32:00] Info   Importing Service '1003'.
+[09:32:00] Info   Importing Service '1101'.
+[09:32:00] Info   Importing Service '14'.
+[09:32:00] Info   Importing Service '1901'.
+[09:32:00] Info   Importing Service '1902'.
+[09:32:00] Info   Importing Service '1903'.
+[09:32:00] Info   Importing Service '1904'.
+[09:32:00] Info   Importing Service '1906'.
+[09:32:00] Info   Importing Service '1907'.
+[09:32:00] Info   Importing Service '1908'.
+[09:32:00] Info   Importing Service '1909'.
+[09:32:00] Info   Importing Service '190A'.
+[09:32:00] Info   Importing Service '190C'.
+[09:32:00] Info   Importing Service '190D'.
+[09:32:00] Info   Importing Service '1914'.
+[09:32:00] Info   Importing Service '220003'.
+[09:32:00] Info   Importing Service '220100'.
+[09:32:00] Info   Importing Service '220101'.
+[09:32:00] Info   Importing Service '22F180'.
+[09:32:00] Info   Importing Service '22F187'.
+[09:32:00] Info   Importing Service '22F189'.
+[09:32:00] Info   Importing Service '22F18C'.
+[09:32:00] Info   Importing Service '22F190'.
+[09:32:00] Info   Importing Service '22F193'.
+[09:32:00] Info   Importing Service '2701'.
+[09:32:00] Info   Importing Service '2702'.
+[09:32:00] Info   Importing Service '2703'.
+[09:32:00] Info   Importing Service '2704'.
+[09:32:00] Info   Importing Service '2800'.
+[09:32:00] Info   Importing Service '2801'.
+[09:32:00] Info   Importing Service '2802'.
+[09:32:00] Info   Importing Service '2803'.
+[09:32:00] Info   Importing Service '2E0100'.
+[09:32:00] Info   Importing Service '2E0101'.
+[09:32:00] Info   Importing Service '2EF180'.
+[09:32:00] Info   Importing Service '2EF187'.
+[09:32:00] Info   Importing Service '2EF189'.
+[09:32:00] Info   Importing Service '2EF18C'.
+[09:32:00] Info   Importing Service '2EF190'.
+[09:32:00] Info   Importing Service '2EF193'.
+[09:32:00] Info   Importing Service '2F000300'.
+[09:32:00] Info   Importing Service '2F000301'.
+[09:32:00] Info   Importing Service '2F000302'.
+[09:32:00] Info   Importing Service '2F000303'.
+[09:32:00] Info   Importing Service '31010100'.
+[09:32:00] Info   Importing Service '31010104'.
+[09:32:00] Info   Importing Service '31020100'.
+[09:32:00] Info   Importing Service '31030100'.
+[09:32:00] Info   Importing Service '31030104'.
+[09:32:00] Info   Importing Service '3E00'.
+[09:32:00] Info   Importing Service '8501'.
+[09:32:00] Info   Importing Service '8502'.
+[09:32:00] Info   <---- Importing Services
+[09:32:00] Info   ----> Importing FaultMemory
+[09:32:00] Info   Importing FaultMemory.
+[09:32:00] Warn   Could not extract DTC format.
+[09:32:00] Info   <---- Importing FaultMemory
+[09:32:00] Info   ----> Importing EnvironmentalConditions
+[09:32:00] Info   <---- Importing EnvironmentalConditions
+[09:32:00] Info   ----> Importing FreezeFrame
+[09:32:00] Info   <---- Importing FreezeFrame
+[09:32:00] Info   ----> Importing DiagSettings
+[09:32:00] Info   Importing DiagSettings
+[09:32:00] Info   <---- Importing DiagSettings
+[09:32:00] Info   ----> Importing DataCompProps
+[09:32:00] Info   <---- Importing DataCompProps
+[09:32:00] Info   <<<<<<<<<<<<< CDD Import finished successfully after 0.829
+[09:32:00] Info   Shaping imported model for diagnostic OEM 'Vector'
+[09:32:00] Info    - Used Diagnostic OEM:  Vector
+[09:32:00] Info    - OBD2-Support   (DCM): true
+[09:32:00] Info    - OBD2-Support   (DEM): true
+[09:32:00] Info    - WWHOBD-Support (DCM): true
+[09:32:00] Info    - Microsar:             true
+[09:32:00] Info    - Meta-Ecuc-Export:     true
+[09:32:00] Info   >>>>>>>>>>>>> SHAPING preparation >>>>>>>>>>>>>
+[09:32:00] Info   <<<<<<<<<<<<< SHAPING ready after 0.032s (32ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> SHAPING started >>>>>>>>>>>>>
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep ServiceSelection >>>>>>>>>>>>>
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep ServiceSelection (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep DataPreparation >>>>>>>>>>>>>
+[09:32:00] Info   * Shape Data Comp Collections
+[09:32:00] Info   * Shape Compu-Methods
+[09:32:00] Info   * Fix Unsigned Boolean
+[09:32:00] Info   * Convert XInt24/XInt64 to Byte-Array
+[09:32:00] Info   * Set Compu-Scale Symbols
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep DataPreparation (completed in 0.015s (15ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep ServiceDefinition >>>>>>>>>>>>>
+[09:32:00] Info   * Looking for duplicated services
+[09:32:00] Info   * Destroying duplicated services 
+[09:32:00] Info     - Service 0x19 - 'FaultMemory_ReadNumber deleted - cause: duplicate
+[09:32:00] Info   At Service 0x85 
+[09:32:00] Info     - Set 'control option record present' to 'false'
+[09:32:00] Info   * Looking for duplicated sub-services
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep ServiceDefinition (completed in 0.016s (16ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep DataDefinition >>>>>>>>>>>>>
+[09:32:00] Info   At Ecu 
+[09:32:00] Info     - Service: '0x2e 0x100 DevelopmentData_Write' shared data components linked to Service: '0x22 0x100 DevelopmentData_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0x101 DataDiagnosticIdentifier_DID_Write' shared data components linked to Service: '0x22 0x101 DataDiagnosticIdentifier_DID_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0xf180 Boot_Software_Write' shared data components linked to Service: '0x22 0xf180 Boot_Software_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0xf187 Spare_Part_Number_Write' shared data components linked to Service: '0x22 0xf187 Spare_Part_Number_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0xf189 EcuIdentification_Write' shared data components linked to Service: '0x22 0xf189 EcuIdentification_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0xf18c SerialNumber_Write' shared data components linked to Service: '0x22 0xf18c SerialNumber_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0xf190 Vehicle_Identification_Write' shared data components linked to Service: '0x22 0xf190 Vehicle_Identification_Read' !!!
+[09:32:00] Info     - Service: '0x2e 0xf193 Hardware_Version_Write' shared data components linked to Service: '0x22 0xf193 Hardware_Version_Read' !!!
+[09:32:00] Info   * Combine Pid Parameters
+[09:32:00] Info   * Building Service Dids
+[09:32:00] Info   * Building Routines
+[09:32:00] Info     - Routine 'SampleRoutineControl' created
+[09:32:00] Info     - Routine 'SampleRoutineControl_StartOnly' created
+[09:32:00] Info   * Shape Routine Parameter Names
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep DataDefinition (completed in 0.016s (16ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep DataIdentifier >>>>>>>>>>>>>
+[09:32:00] Info   At Did 0xf190 - 'Vehicle_Identification' 
+[09:32:00] Info     - Set DID property 'IsVIN' to 'true'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep DataIdentifier (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep Service >>>>>>>>>>>>>
+[09:32:00] Info   * Building Diagnostic Event Memories
+[09:32:00] Info   * Checking Diagnostic Event Memories (DTC)
+[09:32:00] Info   * Checking Diagnostic Event Memories (EDR)
+[09:32:00] Info   * Checking Diagnostic Event Memories (SSR)
+[09:32:00] Info   At Service 0x10 
+[09:32:00] Info     - Qualifier changed from 'DefaultSession_Start' to 'DiagSessionControl'
+[09:32:00] Info     - Service action qualifier set to 'SessionControl'
+[09:32:00] Info   At Service 0x10 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'StartSession'
+[09:32:00] Info   At Service 0x10 SubService 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'StartSession'
+[09:32:00] Info   At Service 0x10 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'StartSession'
+[09:32:00] Info   At Service 0x10 SubService 0x1 
+[09:32:00] Info     - Qualifier changed from 'DefaultSession_Start' to 'Default'
+[09:32:00] Info   At Service 0x10 SubService 0x2 
+[09:32:00] Info     - Qualifier changed from 'ProgrammingSession_Start' to 'Programming'
+[09:32:00] Info   At Service 0x10 SubService 0x3 
+[09:32:00] Info     - Qualifier changed from 'ExtendedDiagnosticSession_Start' to 'Extended'
+[09:32:00] Info   At Service 0x11 
+[09:32:00] Info     - Qualifier changed from 'Hard_Reset_Reset' to 'EcuReset'
+[09:32:00] Info   At Service 0x11 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'EcuReset'
+[09:32:00] Info   At Service 0x11 SubService 0x1 
+[09:32:00] Info     - Qualifier changed from 'Hard_Reset_Reset' to 'Hard'
+[09:32:00] Info   At Service 0x14 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'
+[09:32:00] Info   At Service 0x14 SubService 
+[09:32:00] Info     - SubService action qualifier set to 'Clear'
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'
+[09:32:00] Info   At Service 0x19 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'ReadDtcInfo'
+[09:32:00] Info   At Service 0x19 SubService 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x4 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x6 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x7 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x8 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x9 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0xa 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0xc 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0xd 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x14 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDtc'
+[09:32:00] Info   At Service 0x19 SubService 0x1 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_ReadNumber' to 'RNODTCBSM'
+[09:32:00] Info   At Service 0x19 SubService 0x2 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'RDTCBSM'
+[09:32:00] Info   At Service 0x19 SubService 0x3 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_snapshot_ID' to 'RDTCSSI'
+[09:32:00] Info   At Service 0x19 SubService 0x4 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_snapshot' to 'RDTCSSBDTC'
+[09:32:00] Info   At Service 0x19 SubService 0x6 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_extended' to 'RDTCEDRBDN'
+[09:32:00] Info   At Service 0x19 SubService 0x7 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Report_nbr_of_DTC_bei_severity' to 'RNODTCBSMR'
+[09:32:00] Info   At Service 0x19 SubService 0x8 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_DTC_by_severity' to 'RDTCBSMR'
+[09:32:00] Info   At Service 0x19 SubService 0x9 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_severity_information' to 'RSIODTC'
+[09:32:00] Info   At Service 0x19 SubService 0xa 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_ReadAllSupported' to 'RSUPDTC'
+[09:32:00] Info   At Service 0x19 SubService 0xc 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_first_confirmed_DTC' to 'RFCDTC'
+[09:32:00] Info   At Service 0x19 SubService 0xd 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_most_recent_test_failed_DTC' to 'RMRTFDTC'
+[09:32:00] Info   At Service 0x19 SubService 0x14 
+[09:32:00] Info     - Qualifier changed from 'FaultMemory_Read_fault_detection_counter' to 'RDTCFDC'
+[09:32:00] Info   At Service 0x22 
+[09:32:00] Info     - Spec changed from '8' to 'Other'(12)
+[09:32:00] Info     - Qualifier changed from 'SampleIoControl_Read' to 'ReadDataById'
+[09:32:00] Info     - Service action qualifier set to 'Read'
+[09:32:00] Info   At Service 0x22 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0x100 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0x101 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0xf180 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0xf187 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0xf189 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0xf18c 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0xf190 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x22 SubService 0xf193 
+[09:32:00] Info     - SubService action qualifier set to 'ReadDid'
+[09:32:00] Info   At Service 0x27 
+[09:32:00] Info     - Qualifier changed from 'SeedLevel1_Request' to 'SecurityAccess'
+[09:32:00] Info     - Service action qualifier set to 'SecurityAccess'
+[09:32:00] Info   At Service 0x27 SubService 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'SendKey'
+[09:32:00] Info   At Service 0x27 SubService 0x4 
+[09:32:00] Info     - SubService action qualifier set to 'SendKey'
+[09:32:00] Info   At Service 0x27 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'GetSeed'
+[09:32:00] Info   At Service 0x27 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'GetSeed'
+[09:32:00] Info   At Service 0x28 
+[09:32:00] Info     - Qualifier changed from 'EnableRxAndEnableTx_Control' to 'CommunicationControl'
+[09:32:00] Info   At Service 0x28 SubService 0x0 
+[09:32:00] Info     - SubService action qualifier set to 'CommCtrl'
+[09:32:00] Info   At Service 0x28 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'CommCtrl'
+[09:32:00] Info   At Service 0x28 SubService 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'CommCtrl'
+[09:32:00] Info   At Service 0x28 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'CommCtrl'
+[09:32:00] Info   At Service 0x28 SubService 0x0 
+[09:32:00] Info     - Qualifier changed from 'EnableRxAndEnableTx_Control' to 'EnableRxAndTx'
+[09:32:00] Info   At Service 0x28 SubService 0x1 
+[09:32:00] Info     - Qualifier changed from 'EnableRxAndDisableTx_Control' to 'EnableRxAndDisableTx'
+[09:32:00] Info   At Service 0x28 SubService 0x2 
+[09:32:00] Info     - Qualifier changed from 'DisableRxAndEnableTx_Control' to 'DisableRxAndEnableTx'
+[09:32:00] Info   At Service 0x28 SubService 0x3 
+[09:32:00] Info     - Qualifier changed from 'DisableRxAndDisableTx_Control' to 'DisableRxAndTx'
+[09:32:00] Info   At Service 0x2e 
+[09:32:00] Info     - Qualifier changed from 'DevelopmentData_Write' to 'WriteDataById'
+[09:32:00] Info     - Service action qualifier set to 'Write'
+[09:32:00] Info   At Service 0x2e SubService 0x100 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0x101 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0xf180 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0xf187 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0xf189 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0xf18c 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0xf190 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2e SubService 0xf193 
+[09:32:00] Info     - SubService action qualifier set to 'WriteDid'
+[09:32:00] Info   At Service 0x2f 
+[09:32:00] Info     - Qualifier changed from 'SampleIoControl_ReturnControl' to 'IoControlById'
+[09:32:00] Info     - Service action qualifier set to 'IoCtrl'
+[09:32:00] Info   At Service 0x2f SubService 0x3 0x0 
+[09:32:00] Info     - SubService action qualifier set to 'IoCtrlRetCtrlToEcu'
+[09:32:00] Info   At Service 0x2f SubService 0x3 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'IoCtrlRstToDefault'
+[09:32:00] Info   At Service 0x2f SubService 0x3 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'IoCtrlFrzCurrState'
+[09:32:00] Info   At Service 0x2f SubService 0x3 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'IoCtrlShortTermAdj'
+[09:32:00] Info   At Service 0x31 
+[09:32:00] Info     - Spec changed from '8' to 'RoutineControl'(9)
+[09:32:00] Info     - Qualifier changed from 'SampleRoutineControl_Start' to 'RoutineControl'
+[09:32:00] Info   At Service 0x31 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'RtnCtrlStart'
+[09:32:00] Info   At Service 0x31 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'RtnCtrlStart'
+[09:32:00] Info   At Service 0x31 SubService 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'RtnCtrlStop'
+[09:32:00] Info   At Service 0x31 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'RtnCtrlReqRes'
+[09:32:00] Info   At Service 0x31 SubService 0x3 
+[09:32:00] Info     - SubService action qualifier set to 'RtnCtrlReqRes'
+[09:32:00] Info   At Service 0x3e 
+[09:32:00] Info     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'
+[09:32:00] Info   At Service 0x3e SubService 0x0 
+[09:32:00] Info     - SubService action qualifier set to 'Send'
+[09:32:00] Info     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'
+[09:32:00] Info   At Service 0x85 
+[09:32:00] Info     - Spec changed from '12' to 'FaultMemory'(2)
+[09:32:00] Info     - Qualifier changed from 'ControlDTCSetting_On' to 'ControlDtcSetting'
+[09:32:00] Info   At Service 0x85 SubService 0x1 
+[09:32:00] Info     - SubService action qualifier set to 'ControlDtcSetting'
+[09:32:00] Info   At Service 0x85 SubService 0x2 
+[09:32:00] Info     - SubService action qualifier set to 'ControlDtcSetting'
+[09:32:00] Info   At Service 0x85 SubService 0x1 
+[09:32:00] Info     - Qualifier changed from 'ControlDTCSetting_On' to 'Enable'
+[09:32:00] Info   At Service 0x85 SubService 0x2 
+[09:32:00] Info     - Qualifier changed from 'ControlDTCSetting_Off' to 'Disable'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep Service (completed in 0.046s (46ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep StateMachine >>>>>>>>>>>>>
+[09:32:00] Info   * Merging Environmental Modes
+[09:32:00] Info   * Merging Environmental Dids
+[09:32:00] Info   * Merging Environmental Rules
+[09:32:00] Info   * Merging Access Conditions
+[09:32:00] Info   * Checking Diagnostic Sessions
+[09:32:00] Info   * Building Diagnostic Sessions
+[09:32:00] Info     - Session 'Default' created
+[09:32:00] Info     - Session 'Programming' created
+[09:32:00] Info     - Session 'Extended' created
+[09:32:00] Info   * Checking Diagnostic Securities
+[09:32:00] WARN     - Service 0x27 0x2 not allowed in its own state 'UnlockedL1'
+[09:32:00] INFO       The service execution for this session state will be enabled
+[09:32:00] WARN     - Service 0x27 0x2 misses a transition from state 'Level_01' to state 'UnlockedL1'
+[09:32:00] INFO       The required transition will be added
+[09:32:00] WARN     - Service 0x27 0x4 not allowed in its own state 'Level_3'
+[09:32:00] INFO       The service execution for this session state will be enabled
+[09:32:00] WARN     - Security state 'Level_01' has no assigned security service
+[09:32:00] INFO       Security state 'Level_01' deleted
+[09:32:00] Info   * Building Diagnostic Securities
+[09:32:00] Info     - Security 'UnlockedL1' created
+[09:32:00] Info     - Security 'Level_3' created
+[09:32:00] Info   * Checking Authorizations
+[09:32:00] Info   * Building Authorizations
+[09:32:00] Info   * Checking Environmental Conditions
+[09:32:00] Info   * Building Environmental Conditions
+[09:32:00] Info   * Building Access Conditions
+[09:32:00] Info     - Access Cond '|' created
+[09:32:00] Info     - Access Cond 'S02;S03|' created
+[09:32:00] Info     - Access Cond 'S03|' created
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep StateMachine (completed in 0.016s (16ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep StateMachine2 >>>>>>>>>>>>>
+[09:32:00] Info   At Security 0x1 [serviceAttr(MaxAttemptsToDelay):  exists] 
+[09:32:00] Info     - Set property 'NumFailed' to '3'
+[09:32:00] Info   At Security 0x1 [serviceAttr(DelayTimeMs):  exists] 
+[09:32:00] Info     - Set property 'DelayTime' to '10000'
+[09:32:00] Info   At Security 0x1 [serviceAttr(DelayTimeOnPowerOnMs):  exists] 
+[09:32:00] Info     - Set property 'BootDelayTime' to '0'
+[09:32:00] Info   At Security 0x2 [serviceAttr(MaxAttemptsToDelay):  exists] 
+[09:32:00] Info     - Set property 'NumFailed' to '3'
+[09:32:00] Info   At Security 0x2 [serviceAttr(DelayTimeMs):  exists] 
+[09:32:00] Info     - Set property 'DelayTime' to '10000'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep StateMachine2 (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep StateMachine3 >>>>>>>>>>>>>
+[09:32:00] Info   At Session 0x1 [P2Time is Null] 
+[09:32:00] Info     - Set property 'P2Time' to '50'
+[09:32:00] Info   At Session 0x1 [P2ExTime is Null] 
+[09:32:00] Info     - Set property 'P2ExTime' to '5000'
+[09:32:00] Info   At Session 0x2 [P2Time is Null] 
+[09:32:00] Info     - Set property 'P2Time' to '50'
+[09:32:00] Info   At Session 0x2 [P2ExTime is Null] 
+[09:32:00] Info     - Set property 'P2ExTime' to '5000'
+[09:32:00] Info   At Session 0x3 [P2Time is Null] 
+[09:32:00] Info     - Set property 'P2Time' to '50'
+[09:32:00] Info   At Session 0x3 [P2ExTime is Null] 
+[09:32:00] Info     - Set property 'P2ExTime' to '5000'
+[09:32:00] Info   At Session 0x1 [JumpToBoot is Null] 
+[09:32:00] Info     - Set property 'JumpToBoot' to 'noBoot'
+[09:32:00] Info     - Set property 'Reset-to-FBL' to false
+[09:32:00] Info   At Session 0x3 [JumpToBoot is Null] 
+[09:32:00] Info     - Set property 'JumpToBoot' to 'noBoot'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep StateMachine3 (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep Settings >>>>>>>>>>>>>
+[09:32:00] Info   At Ecu 'MyEcu' 
+[09:32:00] Info     - Set 'periodic rate slow' to '1000'
+[09:32:00] Info     - Set 'periodic rate medium' to '100'
+[09:32:00] Info     - Set 'periodic rate fast' to '20'
+[09:32:00] Info     - Set 'maximum number of dynamically defined dids' to '5'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep Settings (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep FaultMemory >>>>>>>>>>>>>
+[09:32:00] Info   At DTC 0x2 
+[09:32:00] Info     - Set DTC-Prop 'DtcType' to default 'Fault'
+[09:32:00] Info     - Set DTC-Prop 'Priority' to '2'
+[09:32:00] Info     - Set DTC-Prop 'AgingCycle' to 'DEM_IGNITION'
+[09:32:00] Info     - Set DTC-Prop 'AgingCount' to '100'
+[09:32:00] Info   At DTC 0x2 DTC_SHORTNAME exists 
+[09:32:00] Info     - Set DTC-Prop 'Qualifier' to 'DTC_0x000002'
+[09:32:00] Info   At DTC 0x2 DTC_AGING_SUPPORTED == not supported 
+[09:32:00] Info     - Set DTC-Prop 'AgingAllowed' to 'false'
+[09:32:00] Info   At DTC 0x2 DTC_SEVERITY_VALUE == noSeverity 
+[09:32:00] Info     - Set DTC-Prop 'Severity' to '0'
+[09:32:00] Info   At DTC 0x3 
+[09:32:00] Info     - Set DTC-Prop 'DtcType' to default 'Fault'
+[09:32:00] Info     - Set DTC-Prop 'Priority' to '1'
+[09:32:00] Info     - Set DTC-Prop 'AgingCycle' to 'DEM_WARMUP'
+[09:32:00] Info     - Set DTC-Prop 'AgingCount' to '40'
+[09:32:00] Info   At DTC 0x3 DTC_SHORTNAME exists 
+[09:32:00] Info     - Set DTC-Prop 'Qualifier' to 'DTC_0x000003'
+[09:32:00] Info   At DTC 0x3 DTC_AGING_SUPPORTED == supported 
+[09:32:00] Info     - Set DTC-Prop 'AgingAllowed' to 'true'
+[09:32:00] Info   At DTC 0x3 DTC_SEVERITY_VALUE == noSeverity 
+[09:32:00] Info     - Set DTC-Prop 'Severity' to '0'
+[09:32:00] Info   At Faultmemory  
+[09:32:00] Info     - Set fault memory property 'ecgNaming' to 'singleElem'
+[09:32:00] Info   At Service 0x19 SubService 0x2 
+[09:32:00] Info     - Set primary memory property 'StatAvailMask' to '255'
+[09:32:00] Info   At Event-Memory  
+[09:32:00] Info     - Set primary memory property 'ssrUpdatable' to 'true'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep FaultMemory (completed in 0.016s (16ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep FaultMemory1 >>>>>>>>>>>>>
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep FaultMemory1 (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep FaultMemory2 >>>>>>>>>>>>>
+[09:32:00] Info   * Building DidSets
+[09:32:00] Info   * Building Events
+[09:32:00] Info   At Event-Memory  SSR-Numeration is Null 
+[09:32:00] Info     - Set primary memory property 'SsrNumeration' to 'calculated'
+[09:32:00] Info   At Occurrence_Counter 
+[09:32:00] Info     - Set property 'DemDataType' to 'OccCtr'
+[09:32:00] Info   At Event 'DTC_0x000002_Event' EventKind is Null 
+[09:32:00] Info     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[09:32:00] Info   At Event 'DTC_0x000002_Event' EventImport: false 
+[09:32:00] Info     - Set Event-Prop 'OpCycle' to 'DEM_POWER'
+[09:32:00] Info     - Set Event-Prop 'EventFailureCount' to '0'
+[09:32:00] Info   At Event 'DTC_0x000003_Event' EventKind is Null 
+[09:32:00] Info     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[09:32:00] Info   At Event 'DTC_0x000003_Event' EventImport: false 
+[09:32:00] Info     - Set Event-Prop 'OpCycle' to 'DEM_OBD_DCY'
+[09:32:00] Info     - Set Event-Prop 'EventFailureCount' to '2'
+[09:32:00] Info   At DTC 0x2 DTC_INIT_MONITOR_REQUIRED == required 
+[09:32:00] Info     - Set Event-Prop 'InitMonitor' to 'true'
+[09:32:00] Info   At DTC 0x2 IsAnyObd == false EventImport: false DTC_WARNING_INDICATOR_FLAG == supported 
+[09:32:00] Info     - Warning Indicator 'WarningIndicator' with type 'Warning' created
+[09:32:00] Info     - Set Event-Prop 'WarnIndicator' to 'WarningIndicator' using 'Warning'
+[09:32:00] Info   At DTC 0x3 DTC_INIT_MONITOR_REQUIRED == not required 
+[09:32:00] Info     - Set Event-Prop 'InitMonitor' to 'false'
+[09:32:00] Info   At DTC 0x3 IsAnyObd == false EventImport: false DTC_WARNING_INDICATOR_FLAG == supported 
+[09:32:00] Info     - Set Event-Prop 'WarnIndicator' to 'WarningIndicator' using 'Warning'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep FaultMemory2 (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep FaultMemory3 >>>>>>>>>>>>>
+[09:32:00] Info   At DTC 0x2 SsrNumerationType == calculated MaxSsrCount is Null 
+[09:32:00] Info     - Set DTC-Prop 'MaxSsrCount' to '1'
+[09:32:00] Info   At DTC 0x2 EventImport: false DTC_DEBOUNCING_ALGORITHM == Counter based DTC_JUMP_DOWN_PREPASSED == (Not NULL) DTC_JUMP_UP_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREPASSED == (Not NULL) 
+[09:32:00] Info     - Set Event-Prop 'DebounceType' to 'Counter'
+[09:32:00] Info   At DTC 0x3 SsrNumerationType == calculated MaxSsrCount is Null 
+[09:32:00] Info     - Set DTC-Prop 'MaxSsrCount' to '1'
+[09:32:00] Info   At DTC 0x3 EventImport: false DTC_DEBOUNCING_ALGORITHM == Counter based DTC_JUMP_DOWN_PREPASSED == (Not NULL) DTC_JUMP_UP_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREFAILED == (Not NULL) DTC_STEP_SIZE_PREPASSED == (Not NULL) 
+[09:32:00] Info     - Set Event-Prop 'DebounceType' to 'Counter'
+[09:32:00] Info   At Event 'DTC_0x000002_Event' EventImport: false DebounceType == Counter 
+[09:32:00] Info     - Set Event-Prop 'JumpUp' to 'Yes'
+[09:32:00] Info     - Set Event-Prop 'JumpDown' to 'No'
+[09:32:00] Info     - Set Event-Prop 'IncStepSize' to '1'
+[09:32:00] Info     - Set Event-Prop 'DecStepSize' to '1'
+[09:32:00] Info     - Set Event-Prop 'Register' to default 'NULL'
+[09:32:00] Info   At Event 'DTC_0x000003_Event' EventImport: false DebounceType == Counter 
+[09:32:00] Info     - Set Event-Prop 'JumpUp' to 'Yes'
+[09:32:00] Info     - Set Event-Prop 'JumpDown' to 'No'
+[09:32:00] Info     - Set Event-Prop 'IncStepSize' to '1'
+[09:32:00] Info     - Set Event-Prop 'DecStepSize' to '1'
+[09:32:00] Info     - Set Event-Prop 'Register' to default 'NULL'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep FaultMemory3 (completed in 0.015s (15ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep FaultMemory4 >>>>>>>>>>>>>
+[09:32:00] Info   At Event 'DTC_0x000002_Event' Microsar: true 
+[09:32:00] Info     - Set Event-Prop 'HealingCycle' to 'DEM_POWER' using 'Power'
+[09:32:00] Info   At Event 'DTC_0x000003_Event' Microsar: true 
+[09:32:00] Info     - Set Event-Prop 'HealingCycle' to 'DEM_OBD_DCY' using 'ObdDcy'
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep FaultMemory4 (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep FaultMemory5 >>>>>>>>>>>>>
+[09:32:00] Info   At DTC 0x2 
+[09:32:00] Info     - Set DTC-Prop 'AltQualifier' to ''
+[09:32:00] Info   At DTC 0x3 
+[09:32:00] Info     - Set DTC-Prop 'AltQualifier' to ''
+[09:32:00] Info   * Merging Debounce Algorithms
+[09:32:00] Info        - Algorithm 'DTC_0x000002_DebounceAlgorithmProperties' has 1 dublicate(s)
+[09:32:00] Info   * Merging Operation Cycles
+[09:32:00] Info   * Merging Warning Indicators
+[09:32:00] Info   * Merging Enable/Storage/Clear Conditions
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep FaultMemory5 (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep Obd >>>>>>>>>>>>>
+[09:32:00] Info   * Building OBD Service Pids
+[09:32:00] Info   * Building OBD Service Monitor Identifier
+[09:32:00] Info   * Building OBD Service Rids
+[09:32:00] Info   * Building OBD Service Vehicle Infos
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep Obd (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   >>>>>>>>>>>>> ShapingStep CleanUp >>>>>>>>>>>>>
+[09:32:00] Info   * Finding duplicated sub-services in clean-up... 
+[09:32:00] Info   * Shaping Memory Identifiers, use prefix: true
+[09:32:00] Info   <<<<<<<<<<<<< ShapingStep CleanUp (completed in 0.000s (0ms) <<<<<<<<<<<<<
+[09:32:00] Info   <<<<<<<<<<<<< SHAPING finished after 0.172s (172ms) <<<<<<<<<<<<<
+[09:32:00] Warn   Calling obsolete AR-Shaper
+[09:32:00] Info   Exporting ECUC module configurations to file: C:\Users\23079\AppData\Local\Temp\DaVinci\Cfg-4389049\DiagnosticsImportService\1732584719301-0\DiagnosticsDescriptionData1429534337773211773.xml
+[09:32:00] Info   ----> Create ECUC from imported diagnostic data.
+[09:32:00] Note   Using EcucEx-Parameter 'DemDidQualifierMode' = 'R19' (default)
+[09:32:00] Note   Using EcucEx-Parameter 'DcmQualifierMode' = 'R19' (default)
+[09:32:00] Info   ----> STEP 1: Create ECUC model.
+[09:32:00] Info   Creating Dcm module configuration...
+[09:32:00] Info   Creating Dem module configuration...
+[09:32:00] Info   <---- STEP 1: Finished.
+[09:32:00] Info   ----> STEP 2: Postprocess created ECUC model.
+[09:32:00] Info   ----> Transform imported object qualifiers/shortnames to match AUTOSAR IDENTIFIER pattern restriction (except length limit)
+[09:32:00] Info   <---- Finished transforming shortnames
+[09:32:00] Info   ----> Ensure uniqueness of container shortnames within their scope
+[09:32:00] Info   <---- Finished ensuring uniqueness of container shortnames
+[09:32:00] Info   ----> Truncate shortnames whose length exceeds the 128 character limit for AUTOSAR shortnames
+[09:32:00] Info   <---- Finished truncating shortnames
+[09:32:00] Info   ----> Resolve reference parameters
+[09:32:00] Info   <---- Finished resolving reference parameters
+[09:32:00] Info   <---- STEP 2: Finished.
+[09:32:00] Info   ----> STEP 3: Serialize ECUC model to XML.
+[09:32:00] Info   <---- STEP 3: Finished.
+[09:32:00] Info   <---- Finished creation of ECUC from imported diagnostic data.
+[09:32:00] Info   <<<<<<<<<<<<< Meta-EcuC Export finished after 0.031
+[09:32:00] Info   <---- Process of diagnostic specification.

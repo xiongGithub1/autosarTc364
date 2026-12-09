@@ -1,0 +1,413 @@
+﻿==== page 8 ====
+TLF35584
+Pin Configuration  
+Data Sheet 8 Rev. 2.0, 2017-03-16
+ 
+3 Pin Configuration
+3.1 Pin Assignment - PG-VQFN-48
+Figure 2 Pin Configuration - PG-VQFN-48
+3.2 Pin Definitions and Functions - PG-VQFN-48
+Pin Symbol Function
+1 BSG Boost driver ground:
+Connect this pin to ground at the low side of an external current sense resistor to 
+decouple the driver noise from the sensitive ground. If step up pre regulator option 
+is not used, connect to ground.
+2 VST Supply voltage standby regulator, input:
+Connect this input to supply (battery) voltage with reverse protection diode and 
+capacitor between pin and ground. An EMC filter is recommended. 
+3E N A Enable Input: 
+A positive edge signal at this pin will wake the device. In case of not used connect 
+to ground.
+4W A K Wake/Inhibit Input: 
+A high level signal of defined length at this pin will wake the device. In case of not 
+used, connect to ground.
+E
+SDI 12
+RSL  48
+FB1  37
+13  SDO
+24  FRE
+25  STU
+36  n.c.
+E
+E
+E
+n.c.  39
+PG2  40
+PG1  41
+SW1  42
+n.c.  43
+n.c.  44
+VS1  45
+DRG  46
+RSH  47
+FB2  38
+22  MPS
+21  EVC
+20  ERR
+19  SYN
+18  INT
+17  ROT
+16  WDI
+15  SCS
+14  SCL
+23  SEC
+34  n.c.
+33  QT1
+32  QT2
+31  QCO
+30  QUC
+29  QVR
+28  AG3
+27  GST
+26  VCI
+35  n.c.
+SS2 10
+AGS2   9
+AGS1   8
+AG2   7
+AG1   6
+QST   5
+WAK   4
+ENA   3
+VST   2
+BSG   1
+SS1 11
+
+==== page 9 ====
+TLF35584
+Pin Configuration  
+Data Sheet 9 Rev. 2.0, 2017-03-16
+ 
+5Q S T Output standby LDO: 
+Connect a capacitor as close as possible to pin.
+6A G 1 Analogue ground, pin 1: 
+Connect this pin directly (low ohmic and low inductive) to ground.
+7A G 2 Analogue ground, pin 2: 
+Connect this pin directly (low ohmic and low inductive) to ground.
+8A G S 1 Analogue ground, safety, pin 1: 
+Connect this pin directly (low ohmic and low inductive) to ground. 
+In case a safety switch is used, connect directly to the source of the NMOS used.
+9A G S 2 Analogue ground, safety, pin 2:
+Connect this pin directly (low ohmic and low inductive) to ground. 
+In case a safety switch is used, connect directly to the source of the NMOS used.
+10 SS2 Safe state signal 2: 
+Safe state output signal 2, sets the application into a safe state. Signal is delayed 
+against SS1, delay can be adjusted via SPI command.
+11 SS1 Safe state signal 1: 
+Safe state output signal 1, sets the application into a safe state.
+12 SDI Serial peripheral interface, signal data input: 
+SPI signalling port, connect to SPI port 鈥渄ata output鈥?of micro processor to receive 
+commands during SPI communication.
+13 SDO Serial peripheral interface, signal data output: 
+SPI signalling port, connect to SPI port 鈥渄ata input鈥?of micro processor to send 
+status information during SPI communication.
+14 SCL Serial peripheral interface, signal clock: 
+SPI signalling port, connect to SPI port 鈥渃lock鈥?of micro processor to clock the 
+device for SPI communication.
+15 SCS Serial peripheral interface, signal chip select: 
+SPI signalling port, connect to SPI port 鈥渃hip select鈥?of micro processor to address 
+the device for SPI communication.
+16 WDI Watchdog input, trigger signal: 
+Input for trigger signal, connect the 鈥渢rigger signal output鈥?of the micro processor to 
+this pin. In case of not used, leave open (internal pull-down).
+17 ROT Reset output:
+Open drain structure with internal pull-up current source. A low signal at this pin 
+indicates a reset event.
+18 INT Interrupt signal: 
+Push-pull-stage. A low pulse at this pin indicates an interrupt, the micro processor 
+shall read out the SPI status registers. Connect to a non maskable interrupt port 
+(NMI) of the micro processor core supply voltage.
+19 SYN Synchronization output signal:
+Connect this output to the optional external switch mode post regulator 
+synchronization input. The signal delivers the step down regulator switching 
+frequency either in phase or shifted by 180掳 (selectable via SPI command). The 
+switch mode post regulator shall synchronize to the rising edge. If not used, leave 
+open.
+Pin Symbol Function
+
+==== page 10 ====
+TLF35584
+Pin Configuration  
+Data Sheet 10 Rev. 2.0, 2017-03-16
+ 
+20 ERR Error signal input: 
+Input for error signal from micro processor safety managing unit (SMU, internal 
+failure detection of the micro processor). Connect the 鈥渆rror signal output鈥?of the 
+micro processor to this pin. 
+21 EVC Enable external post regulator for core supply:
+Connect this pin to the enable input of the external post regulator. If not used, leave 
+open.
+22 MPS Microcontroller programming support pin: 
+Pull down this pin to ground for operation. Optionally, this pin can be used for 
+microcontroller debugging and programming purposes. For details please refer to 
+Chapter 11.7.
+23 SEC Configuration pin for external post regulator for core supply:
+Connect this pin to ground if the option external post regulator is not used. If the 
+option external post regulator is used, leave open.
+24 FRE Frequency adjustment pin: 
+Connect pin to ground for low frequency range or leave open for high frequency 
+range.
+25 STU Configuration pin for step up converter:
+Connect this pin to ground if the option step up pre regulator is not used. If the 
+option step up pre regulator is used, leave open.
+26 VCI Input for optional external post regulator output voltage (core supply): 
+Connect an external resistor divider to adjust the over and under voltage 
+thresholds of reset output signal ROT.
+If the option external post regulator is not used, leave open.
+27 GST Gate stress pin: 
+Not for customer use. Connect this pin directly (low ohmic and low inductive) to 
+ground.
+28 AG3 Analogue ground, pin 3: 
+Connect this pin directly (low ohmic and low inductive) to ground.
+29 QVR Output voltage reference: 
+Connect a capacitor as close as possible to pin.
+30 QUC Output LDO_uC supply (micro processor supply): 
+Connect a capacitor as close as possible to pin.
+31 QCO Output LDO_communication supply: 
+Connect a capacitor as close as possible to pin.
+32 QT2 Output tracker 2: 
+Connect a capacitor as close as possible to pin.
+33 QT1 Output tracker 1: 
+Connect a capacitor as close as possible to pin.
+34 N.C. Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+Pin Symbol Function
+
+==== page 11 ====
+TLF35584
+Pin Configuration  
+Data Sheet 11 Rev. 2.0, 2017-03-16
+ 
+35 N.C. Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+36 N.C. Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+37 FB1 Step down pre regulator feedback input plus input for linear post regulators 
+and trackers, pin 1: 
+Connect the capacitor of the step down pre regulator output filter with low ohmic 
+and low inductive connection straight to this pin. Always connect in parallel with pin 
+FB2.
+38 FB2 Step down pre regulator feedback input plus input for linear post regulators 
+and trackers, pin 2: 
+Connect the capacitor of the step down pre regulator output filter with low ohmic 
+and low inductive connection straight to this pin. Always connect in parallel with pin 
+FB1.
+39 N.C. Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+40 PG2 Step down pre regulator power ground, pin 2: 
+Connect this pin straight (low ohmic and low inductive) to ground and pre regulator 
+output capacitor minus. Always connect in parallel with pin PG1.
+41 PG1 Step down pre regulator power ground, pin 1: 
+Connect this pin straight (low ohmic and low inductive) to ground and pre regulator 
+output capacitor minus. Always connect in parallel with pin PG2.
+42 SW1 Step down pre regulator power stage output: 
+Connect this pin straight (low ohmic and low inductive) to the pre regulator output 
+filter.
+43 N.C. Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+44 N.C. Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+45 VS1 Supply voltage step down pre regulator input:
+Connect this input to the output of the step up pre regulator. If step up pre regulator 
+option is not used, connect to supply (battery) voltage with reverse protection 
+diode and capacitor between pin and ground. An EMC filter is recommended. 
+Pin Symbol Function
+
+==== page 12 ====
+TLF35584
+Pin Configuration  
+Data Sheet 12 Rev. 2.0, 2017-03-16
+ 
+46 DRG Driver output for external step up regulator power stage, connect to gate:
+Gate of low side switch of step up pre regulator: Connect to the gate of an external 
+N-channel mosfet, line to be straight and as short as possible. If step up pre 
+regulator option is not used, leave open.
+47 RSH Sense resistor for external step up regulator power stage, high side:
+Connect this pin to the high side of an external current sense resistor to determine 
+the maximum current threshold through the external N-channel mosfet. If step up 
+pre regulator option is not used, connect to ground.
+48 RSL Sense resistor for external step up regulator power stage, low side:
+Connect this pin to the low side of an external current sense resistor to determine 
+the maximum current threshold through the external N-channel mosfet. If step up 
+pre regulator option is not used, connect to ground.
+EP1 Edge pin no 1: 
+Keep area below this pin free of ground or other signals, do not solder this pin to 
+ground or any other signal. This pin must be kept free of soldering. 
+EP2 Edge pin no 2: 
+Keep area below this pin free of ground or other signals, do not solder this pin to 
+ground or any other signal. This pin must be kept free of soldering. 
+EP3 Edge pin no 3: 
+Keep area below this pin free of ground or other signals, do not solder this pin to 
+ground or any other signal. This pin must be kept free of soldering. 
+EP4 Edge pin no 4: 
+Keep area below this pin free of ground or other signals, do not solder this pin to 
+ground or any other signal. This pin must be kept free of soldering.
+Coolin
+g Tab
+GND Cooling Tab.
+Connect externally to GND and heat sink area.
+Pin Symbol Function
+
+==== page 13 ====
+TLF35584
+Pin Configuration  
+Data Sheet 13 Rev. 2.0, 2017-03-16
+ 
+3.3 Pin Assignment - PG-LQFP-64
+Figure 3 Pin Configuration - PG-LQFP-64
+3.4 Pin Definitions and Functions - PG-LQFP-64
+Pin Symbol Function
+1R S L Sense resistor for external step up regulator power stage, low side:
+Connect this pin to the low side of an external current sense resistor to determine 
+the maximum current threshold through the external N-channel mosfet. If step up 
+pre regulator option is not used, connect to ground.
+2 BSG Boost driver ground:
+Connect this pin to ground at the low side of an external current sense resistor to 
+decouple the driver noise from the sensitive ground. If step up pre regulator option 
+is not used, connect to ground.
+3N . C . Internally not connected:
+This pin is electrically not connected internally and can be kept open/floating, 
+connected to GND or any other signal. Consider neighboring signals for potential 
+failures.
+FB4
+AG4
+PG2
+PG1
+n.c.
+n.c.
+SW2
+SW1
+n.c.
+n.c.
+VS2
+VS1
+n.c.
+n.c.
+DRG
+RSH
+RSL
+BSG
+n.c.
+n.c.
+VST
+n.c.
+ENA
+WAK
+n.c.
+QST
+AG1
+AGS1
+AGS2
+n.c.
+SS2
+SS1
+SDI
+SDO
+SCL
+SCS
+WDI
+ROT
+INT
+SYN
+ERR
+EVC
+MPS
+SEC
+FRE
+STU
+VCI
+GST
+n.c.
+n.c.
+AG2
+AG3
+n.c.
+QVR
+QUC
+SQUC
+QCO
+QT2
+SQT2
+SQT1
+QT1
+FB1
+FB2
+FB3
+32
+31
+30
+29
+28
+27
+26
+25
+24
+23
+22
+21
+20
+19
+18
+17
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+48
+47
+46
+45
+44
+43
+42
+41
+40
+39
+38
+37
+36
+35
+34
+33
+

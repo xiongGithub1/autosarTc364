@@ -6,17 +6,93 @@
       <SHORT-NAME>ComponentTypes</SHORT-NAME>
       <ELEMENTS>
         <ECU-ABSTRACTION-SW-COMPONENT-TYPE UUID="16B82D5C-4EBA-453C-BFD2-416056A2E284">
-          <SHORT-NAME>IowHa</SHORT-NAME>
+          <SHORT-NAME>IoHwAb_core0</SHORT-NAME>
+          <PORTS>
+            <P-PORT-PROTOTYPE UUID="A5414CA0-3F61-4257-B2A9-1E8A2A90D2E6">
+              <SHORT-NAME>Pp_IoHwAb_AdcValues_core0</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <NONQUEUED-SENDER-COM-SPEC>
+                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/IF_IoHwAb_AdcValues_core0/IoHwAb_AdcValues</DATA-ELEMENT-REF>
+                  <INIT-VALUE>
+                    <RECORD-VALUE-SPECIFICATION>
+                      <FIELDS>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>kl15_voltage</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>mosTemp1</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>mosTemp2</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                      </FIELDS>
+                    </RECORD-VALUE-SPECIFICATION>
+                  </INIT-VALUE>
+                </NONQUEUED-SENDER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/IF_IoHwAb_AdcValues_core0</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+          </PORTS>
           <INTERNAL-BEHAVIORS>
             <SWC-INTERNAL-BEHAVIOR UUID="3503DB4B-F4EA-4999-95FD-9495AF824853">
-              <SHORT-NAME>IowHa_InternalBehavior</SHORT-NAME>
+              <SHORT-NAME>IoHwAb_core0_InternalBehavior</SHORT-NAME>
+              <DATA-TYPE-MAPPING-REFS>
+                <DATA-TYPE-MAPPING-REF DEST="DATA-TYPE-MAPPING-SET">/ComponentTypes/DataTypeMappingSets/UserDataTypeMappingSet</DATA-TYPE-MAPPING-REF>
+              </DATA-TYPE-MAPPING-REFS>
+              <EVENTS>
+                <TIMING-EVENT UUID="8D08EA6E-3500-4008-A75F-B8999A4EC671">
+                  <SHORT-NAME>TMT_Runnable_10ms</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/IoHwAb_core0/IoHwAb_core0_InternalBehavior/IoHwAb_Runnable_10ms</START-ON-EVENT-REF>
+                  <PERIOD>0.01</PERIOD>
+                </TIMING-EVENT>
+                <INIT-EVENT UUID="FBB68E5B-F39F-42B9-9029-0CEF61729193">
+                  <SHORT-NAME>IoHwAb_InitEvent</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/IoHwAb_core0/IoHwAb_core0_InternalBehavior/IoHwAb_Init</START-ON-EVENT-REF>
+                </INIT-EVENT>
+              </EVENTS>
+              <RUNNABLES>
+                <RUNNABLE-ENTITY UUID="CB06AC58-AD72-4E73-99ED-6D48CFD011E5">
+                  <SHORT-NAME>IoHwAb_Runnable_10ms</SHORT-NAME>
+                  <DATA-SEND-POINTS>
+                    <VARIABLE-ACCESS UUID="47ABCC92-A7BC-4074-9B2D-3B80BFC21386">
+                      <SHORT-NAME>SEND_Pp_IoHwAb_AdcValues_IoHwAb_AdcValues</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/IoHwAb_core0/Pp_IoHwAb_AdcValues_core0</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/IF_IoHwAb_AdcValues_core0/IoHwAb_AdcValues</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                  </DATA-SEND-POINTS>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="DA2F0C28-0689-4008-A50E-9502EB9C6DAE">
+                  <SHORT-NAME>IoHwAb_Init</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="edve:RunnableKind">
+                        <SD>InitRunnable</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                </RUNNABLE-ENTITY>
+              </RUNNABLES>
               <SUPPORTS-MULTIPLE-INSTANTIATION>false</SUPPORTS-MULTIPLE-INSTANTIATION>
             </SWC-INTERNAL-BEHAVIOR>
           </INTERNAL-BEHAVIORS>
         </ECU-ABSTRACTION-SW-COMPONENT-TYPE>
         <SWC-IMPLEMENTATION UUID="B2F6623F-0043-449F-8805-C81BADEA277F">
-          <SHORT-NAME>IowHa_Implementation</SHORT-NAME>
-          <BEHAVIOR-REF DEST="SWC-INTERNAL-BEHAVIOR">/ComponentTypes/IowHa/IowHa_InternalBehavior</BEHAVIOR-REF>
+          <SHORT-NAME>IoHwAb_core0_Implementation</SHORT-NAME>
+          <BEHAVIOR-REF DEST="SWC-INTERNAL-BEHAVIOR">/ComponentTypes/IoHwAb_core0/IoHwAb_core0_InternalBehavior</BEHAVIOR-REF>
         </SWC-IMPLEMENTATION>
       </ELEMENTS>
     </AR-PACKAGE>

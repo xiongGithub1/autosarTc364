@@ -36,54 +36,6 @@
                                   <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU-GROUP">/IPDUGroup/MyECU_oCAN00_Tx</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/msg_Receive_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/msg_Transmit_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/msg_Receive_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/msg_Transmit_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_RearInteriorLight_omsg_Transmit_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_State_RearInteriorLight_omsg_Receive_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_State_RearLeftDoor_omsg_Receive_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_State_RearRightDoor_omsg_Receive_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/msg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/msg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/ElectricAngle_omsg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/Id_Ref_omsg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/Iq_Ref_omsg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/MotorMode_omsg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/tle9180_Ov_Fault_omsg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/Vbus_omsg_MotorStatus_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
                                   <FIBEX-ELEMENT-REF DEST="CAN-TP-CONFIG">/TP/CAN00_CAN</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
@@ -120,36 +72,708 @@
                                   <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/msg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/msg_nm_RearECU_oCAN00</FIBEX-ELEMENT-REF>
-                                </FIBEX-ELEMENT-REF-CONDITIONAL>
-                                <FIBEX-ELEMENT-REF-CONDITIONAL>
                                   <FIBEX-ELEMENT-REF DEST="NM-PDU">/PDU/msg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="NM-PDU">/PDU/msg_nm_RearECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/EMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_NM_MyECU_UserData_0_omsg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/EMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_NM_MyECU_UserData_1_omsg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/EMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_NM_MyECU_UserData_2_omsg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/msg_nm_SCDM_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_NM_MyECU_UserData_3_omsg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/SCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_NM_MyECU_UserData_4_omsg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="CAN-FRAME">/CanFrame/TST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                                 <FIBEX-ELEMENT-REF-CONDITIONAL>
-                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/sig_NM_MyECU_UserData_5_omsg_nm_MyECU_oCAN00</FIBEX-ELEMENT-REF>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/EMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/EMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/EMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/SCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-I-PDU">/PDU/TST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="NM-PDU">/PDU/msg_nm_SCDM_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ActualForce_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ActualId_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ActualIq_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ActualPos_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ActualSpeed_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_BLDC_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_BrakingState_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_BrkVld_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_CRC_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ActualForce_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ActualId_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ActualIq_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ActualPos_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ActualSpeed_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_BLDC_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_en_pmsm_st_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_en_working_mode_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FaultCode_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_APPLY_TIMEOUT_FLT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_CALI_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_CRC_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_RELEASE_TIMEOUT_FLT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_TOUCHPOINT_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_VALUE_INVALID_FLT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_FORCE_ZERO_SIGNAL_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ForceSensorAlive_Cnt_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ForceSensorCRC_Cnt_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_GATEDRV_SEN_OC_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_GATEDRV_SHT_BAT_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_GATEDRV_SHT_GND_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_GATEDRV_UV_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_GATEDRV_VDS_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_GATEDRV_VGS_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_ID_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_KL15_Vol_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_KL30_Vol_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_MCU_OVTEMP_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_MCUTemp_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_MOS_OVTEMP_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_MosTemp_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_MOTOR_OVTEMP_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_MotorTemp_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_OVTEMP_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PARK_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_park_mode_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PARK_MOTOR_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PARK_MOTOR_OC_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PARK_MOTOR_OPEN_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PARK_MOTOR_SHORT_BAT_FLT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PARK_MOTOR_SHORT_GND_FLT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_parkMotor_OpenFault_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_parkMotor_ShortBatFault_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_parkMotor_ShortGNDFault_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_parkMotor_VDSFault_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_parkMotor_WorkOpenFault_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_PDB_SEQUENCE_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_POWER_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_POWER_OV_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_POWER_UV_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_run_ctrl_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_SCREW_STUCK_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_STUCK_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_Target_Force_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_Target_Gap_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TargetId_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TargetIq_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TargetPos_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TargetPosCal_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TargetSpeed_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TLE9180_DiagA_Reg_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TLE9180_DiagB_Reg_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TLE9180_DiagC_Reg_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_TLE9180_Fault_Reg_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_Ud_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_UNPARK_FAULT_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_Uq_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_WheelSpeed_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Dbg_WheelSpeed_Rpm_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ElectricAngle_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FaultCode_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_APPLY_TIMEOUT_FLT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_CALI_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_CRC_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_RELEASE_TIMEOUT_FLT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_TOUCHPOINT_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_VALUE_INVALID_FLT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_FORCE_ZERO_SIGNAL_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ForceValid_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_GATEDRV_SEN_OC_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_GATEDRV_SHT_BAT_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_GATEDRV_SHT_GND_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_GATEDRV_UV_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_GATEDRV_VDS_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_GATEDRV_VGS_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ID_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_KL15_Vol_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_KL30_Vol_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MCU_OVTEMP_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MCUTemp_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MOS_OVTEMP_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MosTemp_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MOTOR_OPEN_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MOTOR_OVTEMP_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_MotorTemp_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_OVTEMP_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_PARK_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_PARK_MOTOR_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_PARK_MOTOR_OC_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_PARK_MOTOR_OPEN_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ParkingState_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_ParkValid_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_PDB_SEQUENCE_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_POWER_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_POWER_OV_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_POWER_UV_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_RC_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_SCREW_STUCK_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_SelfLearnState_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_STUCK_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_TLE9180_DiagA_Reg_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_TLE9180_DiagB_Reg_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_TLE9180_Fault_Reg_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Ud_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_UNPARK_FAULT_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Uq_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_Vbus_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/EMB_WorkingState_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_BrkCmdForce_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_BrkCmdVld_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_CRC_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_ModeReq_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_ParkReq_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_ParkReqVld_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/SCDM_RC_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/TST_MotorModeReq_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/TST_OutputEnable_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/TST_TargetId_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/TST_TargetIq_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/TST_TargetPos_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL">/ISignal/TST_TargetSpeed_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_BrkCmd_oSCDM_BrkCmd_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgElec_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgFlt_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgForce_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgGap_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgGateDrvReg_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgMech_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgState_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgSupply_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_DbgTemp_oEMB_Dbg_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_ForceFlt_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_GateDrvFlt_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_GateDrvReg_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_MotorFbk_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_ParkFlt_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_PwrSup_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_PwrTempFlt_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_Status_oEMB_CtrlFbk_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_TempSns_oEMB_CondFault_oCAN00</FIBEX-ELEMENT-REF>
+                                </FIBEX-ELEMENT-REF-CONDITIONAL>
+                                <FIBEX-ELEMENT-REF-CONDITIONAL>
+                                  <FIBEX-ELEMENT-REF DEST="I-SIGNAL-GROUP">/ISignal/SG_G_TstCmd_oTST_MotorCmd_oCAN00</FIBEX-ELEMENT-REF>
                                 </FIBEX-ELEMENT-REF-CONDITIONAL>
                               </FIBEX-ELEMENTS>
                               <MAPPINGS>
                                 <SYSTEM-MAPPING UUID="6e87d97f-d0c1-4fff-8ac7-0e3f0737b8ac">
                                   <SHORT-NAME>MAPPINGS</SHORT-NAME>
+                                  <DATA-MAPPINGS>
+                                    <SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                      <DATA-ELEMENT-IREF>
+                                        <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/SYSTEM/COMPOSITIONTYPE</CONTEXT-COMPOSITION-REF>
+                                        <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_DbgTemp</CONTEXT-PORT-REF>
+                                        <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_DbgTemp/SG_G_DbgTemp</TARGET-DATA-PROTOTYPE-REF>
+                                      </DATA-ELEMENT-IREF>
+                                      <SIGNAL-GROUP-REF DEST="SYSTEM-SIGNAL-GROUP">/Signal/SG_G_DbgTemp</SIGNAL-GROUP-REF>
+                                      <TYPE-MAPPING>
+                                        <SENDER-REC-RECORD-TYPE-MAPPING>
+                                          <RECORD-ELEMENT-MAPPINGS>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_DbgTemp_adt/EMB_Dbg_MCUTemp</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_MCUTemp</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_DbgTemp_adt/EMB_Dbg_MosTemp</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_MosTemp</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_DbgTemp_adt/EMB_Dbg_MotorTemp</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_MotorTemp</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                          </RECORD-ELEMENT-MAPPINGS>
+                                        </SENDER-REC-RECORD-TYPE-MAPPING>
+                                      </TYPE-MAPPING>
+                                    </SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                    <SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                      <DATA-ELEMENT-IREF>
+                                        <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/SYSTEM/COMPOSITIONTYPE</CONTEXT-COMPOSITION-REF>
+                                        <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_MotorFbk</CONTEXT-PORT-REF>
+                                        <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_MotorFbk/SG_G_MotorFbk</TARGET-DATA-PROTOTYPE-REF>
+                                      </DATA-ELEMENT-IREF>
+                                      <SIGNAL-GROUP-REF DEST="SYSTEM-SIGNAL-GROUP">/Signal/SG_G_MotorFbk</SIGNAL-GROUP-REF>
+                                      <TYPE-MAPPING>
+                                        <SENDER-REC-RECORD-TYPE-MAPPING>
+                                          <RECORD-ELEMENT-MAPPINGS>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualId</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_ActualId</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualIq</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_ActualIq</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualPos</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_ActualPos</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualSpeed</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_ActualSpeed</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_ElectricAngle</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_ElectricAngle</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_Ud</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Ud</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_Uq</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Uq</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_MotorFbk_adt/EMB_Vbus</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Vbus</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                          </RECORD-ELEMENT-MAPPINGS>
+                                        </SENDER-REC-RECORD-TYPE-MAPPING>
+                                      </TYPE-MAPPING>
+                                    </SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                    <SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                      <DATA-ELEMENT-IREF>
+                                        <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/SYSTEM/COMPOSITIONTYPE</CONTEXT-COMPOSITION-REF>
+                                        <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_TempSns</CONTEXT-PORT-REF>
+                                        <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_TempSns/SG_G_TempSns</TARGET-DATA-PROTOTYPE-REF>
+                                      </DATA-ELEMENT-IREF>
+                                      <SIGNAL-GROUP-REF DEST="SYSTEM-SIGNAL-GROUP">/Signal/SG_G_TempSns</SIGNAL-GROUP-REF>
+                                      <TYPE-MAPPING>
+                                        <SENDER-REC-RECORD-TYPE-MAPPING>
+                                          <RECORD-ELEMENT-MAPPINGS>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TempSns_adt/EMB_MCUTemp</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_MCUTemp</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TempSns_adt/EMB_MosTemp</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_MosTemp</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TempSns_adt/EMB_MotorTemp</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_MotorTemp</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                          </RECORD-ELEMENT-MAPPINGS>
+                                        </SENDER-REC-RECORD-TYPE-MAPPING>
+                                      </TYPE-MAPPING>
+                                    </SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                    <SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                      <DATA-ELEMENT-IREF>
+                                        <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/SYSTEM/COMPOSITIONTYPE</CONTEXT-COMPOSITION-REF>
+                                        <CONTEXT-PORT-REF DEST="R-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_TstCmd</CONTEXT-PORT-REF>
+                                        <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_TstCmd/SG_G_TstCmd</TARGET-DATA-PROTOTYPE-REF>
+                                      </DATA-ELEMENT-IREF>
+                                      <SIGNAL-GROUP-REF DEST="SYSTEM-SIGNAL-GROUP">/Signal/SG_G_TstCmd</SIGNAL-GROUP-REF>
+                                      <TYPE-MAPPING>
+                                        <SENDER-REC-RECORD-TYPE-MAPPING>
+                                          <RECORD-ELEMENT-MAPPINGS>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TstCmd_adt/TST_MotorModeReq</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/TST_MotorModeReq</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TstCmd_adt/TST_OutputEnable</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/TST_OutputEnable</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TstCmd_adt/TST_TargetId</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/TST_TargetId</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TstCmd_adt/TST_TargetIq</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/TST_TargetIq</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TstCmd_adt/TST_TargetPos</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/TST_TargetPos</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <APPLICATION-RECORD-ELEMENT-REF DEST="APPLICATION-RECORD-ELEMENT">/DataTypes/SG_G_TstCmd_adt/TST_TargetSpeed</APPLICATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/TST_TargetSpeed</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                          </RECORD-ELEMENT-MAPPINGS>
+                                        </SENDER-REC-RECORD-TYPE-MAPPING>
+                                      </TYPE-MAPPING>
+                                    </SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                    <SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                      <DATA-ELEMENT-IREF>
+                                        <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/SYSTEM/COMPOSITIONTYPE</CONTEXT-COMPOSITION-REF>
+                                        <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_DbgForce</CONTEXT-PORT-REF>
+                                        <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_DbgForce/SG_G_DbgForce</TARGET-DATA-PROTOTYPE-REF>
+                                      </DATA-ELEMENT-IREF>
+                                      <SIGNAL-GROUP-REF DEST="SYSTEM-SIGNAL-GROUP">/Signal/SG_G_DbgForce</SIGNAL-GROUP-REF>
+                                      <TYPE-MAPPING>
+                                        <SENDER-REC-RECORD-TYPE-MAPPING>
+                                          <RECORD-ELEMENT-MAPPINGS>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <IMPLEMENTATION-RECORD-ELEMENT-REF DEST="IMPLEMENTATION-DATA-TYPE-ELEMENT">/DataTypes/SG_G_DbgForce/EMB_Dbg_ActualForce</IMPLEMENTATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_ActualForce</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <IMPLEMENTATION-RECORD-ELEMENT-REF DEST="IMPLEMENTATION-DATA-TYPE-ELEMENT">/DataTypes/SG_G_DbgForce/EMB_Dbg_ForceSensorAlive_Cnt</IMPLEMENTATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_ForceSensorAlive_Cnt</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <IMPLEMENTATION-RECORD-ELEMENT-REF DEST="IMPLEMENTATION-DATA-TYPE-ELEMENT">/DataTypes/SG_G_DbgForce/EMB_Dbg_ForceSensorCRC_Cnt</IMPLEMENTATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_ForceSensorCRC_Cnt</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                            <SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                              <IMPLEMENTATION-RECORD-ELEMENT-REF DEST="IMPLEMENTATION-DATA-TYPE-ELEMENT">/DataTypes/SG_G_DbgForce/EMB_Dbg_Target_Force</IMPLEMENTATION-RECORD-ELEMENT-REF>
+                                              <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Signal/EMB_Dbg_Target_Force</SYSTEM-SIGNAL-REF>
+                                            </SENDER-REC-RECORD-ELEMENT-MAPPING>
+                                          </RECORD-ELEMENT-MAPPINGS>
+                                        </SENDER-REC-RECORD-TYPE-MAPPING>
+                                      </TYPE-MAPPING>
+                                    </SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING>
+                                  </DATA-MAPPINGS>
                                 </SYSTEM-MAPPING>
                               </MAPPINGS>
                               <ROOT-SOFTWARE-COMPOSITIONS>
@@ -173,6 +797,240 @@
                                   <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
                                 </ANNOTATION>
                               </ANNOTATIONS>
+                              <PORTS>
+                                <P-PORT-PROTOTYPE UUID="a0d45028-5d38-4a08-8805-e8b20233b775">
+                                  <SHORT-NAME>SG_G_DbgTemp</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDED-COM-SPECS>
+                                    <NONQUEUED-SENDER-COM-SPEC>
+                                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_DbgTemp/SG_G_DbgTemp</DATA-ELEMENT-REF>
+                                      <INIT-VALUE>
+                                        <RECORD-VALUE-SPECIFICATION>
+                                          <FIELDS>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_MCUTemp</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_MosTemp</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_MotorTemp</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                          </FIELDS>
+                                        </RECORD-VALUE-SPECIFICATION>
+                                      </INIT-VALUE>
+                                    </NONQUEUED-SENDER-COM-SPEC>
+                                  </PROVIDED-COM-SPECS>
+                                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/SG_G_DbgTemp</PROVIDED-INTERFACE-TREF>
+                                </P-PORT-PROTOTYPE>
+                                <P-PORT-PROTOTYPE UUID="e0ec9fb2-055f-4c95-abbd-8c50400efa69">
+                                  <SHORT-NAME>SG_G_MotorFbk</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDED-COM-SPECS>
+                                    <NONQUEUED-SENDER-COM-SPEC>
+                                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_MotorFbk/SG_G_MotorFbk</DATA-ELEMENT-REF>
+                                      <INIT-VALUE>
+                                        <RECORD-VALUE-SPECIFICATION>
+                                          <FIELDS>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_ActualId</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_ActualIq</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_ActualPos</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_ActualSpeed</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_ElectricAngle</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Ud</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Uq</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Vbus</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                          </FIELDS>
+                                        </RECORD-VALUE-SPECIFICATION>
+                                      </INIT-VALUE>
+                                    </NONQUEUED-SENDER-COM-SPEC>
+                                  </PROVIDED-COM-SPECS>
+                                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/SG_G_MotorFbk</PROVIDED-INTERFACE-TREF>
+                                </P-PORT-PROTOTYPE>
+                                <P-PORT-PROTOTYPE UUID="10654381-3386-4bb8-a5b6-2712ab7e2a15">
+                                  <SHORT-NAME>SG_G_TempSns</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDED-COM-SPECS>
+                                    <NONQUEUED-SENDER-COM-SPEC>
+                                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_TempSns/SG_G_TempSns</DATA-ELEMENT-REF>
+                                      <INIT-VALUE>
+                                        <RECORD-VALUE-SPECIFICATION>
+                                          <FIELDS>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_MCUTemp</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_MosTemp</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_MotorTemp</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                          </FIELDS>
+                                        </RECORD-VALUE-SPECIFICATION>
+                                      </INIT-VALUE>
+                                    </NONQUEUED-SENDER-COM-SPEC>
+                                  </PROVIDED-COM-SPECS>
+                                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/SG_G_TempSns</PROVIDED-INTERFACE-TREF>
+                                </P-PORT-PROTOTYPE>
+                                <R-PORT-PROTOTYPE UUID="ebd30bc7-4a9b-4f8e-ab1d-6d7a38bf527b">
+                                  <SHORT-NAME>SG_G_TstCmd</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <REQUIRED-COM-SPECS>
+                                    <NONQUEUED-RECEIVER-COM-SPEC>
+                                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_TstCmd/SG_G_TstCmd</DATA-ELEMENT-REF>
+                                      <ALIVE-TIMEOUT>0</ALIVE-TIMEOUT>
+                                      <INIT-VALUE>
+                                        <RECORD-VALUE-SPECIFICATION>
+                                          <FIELDS>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>TST_MotorModeReq</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>TST_OutputEnable</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>TST_TargetId</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>TST_TargetIq</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>TST_TargetPos</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>TST_TargetSpeed</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                          </FIELDS>
+                                        </RECORD-VALUE-SPECIFICATION>
+                                      </INIT-VALUE>
+                                    </NONQUEUED-RECEIVER-COM-SPEC>
+                                  </REQUIRED-COM-SPECS>
+                                  <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/SG_G_TstCmd</REQUIRED-INTERFACE-TREF>
+                                </R-PORT-PROTOTYPE>
+                                <P-PORT-PROTOTYPE UUID="6435ccf5-41e5-4f53-8b80-1f2c4ea48844">
+                                  <SHORT-NAME>SG_G_DbgForce</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDED-COM-SPECS>
+                                    <NONQUEUED-SENDER-COM-SPEC>
+                                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_DbgForce/SG_G_DbgForce</DATA-ELEMENT-REF>
+                                      <INIT-VALUE>
+                                        <RECORD-VALUE-SPECIFICATION>
+                                          <FIELDS>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_ActualForce</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_ForceSensorAlive_Cnt</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_ForceSensorCRC_Cnt</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                            <NUMERICAL-VALUE-SPECIFICATION>
+                                              <SHORT-LABEL>EMB_Dbg_Target_Force</SHORT-LABEL>
+                                              <VALUE>0</VALUE>
+                                            </NUMERICAL-VALUE-SPECIFICATION>
+                                          </FIELDS>
+                                        </RECORD-VALUE-SPECIFICATION>
+                                      </INIT-VALUE>
+                                    </NONQUEUED-SENDER-COM-SPEC>
+                                  </PROVIDED-COM-SPECS>
+                                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/SG_G_DbgForce</PROVIDED-INTERFACE-TREF>
+                                </P-PORT-PROTOTYPE>
+                              </PORTS>
                               <COMPONENTS>
                                 <SW-COMPONENT-PROTOTYPE UUID="1d01c276-c949-40ad-b899-b7a0bca03263">
                                   <SHORT-NAME>Det</SHORT-NAME>
@@ -181,10 +1039,6 @@
                                 <SW-COMPONENT-PROTOTYPE UUID="8dad7314-b692-48a2-83bc-54c1373e5ddd">
                                   <SHORT-NAME>Os_OsCore0_swc</SHORT-NAME>
                                   <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/MICROSAR/Os_swc/ComponentTypes/Os_OsCore0_swc</TYPE-TREF>
-                                </SW-COMPONENT-PROTOTYPE>
-                                <SW-COMPONENT-PROTOTYPE UUID="2ecfeaa2-6c30-4d7d-8e6e-2421a5350db7">
-                                  <SHORT-NAME>BswM</SHORT-NAME>
-                                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/MICROSAR/BswM_swc/ComponentTypes/BswM</TYPE-TREF>
                                 </SW-COMPONENT-PROTOTYPE>
                                 <SW-COMPONENT-PROTOTYPE UUID="1bfb6dfb-0bf9-4ea2-8053-c39a6d0b22f7">
                                   <SHORT-NAME>StartApp</SHORT-NAME>
@@ -282,6 +1136,106 @@
                                   <SHORT-NAME>WdgM_SystemApplication_OsCore0</SHORT-NAME>
                                   <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0</TYPE-TREF>
                                 </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="b640a424-fb8a-4902-9b83-59163a925a11">
+                                  <SHORT-NAME>PowerMgr</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <TYPE-TREF DEST="APPLICATION-SW-COMPONENT-TYPE">/ComponentTypes/PowerMgr</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="d8d74c4b-6e4e-49c6-a371-0565acce8291">
+                                  <SHORT-NAME>BswM</SHORT-NAME>
+                                  <TYPE-TREF DEST="SERVICE-SW-COMPONENT-TYPE">/MICROSAR/BswM_swc/ComponentTypes/BswM</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="5f10a138-9f94-4415-9e98-8baab63ccd24">
+                                  <SHORT-NAME>IoHwAb</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <TYPE-TREF DEST="ECU-ABSTRACTION-SW-COMPONENT-TYPE">/ComponentTypes/IoHwAb_core0</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="3bda4180-df05-4045-88bb-2bf1c7c35bd1">
+                                  <SHORT-NAME>Mos2Temperature</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <TYPE-TREF DEST="SENSOR-ACTUATOR-SW-COMPONENT-TYPE">/ComponentTypes/MosTempSnsr</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="9295ac42-890a-479d-94fe-1384f178f4de">
+                                  <SHORT-NAME>EmbCanTx</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <TYPE-TREF DEST="APPLICATION-SW-COMPONENT-TYPE">/ComponentTypes/EmbCanTx</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="f2e3794c-8785-4445-bf6c-44d3d76ac823">
+                                  <SHORT-NAME>PressureSensor</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <TYPE-TREF DEST="SENSOR-ACTUATOR-SW-COMPONENT-TYPE">/ComponentTypes/PressureSensor</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
+                                <SW-COMPONENT-PROTOTYPE UUID="f12819fe-b604-4293-8cb4-c34e2399716b">
+                                  <SHORT-NAME>IoHwAb_core1</SHORT-NAME>
+                                  <ADMIN-DATA>
+                                    <SDGS>
+                                      <SDG GID="DV:DEV">
+                                        <SD GID="DV:ImportModePreset">Keep</SD>
+                                      </SDG>
+                                    </SDGS>
+                                  </ADMIN-DATA>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <TYPE-TREF DEST="ECU-ABSTRACTION-SW-COMPONENT-TYPE">/ComponentTypes/IoHwAb_core1</TYPE-TREF>
+                                </SW-COMPONENT-PROTOTYPE>
                               </COMPONENTS>
                               <CONNECTORS>
                                 <ASSEMBLY-SW-CONNECTOR UUID="d8fc6b00-c9cf-40ed-b04a-d5a883804ecb">
@@ -361,70 +1315,15 @@
                                     <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorControll/Pp_MotorFaultStatus</TARGET-R-PORT-REF>
                                   </REQUESTER-IREF>
                                 </ASSEMBLY-SW-CONNECTOR>
-                                <ASSEMBLY-SW-CONNECTOR UUID="492615c4-5a05-4720-9778-354affed173d">
-                                  <SHORT-NAME>MotorControll_Pp_MotorCtrlCmd_MotorCdd_Pp_MotorCtrlCmd</SHORT-NAME>
-                                  <ANNOTATIONS>
-                                    <ANNOTATION>
-                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
-                                    </ANNOTATION>
-                                    <ANNOTATION>
-                                      <LABEL>
-                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
-                                      </LABEL>
-                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
-                                    </ANNOTATION>
-                                  </ANNOTATIONS>
-                                  <PROVIDER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorControll</CONTEXT-COMPONENT-REF>
-                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MotorControll/Pp_MotorCtrlCmd</TARGET-P-PORT-REF>
-                                  </PROVIDER-IREF>
-                                  <REQUESTER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorCdd</CONTEXT-COMPONENT-REF>
-                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_MotorCtrlCmd</TARGET-R-PORT-REF>
-                                  </REQUESTER-IREF>
-                                </ASSEMBLY-SW-CONNECTOR>
-                                <ASSEMBLY-SW-CONNECTOR UUID="c9fd2258-867a-4418-bdf9-9709b3b55b24">
-                                  <SHORT-NAME>MotorControll_Pp_MotorCurrentRef_MotorCdd_Pp_MotorCurrentRef</SHORT-NAME>
-                                  <ANNOTATIONS>
-                                    <ANNOTATION>
-                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
-                                    </ANNOTATION>
-                                    <ANNOTATION>
-                                      <LABEL>
-                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
-                                      </LABEL>
-                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
-                                    </ANNOTATION>
-                                  </ANNOTATIONS>
-                                  <PROVIDER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorControll</CONTEXT-COMPONENT-REF>
-                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MotorControll/Pp_MotorCurrentRef</TARGET-P-PORT-REF>
-                                  </PROVIDER-IREF>
-                                  <REQUESTER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorCdd</CONTEXT-COMPONENT-REF>
-                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_MotorCurrentRef</TARGET-R-PORT-REF>
-                                  </REQUESTER-IREF>
-                                </ASSEMBLY-SW-CONNECTOR>
-                                <ASSEMBLY-SW-CONNECTOR UUID="0bebfc11-7195-40c0-a739-f9eb7117b04d">
-                                  <SHORT-NAME>EcuM_StateRequest_EcuMConf_EcuMFixedUserConfig_EcuMFixedUserConfig_StartApp_EcuM_StateRequest</SHORT-NAME>
-                                  <PROVIDER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EcuM</CONTEXT-COMPONENT-REF>
-                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/MICROSAR/EcuM_swc/ComponentTypes/EcuM/StateRequest_EcuMConf_EcuMFixedUserConfig_EcuMFixedUserConfig</TARGET-P-PORT-REF>
-                                  </PROVIDER-IREF>
-                                  <REQUESTER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/StartApp</CONTEXT-COMPONENT-REF>
-                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/StartApp/EcuM_StateRequest</TARGET-R-PORT-REF>
-                                  </REQUESTER-IREF>
-                                </ASSEMBLY-SW-CONNECTOR>
-                                <ASSEMBLY-SW-CONNECTOR UUID="6879a599-4838-4218-ac0b-32c5fc8a7fc5">
-                                  <SHORT-NAME>ComM_UR_CN_CAN00_06ecbb07_StartApp_ComM_UserRequest</SHORT-NAME>
+                                <ASSEMBLY-SW-CONNECTOR UUID="B1C2D3E4-F5A6-4802-9012-POWERMGRCONN01">
+                                  <SHORT-NAME>ComM_UR_CN_CAN00_06ecbb07_PowerMgr_ComM_UserRequest</SHORT-NAME>
                                   <PROVIDER-IREF>
                                     <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/ComM</CONTEXT-COMPONENT-REF>
                                     <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/MICROSAR/ComM_swc/ComponentTypes/ComM/UR_CN_CAN00_06ecbb07</TARGET-P-PORT-REF>
                                   </PROVIDER-IREF>
                                   <REQUESTER-IREF>
-                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/StartApp</CONTEXT-COMPONENT-REF>
-                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/StartApp/ComM_UserRequest</TARGET-R-PORT-REF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/PowerMgr</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/PowerMgr/ComM_UserRequest</TARGET-R-PORT-REF>
                                   </REQUESTER-IREF>
                                 </ASSEMBLY-SW-CONNECTOR>
                                 <ASSEMBLY-SW-CONNECTOR UUID="6cbfabaf-28bb-4e3e-b7d2-f13d53666555">
@@ -581,6 +1480,254 @@
                                     <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/DigApp/DcmEcuReset</TARGET-R-PORT-REF>
                                   </REQUESTER-IREF>
                                 </ASSEMBLY-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="0f67eed8-8fd0-4064-896a-0838f1f997d0">
+                                  <SHORT-NAME>EcuM_StateRequest_EcuMConf_EcuMFixedUserConfig_EcuMFixedUserConfig_PowerMgr_EcuM_StateRequest</SHORT-NAME>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EcuM</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/MICROSAR/EcuM_swc/ComponentTypes/EcuM/StateRequest_EcuMConf_EcuMFixedUserConfig_EcuMFixedUserConfig</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/PowerMgr</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/PowerMgr/EcuM_StateRequest</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="7a9f17e7-e882-4bdc-9b0f-b3732bd9812c">
+                                  <SHORT-NAME>IoHwAb_IF_IoHwAb_AdcValues_PowerMgr_IF_IoHwAb_AdcValues</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/IoHwAb</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/IoHwAb_core0/Pp_IoHwAb_AdcValues_core0</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/PowerMgr</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/PowerMgr/Rp_IoHwAb_AdcValues</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="58633c1a-5667-4db3-8c60-50e4ec67f5e5">
+                                  <SHORT-NAME>IoHwAb_Pp_IoHwAb_AdcValues_Mos2Temperature_IF_IoHwAb_AdcValues</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/IoHwAb</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/IoHwAb_core0/Pp_IoHwAb_AdcValues_core0</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Mos2Temperature</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MosTempSnsr/IF_IoHwAb_AdcValues</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <DELEGATION-SW-CONNECTOR UUID="5c37a548-6b7e-490d-bba0-a590c5248969">
+                                  <SHORT-NAME>EmbCanTx_SG_G_DbgTemp_SG_G_DbgTemp</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <INNER-PORT-IREF>
+                                    <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</CONTEXT-COMPONENT-REF>
+                                      <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/EmbCanTx/SG_G_DbgTemp</TARGET-P-PORT-REF>
+                                    </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  </INNER-PORT-IREF>
+                                  <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_DbgTemp</OUTER-PORT-REF>
+                                </DELEGATION-SW-CONNECTOR>
+                                <DELEGATION-SW-CONNECTOR UUID="3179ac57-20ae-49fc-a517-6a210417e663">
+                                  <SHORT-NAME>EmbCanTx_SG_G_MotorFbk_SG_G_MotorFbk</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <INNER-PORT-IREF>
+                                    <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</CONTEXT-COMPONENT-REF>
+                                      <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/EmbCanTx/Pp_G_MotorFbk</TARGET-P-PORT-REF>
+                                    </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  </INNER-PORT-IREF>
+                                  <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_MotorFbk</OUTER-PORT-REF>
+                                </DELEGATION-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="a275be68-2ed4-4294-a19b-fce97cb6ed2e">
+                                  <SHORT-NAME>Mos2Temperature_IF_MosTemp_EmbCanTx_IF_MosTemp</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Mos2Temperature</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MosTempSnsr/IF_MosTemp</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/EmbCanTx/IF_MosTemp</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <DELEGATION-SW-CONNECTOR UUID="0feb3209-dd6c-43e9-9b2e-d8b12dd459d5">
+                                  <SHORT-NAME>EmbCanTx_SG_G_TempSns_SG_G_TempSns</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <INNER-PORT-IREF>
+                                    <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</CONTEXT-COMPONENT-REF>
+                                      <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/EmbCanTx/SG_G_TempSns</TARGET-P-PORT-REF>
+                                    </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  </INNER-PORT-IREF>
+                                  <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_TempSns</OUTER-PORT-REF>
+                                </DELEGATION-SW-CONNECTOR>
+                                <DELEGATION-SW-CONNECTOR UUID="3e4d3588-696a-478f-a0f5-c4dc8355b803">
+                                  <SHORT-NAME>SG_G_TstCmd_MotorControll_SG_G_TstCmd</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <INNER-PORT-IREF>
+                                    <R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorControll</CONTEXT-COMPONENT-REF>
+                                      <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorControll/SG_G_TstCmd</TARGET-R-PORT-REF>
+                                    </R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  </INNER-PORT-IREF>
+                                  <OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_TstCmd</OUTER-PORT-REF>
+                                </DELEGATION-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="fa8e613b-0a91-4394-802d-56c86e635174">
+                                  <SHORT-NAME>MotorCdd_Pp_G_MotorFbk_EmbCanTx_Rp_G_MotorFbk</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorCdd</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_G_MotorFbk</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/EmbCanTx/Rp_G_MotorFbk</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="414138aa-324b-4ee4-8d4e-d0378e429013">
+                                  <SHORT-NAME>IoHwAb_core1_Pp_IoHwAb_AdcValues_PressureSensor_IF_IoHwAb_AdcValues</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/IoHwAb_core1</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/IoHwAb_core1/Pp_IoHwAb_AdcValues_core1</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/PressureSensor</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/PressureSensor/IF_IoHwAb_AdcValues</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <ASSEMBLY-SW-CONNECTOR UUID="b9a9108a-68f7-49ba-a678-f4884d321f51">
+                                  <SHORT-NAME>MotorControll_IF_TstCmd_MotorCdd_IF_TstCmd</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <PROVIDER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorControll</CONTEXT-COMPONENT-REF>
+                                    <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MotorControll/IF_TstCmd</TARGET-P-PORT-REF>
+                                  </PROVIDER-IREF>
+                                  <REQUESTER-IREF>
+                                    <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorCdd</CONTEXT-COMPONENT-REF>
+                                    <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/IF_TstCmd</TARGET-R-PORT-REF>
+                                  </REQUESTER-IREF>
+                                </ASSEMBLY-SW-CONNECTOR>
+                                <DELEGATION-SW-CONNECTOR UUID="7b3ed55a-c8a1-4e01-9d6c-6ccfd1810f9f">
+                                  <SHORT-NAME>EmbCanTx_SG_G_DbgForce_SG_G_DbgForce</SHORT-NAME>
+                                  <ANNOTATIONS>
+                                    <ANNOTATION>
+                                      <ANNOTATION-ORIGIN>DV:Flattener</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                    <ANNOTATION>
+                                      <LABEL>
+                                        <L-4 L="FOR-ALL">UB:Derived from original system description</L-4>
+                                      </LABEL>
+                                      <ANNOTATION-ORIGIN>DV:Readonly</ANNOTATION-ORIGIN>
+                                    </ANNOTATION>
+                                  </ANNOTATIONS>
+                                  <INNER-PORT-IREF>
+                                    <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</CONTEXT-COMPONENT-REF>
+                                      <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/EmbCanTx/SG_G_DbgForce</TARGET-P-PORT-REF>
+                                    </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  </INNER-PORT-IREF>
+                                  <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_DbgForce</OUTER-PORT-REF>
+                                </DELEGATION-SW-CONNECTOR>
                               </CONNECTORS>
                             </COMPOSITION-SW-COMPONENT-TYPE>
                             <END-TO-END-PROTECTION-SET UUID="a4e3eb1b-8c6e-4ff7-b0ed-a62ec0c16680">
@@ -622,8 +1769,6 @@
                                     <SD GID="e8164aba-d9e4-4099-ad68-ee56b74340e9">/AURIX2G/EcucDefs/Dma_ib_bswmd/BswModuleDescriptions/Dma/DmaBehavior/ChannelSwitchBuffer</SD>
                                     <SD GID="6bb420dd-03fd-4b6d-b458-1215017e2548">/AURIX2G/EcucDefs/Dma_ib_bswmd/BswModuleDescriptions/Dma/DmaBehavior/InterruptStatus</SD>
                                     <SD GID="8028b7cb-52ce-418a-a489-58b9906d6de6">/AURIX2G/EcucDefs/Dma_ib_bswmd/BswModuleDescriptions/Dma/DmaBehavior/MEErrorStatus</SD>
-                                    <SD GID="21ecbdc9-4679-4f2f-9464-2020ac2f219d">/AURIX2G/EcucDefs/Dsadc_ib_bswmd</SD>
-                                    <SD GID="64a4594c-ef4b-4c22-a05b-4c4227cc6c46">/AURIX2G/EcucDefs/Dsadc_ib_bswmd/BswModuleDescriptions</SD>
                                     <SD GID="7a7fed75-60f3-4d9b-a524-8bb5e8152164">/AURIX2G/EcucDefs/Dsadc_ib_bswmd/BswModuleDescriptions/Dsadc/DsadcBehavior</SD>
                                     <SD GID="a6c65599-d584-42ac-8fe9-480eafca2d2a">/AURIX2G/EcucDefs/Dsadc_ib_bswmd/BswModuleDescriptions/Dsadc/DsadcBehavior/ChannelData</SD>
                                     <SD GID="01be4c50-8cf6-4b3d-824c-900c22a60d9c">/AURIX2G/EcucDefs/Dsadc_ib_bswmd/BswModuleDescriptions/Dsadc/DsadcBehavior/IntegratorRestart</SD>
@@ -676,28 +1821,36 @@
                                     <SD GID="e0dd9d5d-3a42-4239-ab98-46e4e848540f">/AURIX2G/EcucDefs/Uart_ib_bswmd/BswModuleDescriptions/Uart/UartBehavior/Uart_MainFunction_WriteTimingEvent0</SD>
                                     <SD GID="0b6577e0-73e9-46a4-b363-9696ff6fc21a">/AURIX2G/EcucDefs/Uart_ib_bswmd/BswModuleDescriptions/Uart_MainFunction_Read</SD>
                                     <SD GID="906e5714-68f1-4b1c-8cfd-cdd4c78da4b5">/AURIX2G/EcucDefs/Uart_ib_bswmd/BswModuleDescriptions/Uart_MainFunction_Write</SD>
-                                    <SD GID="00818a90-ada1-4f08-baf6-e75739897c5a">/AURIX2G/EcucDefs/Wdg_ib_bswmd</SD>
-                                    <SD GID="cfb00dc2-6752-4327-b6a7-ea0802606a13">/AURIX2G/EcucDefs/Wdg_ib_bswmd/BswModuleDescriptions</SD>
                                     <SD GID="3b835ad9-78dd-47b6-955d-4b3c67c63760">/AURIX2G/EcucDefs/Wdg_ib_bswmd/BswModuleDescriptions/Wdg/WdgBehavior</SD>
                                     <SD GID="6d75a856-9c75-41e1-8dc0-91ffa6fce19c">/AURIX2G/EcucDefs/Wdg_ib_bswmd/BswModuleDescriptions/Wdg/WdgBehavior/ChangeMode</SD>
                                     <SD GID="9a187a53-ff4d-4543-bf72-bd8c9f861db8">/AURIX2G/EcucDefs/Wdg_ib_bswmd/BswModuleDescriptions/Wdg/WdgBehavior/CpuEndInit</SD>
                                     <SD GID="9fb40174-e849-4173-913d-817da811663b">/AURIX2G/EcucDefs/Wdg_ib_bswmd/BswModuleDescriptions/Wdg/WdgBehavior/TimerHandling</SD>
                                     <SD GID="8e750c22-c08a-4752-bc68-d164de721edc">/AURIX2G/EcucDefs/Wdg_ib_bswmd/BswModuleDescriptions/Wdg/WdgBehavior/Trigger</SD>
                                     <SD GID="9545fe9e-3389-4b58-a7c5-529393280d37">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE</SD>
-                                    <SD GID="2ecfeaa2-6c30-4d7d-8e6e-2421a5350db7">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/BswM</SD>
+                                    <SD GID="d8d74c4b-6e4e-49c6-a371-0565acce8291">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/BswM</SD>
                                     <SD GID="6c3406dc-c4d5-4eda-bc42-ce411a5da1f2">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/ComM</SD>
                                     <SD GID="26709838-88b0-4ef4-bcb0-18db6ac00653">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Dcm</SD>
-                                    <SD GID="5851e1fa-beb4-463b-8bc3-b6233dc57304">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Dcm_DcmEcuReset_DigApp_DcmEcuReset</SD>
                                     <SD GID="2b339b07-fb8c-47ee-abcb-b642a60d9b46">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/DemMaster_0</SD>
                                     <SD GID="c02eb4b4-160d-43f2-a270-7327144f2cc8">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/DemSatellite_0</SD>
                                     <SD GID="1d01c276-c949-40ad-b899-b7a0bca03263">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Det</SD>
                                     <SD GID="50641abe-dbbb-44aa-90f9-c2e48f80b006">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/DigApp</SD>
                                     <SD GID="01417f96-3c12-42fd-86bd-abe761c339df">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EcuM</SD>
+                                    <SD GID="9295ac42-890a-479d-94fe-1384f178f4de">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/EmbCanTx</SD>
+                                    <SD GID="5f10a138-9f94-4415-9e98-8baab63ccd24">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/IoHwAb</SD>
+                                    <SD GID="f12819fe-b604-4293-8cb4-c34e2399716b">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/IoHwAb_core1</SD>
+                                    <SD GID="3bda4180-df05-4045-88bb-2bf1c7c35bd1">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Mos2Temperature</SD>
                                     <SD GID="163e5d64-ff37-4d5f-aa46-cd3b6ac685f1">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorCdd</SD>
                                     <SD GID="5b71db1c-5482-4880-9de4-87a61bb32127">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/MotorControll</SD>
                                     <SD GID="4b07cdd5-9de1-4feb-a75a-b5222977948d">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/NvM</SD>
                                     <SD GID="8dad7314-b692-48a2-83bc-54c1373e5ddd">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Os_OsCore0_swc</SD>
                                     <SD GID="0d983817-5629-4c24-81e3-2200bff51a14">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/Os_OsCore1_swc</SD>
+                                    <SD GID="b640a424-fb8a-4902-9b83-59163a925a11">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/PowerMgr</SD>
+                                    <SD GID="f2e3794c-8785-4445-bf6c-44d3d76ac823">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/PressureSensor</SD>
+                                    <SD GID="6435ccf5-41e5-4f53-8b80-1f2c4ea48844">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_DbgForce</SD>
+                                    <SD GID="a0d45028-5d38-4a08-8805-e8b20233b775">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_DbgTemp</SD>
+                                    <SD GID="e0ec9fb2-055f-4c95-abbd-8c50400efa69">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_MotorFbk</SD>
+                                    <SD GID="10654381-3386-4bb8-a5b6-2712ab7e2a15">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_TempSns</SD>
+                                    <SD GID="ebd30bc7-4a9b-4f8e-ab1d-6d7a38bf527b">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/SG_G_TstCmd</SD>
                                     <SD GID="1bfb6dfb-0bf9-4ea2-8053-c39a6d0b22f7">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/StartApp</SD>
                                     <SD GID="0f0b466b-1827-48fe-9199-de69f3e7a049">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/COMPOSITIONTYPE/WdgM_SystemApplication_OsCore0</SD>
                                     <SD GID="f7f3ba40-5fcb-4bee-afcf-5ea567163e04">/COM/VECTOR/CFG/WORKFLOW/SYSDESC/SYNC/FLATMAP</SD>
@@ -765,28 +1918,60 @@
                                     <SD GID="00DDCA97-6870-4423-A5C7-EB4BE1CF654B">/ComponentTypes/DigApp/SecurityAccess_Level_3</SD>
                                     <SD GID="08B456B9-2BBE-4450-8DF9-401DAB961BFB">/ComponentTypes/DigApp/SecurityAccess_UnlockedL1</SD>
                                     <SD GID="482FFA96-241B-4C5C-B952-23675FF73EAC">/ComponentTypes/DigApp_Implementation</SD>
+                                    <SD GID="48595535-28D2-43CD-96CE-70EC4F2C8AF8">/ComponentTypes/EmbCanTx</SD>
+                                    <SD GID="BCB1D1C1-B0A6-4BA1-9FE0-84D314565550">/ComponentTypes/EmbCanTx/EmbCanTx_InternalBehavior/TMT_EmbCanTx_Fast_5ms</SD>
+                                    <SD GID="A6F74B46-D6A5-4303-9222-B339A1CC2062">/ComponentTypes/EmbCanTx/EmbCanTx_InternalBehavior/TMT_EmbCanTx_Slow_100ms</SD>
+                                    <SD GID="4C50F5AD-D218-43C4-8280-6F08884F1614">/ComponentTypes/EmbCanTx/IF_MosTemp</SD>
+                                    <SD GID="14650C43-A624-40D0-AA3E-B377FC98C08E">/ComponentTypes/EmbCanTx/Pp_G_MotorFbk</SD>
+                                    <SD GID="9CDF3940-3233-4932-80EA-2882B4EF2830">/ComponentTypes/EmbCanTx/Rp_G_MotorFbk</SD>
+                                    <SD GID="B5774E70-8FCF-4D25-9431-989862E5BD44">/ComponentTypes/EmbCanTx/SG_G_DbgForce</SD>
+                                    <SD GID="142C3368-2DCF-4AF0-9DD3-240BCA715DA1">/ComponentTypes/EmbCanTx/SG_G_DbgTemp</SD>
+                                    <SD GID="6FE2A8F5-74FE-49A1-8A71-5EEF8BFC906A">/ComponentTypes/EmbCanTx/SG_G_TempSns</SD>
+                                    <SD GID="502CC69C-B8A0-47E8-BE7F-EA1BAB18A517">/ComponentTypes/EmbCanTx_Implementation</SD>
+                                    <SD GID="16B82D5C-4EBA-453C-BFD2-416056A2E284">/ComponentTypes/IoHwAb_core0</SD>
+                                    <SD GID="FBB68E5B-F39F-42B9-9029-0CEF61729193">/ComponentTypes/IoHwAb_core0/IoHwAb_core0_InternalBehavior/IoHwAb_InitEvent</SD>
+                                    <SD GID="8D08EA6E-3500-4008-A75F-B8999A4EC671">/ComponentTypes/IoHwAb_core0/IoHwAb_core0_InternalBehavior/TMT_Runnable_10ms</SD>
+                                    <SD GID="A5414CA0-3F61-4257-B2A9-1E8A2A90D2E6">/ComponentTypes/IoHwAb_core0/Pp_IoHwAb_AdcValues_core0</SD>
+                                    <SD GID="B2F6623F-0043-449F-8805-C81BADEA277F">/ComponentTypes/IoHwAb_core0_Implementation</SD>
+                                    <SD GID="67E88B71-0B58-4D6C-B677-59313E8065B1">/ComponentTypes/IoHwAb_core1</SD>
+                                    <SD GID="1CB8AF6B-2768-456B-8B1D-F39C58839169">/ComponentTypes/IoHwAb_core1/IoHwAb_core1_InternalBehavior/IoHwAb_InitEvent</SD>
+                                    <SD GID="DB2A513D-7D85-44C9-9B5D-D22315159BFC">/ComponentTypes/IoHwAb_core1/IoHwAb_core1_InternalBehavior/TMT_Runnable_10ms</SD>
+                                    <SD GID="E989ABFE-2815-4614-A9D9-90F52FD35818">/ComponentTypes/IoHwAb_core1/Pp_IoHwAb_AdcValues_core1</SD>
+                                    <SD GID="9B3F5AB2-1A42-4E5D-82C2-6B298D9F43AB">/ComponentTypes/IoHwAb_core1_Implementation</SD>
+                                    <SD GID="546B0E6A-AB10-4863-991F-468C9E3885F3">/ComponentTypes/MosTempSnsr</SD>
+                                    <SD GID="6226D71E-0EA7-4171-B622-5EEFB1EBA86C">/ComponentTypes/MosTempSnsr/IF_IoHwAb_AdcValues</SD>
+                                    <SD GID="882E88B1-2581-4218-B1AE-17D74B664383">/ComponentTypes/MosTempSnsr/IF_MosTemp</SD>
+                                    <SD GID="A12DEB9C-3539-4FD4-B6DB-577EF1DAA383">/ComponentTypes/MosTempSnsr/MosTempSnsr_InternalBehavior/Mos2Temperature_InitEvent</SD>
+                                    <SD GID="A9970203-AD3C-4EBD-A807-08128777B286">/ComponentTypes/MosTempSnsr/MosTempSnsr_InternalBehavior/TMT_Mos2Temperature_Runnable10ms</SD>
+                                    <SD GID="68B83935-3FCC-414C-908A-5E2F21440907">/ComponentTypes/MosTempSnsr_Implementation</SD>
                                     <SD GID="DDB51183-A4A0-4CF7-8D93-67E5AED5EB0A">/ComponentTypes/MotorCdd</SD>
-                                    <SD GID="82042913-C4B4-4AA3-A4AD-92BB597A22BB">/ComponentTypes/MotorCdd/MotorCdd_InternalBehavior/EXTO_AdcSampleReady_Rp_AdcSampleReady_AdcSampleReady</SD>
+                                    <SD GID="DCD9AF58-33EF-40E8-8CEF-8A200F63C130">/ComponentTypes/MotorCdd/IF_TstCmd</SD>
                                     <SD GID="C4B696F4-986D-415E-8BE8-5CF575C9F1C9">/ComponentTypes/MotorCdd/MotorCdd_InternalBehavior/MotorCdd_InitEvent</SD>
                                     <SD GID="D34A5137-1400-4A42-B44C-CD4B7475A8ED">/ComponentTypes/MotorCdd/MotorCdd_InternalBehavior/OIT_MotorPp_MotorCdd_EnableInverter_EnableInverterswitch_Pp_MotorCdd_EnableInverter_EnableInverter</SD>
                                     <SD GID="88C7EB1C-56F1-4C53-B0C0-C3AF471060A0">/ComponentTypes/MotorCdd/MotorCdd_InternalBehavior/TMT_MotorCdd_MainFunction</SD>
+                                    <SD GID="DF49DEC5-EDC3-4B2C-84EF-4274EDB5FE02">/ComponentTypes/MotorCdd/Pp_G_MotorFbk</SD>
                                     <SD GID="0689BD48-66C5-4438-9951-47AAB4E0FC99">/ComponentTypes/MotorCdd/Pp_MotorCdd_EnableInverter</SD>
-                                    <SD GID="705495EB-8234-431D-B57A-011F28CE3A25">/ComponentTypes/MotorCdd/Pp_MotorCtrlCmd</SD>
-                                    <SD GID="810FFA4D-EAB9-444C-805E-54A81ADC4D63">/ComponentTypes/MotorCdd/Pp_MotorCurrentRef</SD>
                                     <SD GID="219C536B-9D97-4D96-9CA4-531D79B2F79A">/ComponentTypes/MotorCdd/Pp_MotorDcBusVoltage</SD>
                                     <SD GID="297647B1-8C67-483A-A292-BE664D1E51C1">/ComponentTypes/MotorCdd/Pp_MotorElectricalAngle</SD>
                                     <SD GID="1E89D124-96FA-4456-BFA7-5DEF77463578">/ComponentTypes/MotorCdd/Pp_MotorFaultStatus</SD>
                                     <SD GID="9BF6B688-9E84-4E91-8D9E-DD2FF580ABEC">/ComponentTypes/MotorCdd_Implementation</SD>
                                     <SD GID="2B51A08D-E8A1-4F7F-9F34-43B4105735B6">/ComponentTypes/MotorControll</SD>
+                                    <SD GID="12EA4BC6-B75A-40B5-8D7A-AE8ACAF90BEB">/ComponentTypes/MotorControll/IF_TstCmd</SD>
                                     <SD GID="6C950CDE-BEB0-463F-891E-D1F92727C467">/ComponentTypes/MotorControll/MotorControll_InternalBehavior/MotorControll_InitEvent</SD>
                                     <SD GID="36D8305F-BA88-47D1-A1D7-BD7A7DD63A48">/ComponentTypes/MotorControll/MotorControll_InternalBehavior/TMT_MotorControll_MainFunction</SD>
                                     <SD GID="D317E0B4-2483-4F78-BD06-636241FF309B">/ComponentTypes/MotorControll/Pp_MotorCdd_EnableInverter</SD>
-                                    <SD GID="0D6F1607-2E2E-4C97-ADC4-6B0C719CF672">/ComponentTypes/MotorControll/Pp_MotorCtrlCmd</SD>
-                                    <SD GID="BFB32E57-C529-4B36-A531-23E7FF3510E1">/ComponentTypes/MotorControll/Pp_MotorCurrentRef</SD>
                                     <SD GID="DB2BD3D1-70C7-4D64-A107-BEF282B8109A">/ComponentTypes/MotorControll/Pp_MotorDcBusVoltage</SD>
                                     <SD GID="C92966D8-43FF-4AE8-B1E7-F5CC16B80150">/ComponentTypes/MotorControll/Pp_MotorElectricalAngle</SD>
                                     <SD GID="7F37CA7B-2F9F-476F-B242-6111124E4705">/ComponentTypes/MotorControll/Pp_MotorFaultStatus</SD>
+                                    <SD GID="F419D94A-755E-46E7-A429-5C67AAD91A44">/ComponentTypes/MotorControll/SG_G_TstCmd</SD>
                                     <SD GID="73EC42D7-3EB6-44A8-8C2C-771753EEC94B">/ComponentTypes/MotorControll_Implementation</SD>
+                                    <SD GID="B1C2D3E4-F5A6-4802-9012-POWERMGR0003">/ComponentTypes/PowerMgr/EcuM_StateRequest</SD>
+                                    <SD GID="0BA23F62-85A4-43A9-AF55-7DD02BB9BBC6">/ComponentTypes/PowerMgr/Rp_IoHwAb_AdcValues</SD>
+                                    <SD GID="85BDD63E-4DE3-49FE-9E3C-554439048C3A">/ComponentTypes/PressureSensor</SD>
+                                    <SD GID="FF0750C7-E65F-437D-B23A-A8A8269D2238">/ComponentTypes/PressureSensor/IF_IoHwAb_AdcValues</SD>
+                                    <SD GID="99EADA96-1DE6-4A65-8AA4-F3C5A6093F9E">/ComponentTypes/PressureSensor/PressureSensor_InternalBehavior/PressureSensor_InitEvent</SD>
+                                    <SD GID="4626FFF2-6A60-44C1-957B-BD3C13535A88">/ComponentTypes/PressureSensor/PressureSensor_InternalBehavior/TMT_PressureSensor_Main</SD>
+                                    <SD GID="02698867-32AD-41B8-96BD-31B9967E0F93">/ComponentTypes/PressureSensor_Implementation</SD>
                                     <SD GID="29CEE414-8C92-4098-9D33-043FB99C2C62">/ComponentTypes/StartApp</SD>
                                     <SD GID="94470FD1-1033-423C-A3E9-29ADDD90663F">/ComponentTypes/StartApp/ComM_UserRequest</SD>
                                     <SD GID="5A0A749E-DF3E-4E87-A67E-88E1FDA8F8AC">/ComponentTypes/StartApp/EcuM_StateRequest</SD>
@@ -796,25 +1981,60 @@
                                     <SD GID="8ABA4657-4CC2-4B2E-896E-0B9892AF4B05">/ComponentTypes/StartApp/StartApp_InternalBehavior/TMT_StartApp_Cyclic1ms</SD>
                                     <SD GID="39B6632A-DEA1-420C-A573-5EB0B92EEFE5">/ComponentTypes/StartApp/StartApp_InternalBehavior/TMT_StartApp_Cyclic500ms</SD>
                                     <SD GID="D1421BB5-E67D-49C5-8029-41F2582E4A38">/ComponentTypes/StartApp_Implementation</SD>
+                                    <SD GID="D5A3666D-2DCD-44ED-B300-F1DF5E647FE4">/DataTypes/SG_G_DbgForce/EMB_Dbg_ActualForce</SD>
+                                    <SD GID="99A33D43-1E0F-4720-B75B-49B90FF0F597">/DataTypes/SG_G_DbgForce/EMB_Dbg_ForceSensorAlive_Cnt</SD>
+                                    <SD GID="44AFD25D-1E46-44A7-9851-E1E16E8DBAA9">/DataTypes/SG_G_DbgForce/EMB_Dbg_ForceSensorCRC_Cnt</SD>
+                                    <SD GID="A21872B5-653C-4E80-824E-73EE769CF506">/DataTypes/SG_G_DbgForce/EMB_Dbg_Target_Force</SD>
+                                    <SD GID="A9EE5FB6-668C-4372-ADFD-578F522D92E6">/DataTypes/SG_G_DbgTemp_adt/EMB_Dbg_MCUTemp</SD>
+                                    <SD GID="C4A822C9-439B-45A5-9DAE-F7E34A3CB781">/DataTypes/SG_G_DbgTemp_adt/EMB_Dbg_MosTemp</SD>
+                                    <SD GID="B2537C91-2B5F-49D7-BEB1-478B4AF58D67">/DataTypes/SG_G_DbgTemp_adt/EMB_Dbg_MotorTemp</SD>
+                                    <SD GID="93732D2E-E6AC-48B8-87A0-E28792EC69FE">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualId</SD>
+                                    <SD GID="62512D0E-778A-43C1-B74C-CBD82D0F2546">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualIq</SD>
+                                    <SD GID="4F883347-5358-4F21-9333-5EA7DB569FB6">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualPos</SD>
+                                    <SD GID="3C232843-962A-4B3F-BE9E-EDF63F517501">/DataTypes/SG_G_MotorFbk_adt/EMB_ActualSpeed</SD>
+                                    <SD GID="0BA3F21F-8910-48FB-9AEB-75373ED5051B">/DataTypes/SG_G_MotorFbk_adt/EMB_ElectricAngle</SD>
+                                    <SD GID="64F4EF4B-A0C5-4056-AD40-94962DC87AA3">/DataTypes/SG_G_MotorFbk_adt/EMB_Ud</SD>
+                                    <SD GID="B455C1B7-8FE7-4F7B-A986-65BC9BFC8FEA">/DataTypes/SG_G_MotorFbk_adt/EMB_Uq</SD>
+                                    <SD GID="C3915BED-F2FC-4473-9D36-9F591C46AADA">/DataTypes/SG_G_MotorFbk_adt/EMB_Vbus</SD>
+                                    <SD GID="1E6484B1-4268-494C-83F5-3041674A9571">/DataTypes/SG_G_TempSns_adt/EMB_MCUTemp</SD>
+                                    <SD GID="D6D473A9-8864-454B-BC2E-94C5D3C09EB4">/DataTypes/SG_G_TempSns_adt/EMB_MosTemp</SD>
+                                    <SD GID="8891F5BF-AFFC-4DC9-BE71-56ECBB610A81">/DataTypes/SG_G_TempSns_adt/EMB_MotorTemp</SD>
+                                    <SD GID="BD77C5DB-A3C1-4BA3-BE34-190F5A2793CE">/DataTypes/SG_G_TstCmd_adt/TST_MotorModeReq</SD>
+                                    <SD GID="6EB2F415-F191-4486-9A5F-50D51A7EF4C6">/DataTypes/SG_G_TstCmd_adt/TST_OutputEnable</SD>
+                                    <SD GID="BCB184EA-1D36-46DC-9CA9-2B153CBF3ED2">/DataTypes/SG_G_TstCmd_adt/TST_TargetId</SD>
+                                    <SD GID="7D2F6F87-4F14-44D7-9464-D618948B6964">/DataTypes/SG_G_TstCmd_adt/TST_TargetIq</SD>
+                                    <SD GID="774E17CF-24E0-4809-BF90-3B3368A5BD8C">/DataTypes/SG_G_TstCmd_adt/TST_TargetPos</SD>
+                                    <SD GID="84B79C30-64B2-475D-BC18-5196A137ABF0">/DataTypes/SG_G_TstCmd_adt/TST_TargetSpeed</SD>
                                     <SD GID="FE2C5E2A-0151-4321-8D4B-BAD3E52BE0CA">/ECUCompositionTypes/ECU_Composition</SD>
                                     <SD GID="73C76868-5C37-496E-BF3F-88519D811341">/ECUCompositionTypes/ECU_Composition/DigApp</SD>
+                                    <SD GID="59C87013-6336-43A5-AB4D-053EB885944A">/ECUCompositionTypes/ECU_Composition/EmbCanTx</SD>
+                                    <SD GID="0BE8D3E7-DD2E-400B-9484-DE39D78A7DDB">/ECUCompositionTypes/ECU_Composition/IoHwAb</SD>
+                                    <SD GID="E88E5F6F-92A1-49D3-A116-B8813BF332D4">/ECUCompositionTypes/ECU_Composition/IoHwAb_core1</SD>
+                                    <SD GID="6EAAA88A-2A43-4035-8CDD-54E1DEC2277D">/ECUCompositionTypes/ECU_Composition/Mos2Temperature</SD>
                                     <SD GID="738F47B9-9F8E-4AA6-B20C-C33585BCDCCB">/ECUCompositionTypes/ECU_Composition/MotorCdd</SD>
                                     <SD GID="AB32B20F-4632-4988-A2B6-850B953BB4ED">/ECUCompositionTypes/ECU_Composition/MotorControll</SD>
+                                    <SD GID="C0D1E2F3-A4B5-4C6D-8E9F-POWERMGRPROTO01">/ECUCompositionTypes/ECU_Composition/PowerMgr</SD>
+                                    <SD GID="AF96D0EA-AC14-4560-BA44-2142DAE2B0B2">/ECUCompositionTypes/ECU_Composition/PressureSensor</SD>
+                                    <SD GID="C0ED3FF1-6F2D-4BB9-931A-3D67D5068138">/ECUCompositionTypes/ECU_Composition/SG_G_DbgForce</SD>
+                                    <SD GID="E4B39134-F82C-4468-A04F-889A1E01EB73">/ECUCompositionTypes/ECU_Composition/SG_G_DbgTemp</SD>
+                                    <SD GID="C668EB2B-06DD-4B0B-8E5B-DDAD33E602E3">/ECUCompositionTypes/ECU_Composition/SG_G_MotorFbk</SD>
+                                    <SD GID="32F43F4C-7E12-4144-9150-6D9435A10E0E">/ECUCompositionTypes/ECU_Composition/SG_G_TempSns</SD>
+                                    <SD GID="C5B0CDA6-BDCD-427D-8BEC-E1D8B5F8EFFD">/ECUCompositionTypes/ECU_Composition/SG_G_TstCmd</SD>
                                     <SD GID="A4CAE317-8087-4975-B747-EA330DE14F16">/ECUCompositionTypes/ECU_Composition/StartApp</SD>
                                     <SD GID="f10f3aeb-1a4a-4470-9118-fb07af0b8602">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM/BswMBehavior</SD>
                                     <SD GID="3c88a083-4574-4fad-8483-3d10013b5e22">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM/BswMBehavior/BSWM_EXCLUSIVE_AREA_0</SD>
-                                    <SD GID="457b3482-8695-49ce-a718-81e78e971d5a">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM/BswMBehavior/BswM_MainFunction</SD>
-                                    <SD GID="b71381d1-6655-4267-b1b4-16b671be09c2">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM/BswMBehavior/BswM_MainFunctionTimingEvent0</SD>
+                                    <SD GID="b4b3018d-dba2-4d40-810d-f9eab0517d44">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM/BswMBehavior/BswM_MainFunction</SD>
+                                    <SD GID="64446be6-3ec7-4d89-83e8-563bf88a24fb">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM/BswMBehavior/BswM_MainFunctionTimingEvent0</SD>
                                     <SD GID="15497d4e-4409-4f4b-86c5-019c6b1b48ac">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM_MainFunction</SD>
-                                    <SD GID="511b6e88-e6b3-4a64-a631-2ce0803332de">/MICROSAR/BswM_swc/BswMMappingSet</SD>
-                                    <SD GID="d7f08b5b-0112-4004-9af2-910e0bb762b2">/MICROSAR/BswM_swc/ComponentTypes/BswM</SD>
-                                    <SD GID="b799a903-8eca-4314-ab8d-12eecac095e1">/MICROSAR/BswM_swc/ComponentTypes/BswM/BswMInternalBehavior</SD>
-                                    <SD GID="54cd0a5d-28ea-41ba-afe6-f10a5749d3eb">/MICROSAR/BswM_swc/ComponentTypes/BswM/BswMInternalBehavior/BswM_MainFunction</SD>
-                                    <SD GID="c24bad6e-3939-45e4-96b8-963f71792ece">/MICROSAR/BswM_swc/ComponentTypes/BswM/BswMInternalBehavior/Timer_BswM_MainFunction</SD>
-                                    <SD GID="2dfe0c3f-22b1-40a2-82e4-eb6a8878c5a2">/MICROSAR/BswM_swc/ComponentTypes/BswMImplementation/BswMResourceConsumption/BswM_START_SEC_VAR_INIT_UNSPECIFIED</SD>
-                                    <SD GID="10a471f3-7dfb-4ee8-b24d-3e6fec45ce63">/MICROSAR/BswM_swc/ComponentTypes/BswMImplementation/BswMResourceConsumption/BswM_START_SEC_VAR_NOINIT_UNSPECIFIED</SD>
-                                    <SD GID="103938d3-c981-489d-994e-e77787446bf2">/MICROSAR/BswM_swc/ComponentTypes/BswMImplementation/BswMResourceConsumption/BswM_START_SEC_VAR_ZERO_INIT_UNSPECIFIED</SD>
-                                    <SD GID="b41e919a-9b73-48ba-b48c-60490b83ce04">/MICROSAR/CanNm_ib_bswmd/XcpEvents</SD>
+                                    <SD GID="9449b66f-020b-4e00-bd66-d115abd4617b">/MICROSAR/BswM_ib_bswmd/BswModuleDescriptions/BswM_MainFunction_OsApplication_OsCore1</SD>
+                                    <SD GID="cbd122be-7f1b-4fd3-bde9-6a6b35dbddb2">/MICROSAR/BswM_swc/BswMMappingSet</SD>
+                                    <SD GID="e6b8f7f6-7824-47e6-99eb-e73002b0671c">/MICROSAR/BswM_swc/ComponentTypes/BswM</SD>
+                                    <SD GID="43b8d206-c225-40f5-98a3-966036b423d7">/MICROSAR/BswM_swc/ComponentTypes/BswM/BswMInternalBehavior</SD>
+                                    <SD GID="38dacd57-f9c4-4e80-9017-ebee55a0b3a9">/MICROSAR/BswM_swc/ComponentTypes/BswM/BswMInternalBehavior/BswM_MainFunction</SD>
+                                    <SD GID="f5401a4f-e87d-419d-8237-9011ef3e6a22">/MICROSAR/BswM_swc/ComponentTypes/BswM/BswMInternalBehavior/Timer_BswM_MainFunction</SD>
+                                    <SD GID="c2523d44-1144-40d6-882c-7ca720b1207b">/MICROSAR/BswM_swc/ComponentTypes/BswMImplementation/BswMResourceConsumption/BswM_START_SEC_VAR_INIT_UNSPECIFIED</SD>
+                                    <SD GID="0ed6402a-a2d8-4129-8673-273aae45e682">/MICROSAR/BswM_swc/ComponentTypes/BswMImplementation/BswMResourceConsumption/BswM_START_SEC_VAR_NOINIT_UNSPECIFIED</SD>
+                                    <SD GID="6eff7791-143d-49cf-a34e-aac13bb79e1d">/MICROSAR/BswM_swc/ComponentTypes/BswMImplementation/BswMResourceConsumption/BswM_START_SEC_VAR_ZERO_INIT_UNSPECIFIED</SD>
                                     <SD GID="e40674db-1f81-4b08-a76a-134a6b357d63">/MICROSAR/Can_Mpc5700Mcan_ib_bswmd/BswModuleDescriptions/Can/Can_Can_Mpc5700McanBehavior/Can_MainFunction_Read</SD>
                                     <SD GID="25ed2a8c-e3e4-4e9c-9e35-8be4c597b74b">/MICROSAR/Can_Mpc5700Mcan_ib_bswmd/BswModuleDescriptions/Can/Can_Can_Mpc5700McanBehavior/Can_MainFunction_ReadTimingEvent0</SD>
                                     <SD GID="d655e08f-5504-4920-ab7e-af066f2ef276">/MICROSAR/Can_Mpc5700Mcan_ib_bswmd/BswModuleDescriptions/Can/Can_Can_Mpc5700McanBehavior/Can_MainFunction_Write</SD>
@@ -1187,10 +2407,11 @@
                                     <SD GID="3accc866-02b8-4304-b682-55826f39f6be">/MICROSAR/EcuM_swc/ComponentTypes/EcuMImplementation/EcuMResourceConsumption/EcuM_START_SEC_VAR_INIT_UNSPECIFIED</SD>
                                     <SD GID="8e4755ff-d6b4-4490-8ef6-0a53d5e31da9">/MICROSAR/EcuM_swc/ComponentTypes/EcuMImplementation/EcuMResourceConsumption/EcuM_START_SEC_VAR_NOINIT_UNSPECIFIED</SD>
                                     <SD GID="cec4a783-c3b2-4ee3-a6f2-6dfe492bde15">/MICROSAR/EcuM_swc/ComponentTypes/EcuMImplementation/EcuMResourceConsumption/EcuM_START_SEC_VAR_ZERO_INIT_UNSPECIFIED</SD>
+                                    <SD GID="1d62b71c-1037-40b6-b0c5-9cdf10828279">/MICROSAR/EcuM_swc/DataTypes/CompuMethods/EcuM_ModeType</SD>
                                     <SD GID="a89ebead-eeae-4c7f-adf6-8602e144af33">/MICROSAR/EcuM_swc/DataTypes/CompuMethods/EcuM_UserType</SD>
+                                    <SD GID="0c6d0042-bcdd-4cb6-a752-93ab27235849">/MICROSAR/EcuM_swc/DataTypes/DataConstrs/EcuM_ModeType_Constr</SD>
                                     <SD GID="0573031b-99a6-45d7-9d15-86ee159f7e78">/MICROSAR/EcuM_swc/DataTypes/DataConstrs/EcuM_UserType_Constr</SD>
                                     <SD GID="fc0f8b93-7e3e-4ca9-b8e0-9b3a1c59dc48">/MICROSAR/EcuM_swc/DataTypes/EcuM_BootTargetType</SD>
-                                    <SD GID="49f750b9-fef5-4ff3-87fd-5b7ecb4c4e70">/MICROSAR/EcuM_swc/DataTypes/EcuM_ModeType</SD>
                                     <SD GID="3e9170db-024b-4cfe-9c01-1d0a2dc45a1e">/MICROSAR/EcuM_swc/DataTypes/EcuM_ShutdownCauseType</SD>
                                     <SD GID="cf06f93a-f455-4fed-b8c3-27a1b6ad0cd9">/MICROSAR/EcuM_swc/DataTypes/EcuM_StateType</SD>
                                     <SD GID="9ece383e-5fbe-45a8-9b30-832f2d5013be">/MICROSAR/EcuM_swc/DataTypes/EcuM_TimeType</SD>
@@ -1211,7 +2432,6 @@
                                     <SD GID="a41b27df-56fa-44e1-aea3-2e5646a6db3d">/MICROSAR/Nm_ib_bswmd/BswModuleDescriptions/Nm/NmBehavior/NM_EXCLUSIVE_AREA_1</SD>
                                     <SD GID="e7b161cf-a73d-4010-aa3a-8f963f205f8a">/MICROSAR/Nm_ib_bswmd/BswModuleDescriptions/Nm/NmBehavior/NM_EXCLUSIVE_AREA_2</SD>
                                     <SD GID="35e43f56-da2a-416f-81ec-67d3d3783ed8">/MICROSAR/Nm_ib_bswmd/BswModuleDescriptions/Nm/NmBehavior/NM_EXCLUSIVE_AREA_3</SD>
-                                    <SD GID="12fd26b6-a5cb-49d5-af4a-dbdb3fe57eb7">/MICROSAR/Nm_ib_bswmd/XcpEvents</SD>
                                     <SD GID="0c28d936-fbeb-4d9f-8430-8d9e7d6f7626">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM/NvMBehavior</SD>
                                     <SD GID="dd0c262b-c508-4656-ba17-1cfbf09190bd">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM/NvMBehavior/NVM_EXCLUSIVE_AREA_0</SD>
                                     <SD GID="0ae78c20-3279-4213-a5e5-c5e75221858c">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM/NvMBehavior/NvM_MainFunction</SD>
@@ -1295,15 +2515,11 @@
                                     <SD GID="938f993f-b885-4bac-90cb-00bf183b2141">/MICROSAR/Sbc_ib_bswmd/BswModuleDescriptions/Sbc/Sbc_Behavior/SBC_EXCLUSIVE_AREA_2</SD>
                                     <SD GID="2be0f6d7-83ce-4e5b-be07-fb69cfd7ce49">/MICROSAR/Sbc_ib_bswmd/BswModuleDescriptions/Sbc/Sbc_Behavior/SBC_EXCLUSIVE_AREA_3</SD>
                                     <SD GID="76d404ef-996c-47fc-8c1c-8eb6234aa018">/MICROSAR/Sbc_ib_bswmd/BswModuleDescriptions/Sbc/Sbc_Behavior/SBC_EXCLUSIVE_AREA_4</SD>
-                                    <SD GID="69862049-bfb3-4eeb-9437-460a121e4737">/MICROSAR/WdgM_ib_bswmd</SD>
-                                    <SD GID="6b8bf958-20bc-4c83-a2b4-8675e9de1cbc">/MICROSAR/WdgM_ib_bswmd/BswModuleDescriptions</SD>
                                     <SD GID="039bd445-77f4-43e0-97cb-e3aa8839f664">/MICROSAR/WdgM_ib_bswmd/BswModuleDescriptions/WdgM/WdgMBehavior</SD>
                                     <SD GID="38cdb9e7-88d4-4dea-b573-943e0fe1a9bf">/MICROSAR/WdgM_ib_bswmd/BswModuleDescriptions/WdgM/WdgMBehavior/WDGM_EXCLUSIVE_AREA_0</SD>
                                     <SD GID="6b7aa151-79b3-4571-96a5-e731b4894ad2">/MICROSAR/WdgM_ib_bswmd/BswModuleDescriptions/WdgM/WdgMBehavior/WdgM_MainFunction</SD>
                                     <SD GID="c0fdb5de-2912-494e-af50-3aea4b644a9a">/MICROSAR/WdgM_ib_bswmd/BswModuleDescriptions/WdgM/WdgMBehavior/WdgM_MainFunctionTimingEvent0</SD>
                                     <SD GID="6d0336d1-b646-4735-839e-9bd3fe441046">/MICROSAR/WdgM_ib_bswmd/BswModuleDescriptions/WdgM_MainFunction</SD>
-                                    <SD GID="985ea75e-b5be-4770-8d81-905bbc9d24a1">/MICROSAR/WdgM_swc</SD>
-                                    <SD GID="0656edbd-3220-4b3f-a85a-6eca32e4fb3e">/MICROSAR/WdgM_swc/ComponentTypes</SD>
                                     <SD GID="b1535a1f-c88d-4f59-97a3-63864b4f1605">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior</SD>
                                     <SD GID="b65d8fa7-c880-49a0-8e02-3d3ab3ae153b">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/CheckpointReached</SD>
                                     <SD GID="95f66200-8845-4175-9320-e6248a067d3e">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/GetFirstExpiredSEID</SD>
@@ -1322,19 +2538,14 @@
                                     <SD GID="1562f1ea-2c90-412d-8633-4489ab6e1f77">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/SetMode</SD>
                                     <SD GID="d689cfca-9669-4283-a80a-83b75175c6d3">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/Timer_WdgM_MainFunction</SD>
                                     <SD GID="788c81f5-596b-4938-bc21-a8d5df08206d">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/WdgM_MainFunction</SD>
-                                    <SD GID="6c287bd1-15bc-4ab9-a7bc-4a710a45063d">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/WdgM_MainFunction/ModeSwitchPointWdgM_MainFunction_globalmode_Core0_currentMode</SD>
-                                    <SD GID="8d37e236-82d0-4c2a-97ab-53ec09b1d886">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/WdgM_SystemApplication_OsCore0InternalBehavior/WdgM_MainFunction/ModeSwitchPointWdgM_MainFunction_mode_WdgMSupervisedEntity_currentMode</SD>
                                     <SD GID="2c46f382-4cac-4140-9137-d66caa78830c">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/alive_WdgMSupervisedEntity</SD>
                                     <SD GID="594e48d8-b9c5-4b26-afc3-e6020be2040b">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/general_Core0</SD>
                                     <SD GID="e3b5e06d-f0d1-48f0-93e5-bdca6ea1c18e">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/globalmode_Core0</SD>
                                     <SD GID="a31bdfcd-612b-4629-a32e-b0d5740057e5">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/localStatus_WdgMSupervisedEntity</SD>
                                     <SD GID="28d91857-a2f9-4fe4-a64d-6418af3d479e">/MICROSAR/WdgM_swc/ComponentTypes/WdgM_SystemApplication_OsCore0/mode_WdgMSupervisedEntity</SD>
-                                    <SD GID="f1492671-5cc4-444e-b84e-9870c40787ca">/MICROSAR/WdgM_swc/DataTypes</SD>
-                                    <SD GID="3a04d2fe-868e-43da-9777-33438f915f0d">/MICROSAR/WdgM_swc/DataTypes/CompuMethods</SD>
                                     <SD GID="596dda87-3492-4c23-8ad2-e4d604f2550a">/MICROSAR/WdgM_swc/DataTypes/CompuMethods/WdgMMode</SD>
                                     <SD GID="2c0ff1e9-6aca-4a00-a9f5-37a084978012">/MICROSAR/WdgM_swc/DataTypes/CompuMethods/WdgM_GlobalStatusType</SD>
                                     <SD GID="b3bad951-6aef-41a1-9711-b66dd0904892">/MICROSAR/WdgM_swc/DataTypes/CompuMethods/WdgM_LocalStatusType</SD>
-                                    <SD GID="071bcfa8-151f-4278-9b3f-162f555faf1f">/MICROSAR/WdgM_swc/DataTypes/DataConstrs</SD>
                                     <SD GID="2f759045-6779-47ad-a722-c1e276b5cc6a">/MICROSAR/WdgM_swc/DataTypes/DataConstrs/WdgMMode_Constr</SD>
                                     <SD GID="170b98e4-75a1-4a8d-a649-05f553d614a0">/MICROSAR/WdgM_swc/DataTypes/DataConstrs/WdgM_CheckpointIdType_Constr</SD>
                                     <SD GID="6e94e20e-f1f0-4b62-b755-7d6b60579b22">/MICROSAR/WdgM_swc/DataTypes/DataConstrs/WdgM_GlobalStatusType_Constr</SD>
@@ -1345,26 +2556,17 @@
                                     <SD GID="f8cbeb79-2043-4735-8261-308fc0f902fc">/MICROSAR/WdgM_swc/DataTypes/WdgM_CheckpointIdType</SD>
                                     <SD GID="8974441e-d961-4970-a27e-c83f8630e8ae">/MICROSAR/WdgM_swc/DataTypes/WdgM_ModeType</SD>
                                     <SD GID="01954938-f3da-43d9-b09f-5fbb2c3ec52f">/MICROSAR/WdgM_swc/DataTypes/WdgM_SupervisedEntityIdType</SD>
-                                    <SD GID="a56e4d27-afa6-4760-8f82-fa10338f62b3">/MICROSAR/WdgM_swc/Interfaces</SD>
                                     <SD GID="f29b429c-a790-47be-89cf-12d45a644b6e">/MICROSAR/WdgM_swc/Interfaces/WdgM_AliveSupervision</SD>
                                     <SD GID="1a5730fa-01cc-4943-b978-eda73b6bc4a5">/MICROSAR/WdgM_swc/Interfaces/WdgM_AliveSupervision/CheckpointReached</SD>
-                                    <SD GID="0d0b1e91-150c-4cae-a83e-a249d7963950">/MICROSAR/WdgM_swc/Interfaces/WdgM_AliveSupervision/CheckpointReached/CPID</SD>
                                     <SD GID="a920dca4-cf02-4883-8602-f27b032a3568">/MICROSAR/WdgM_swc/Interfaces/WdgM_AliveSupervision/E_NOT_OK</SD>
                                     <SD GID="618ba013-4ef7-458d-a483-58d335c8972f">/MICROSAR/WdgM_swc/Interfaces/WdgM_General</SD>
                                     <SD GID="006e8421-074e-4a01-be7d-c8d7dab4a9cc">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/E_NOT_OK</SD>
                                     <SD GID="3f957501-5400-41fe-bdfa-93a6fc7a5c9b">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetFirstExpiredSEID</SD>
-                                    <SD GID="c1fde1b3-b2af-4265-bf0f-664fc6a59d70">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetFirstExpiredSEID/SEID</SD>
                                     <SD GID="2affacad-c5bc-47f5-8eff-cb1af464d643">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetGlobalStatus</SD>
-                                    <SD GID="c2f91411-cfc2-4b93-8147-55a60061dce0">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetGlobalStatus/Status</SD>
                                     <SD GID="427023b5-882d-48fe-9bcc-a9ddac131729">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetLocalStatus</SD>
-                                    <SD GID="f42b6674-294c-4c50-9f73-78c234e4f715">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetLocalStatus/SEID</SD>
-                                    <SD GID="1914b1e9-f29f-4c26-b15a-a5e299ad44b7">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetLocalStatus/Status</SD>
                                     <SD GID="98345e5c-1ce7-4c01-95f7-91275f02e64f">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetMode</SD>
-                                    <SD GID="f9c54716-a7f9-499f-85c5-431b21bf343d">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/GetMode/Mode</SD>
                                     <SD GID="efe24903-2241-4a2c-8d45-f5784df3a936">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/PerformReset</SD>
                                     <SD GID="d453b657-ca91-4f2f-bab0-0c3b7da4f966">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/SetMode</SD>
-                                    <SD GID="3bb6c147-f41f-4a2a-8b5b-801becf6239f">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/SetMode/CallerID</SD>
-                                    <SD GID="be782ef6-2281-4b95-b53b-f470785f3bd0">/MICROSAR/WdgM_swc/Interfaces/WdgM_General/SetMode/Mode</SD>
                                     <SD GID="77cb97b4-657b-49f0-a9e8-d498be98abe0">/MICROSAR/WdgM_swc/Interfaces/WdgM_GlobalMode</SD>
                                     <SD GID="41f929cb-0b15-4e3f-8506-b556ae4cbfac">/MICROSAR/WdgM_swc/Interfaces/WdgM_GlobalMode/currentMode</SD>
                                     <SD GID="6862b41d-cf95-4f2c-83ea-7e0989cb61d8">/MICROSAR/WdgM_swc/Interfaces/WdgM_IndividualMode</SD>
@@ -1372,13 +2574,8 @@
                                     <SD GID="c3ed185d-c694-4eaa-af13-d8e8da0c90d2">/MICROSAR/WdgM_swc/Interfaces/WdgM_LocalStatus</SD>
                                     <SD GID="42688e8f-e334-462c-bf5f-caf9ce620405">/MICROSAR/WdgM_swc/Interfaces/WdgM_LocalStatus/E_NOT_OK</SD>
                                     <SD GID="4ff91461-c03f-4604-988e-e7dc934add59">/MICROSAR/WdgM_swc/Interfaces/WdgM_LocalStatus/GetLocalStatus</SD>
-                                    <SD GID="19441bd5-c6ef-4097-ba76-2c82cf086204">/MICROSAR/WdgM_swc/Interfaces/WdgM_LocalStatus/GetLocalStatus/Status</SD>
                                     <SD GID="e132d2b7-6949-4cac-9640-8a2dd153676d">/MICROSAR/WdgM_swc/WdgM_Mode</SD>
-                                    <SD GID="ce0b46c0-afdb-4390-b225-7c67eb02bb87">/MICROSAR/WdgM_swc/WdgM_Mode/SUPERVISION_DEACTIVATED</SD>
-                                    <SD GID="3f3329bc-b42c-41df-a8cc-f4e8c3c18326">/MICROSAR/WdgM_swc/WdgM_Mode/SUPERVISION_EXPIRED</SD>
-                                    <SD GID="a047fb61-c430-49a3-a51c-812e363a947d">/MICROSAR/WdgM_swc/WdgM_Mode/SUPERVISION_FAILED</SD>
                                     <SD GID="4fe2ecec-bbfd-4d02-b45c-aa4c449c8e25">/MICROSAR/WdgM_swc/WdgM_Mode/SUPERVISION_OK</SD>
-                                    <SD GID="bfe92f02-2e97-4f00-a4a3-84521f98e52c">/MICROSAR/WdgM_swc/WdgM_Mode/SUPERVISION_STOPPED</SD>
                                     <SD GID="c2b34deb-5bd4-4fda-85ed-7051baec2596">/MICROSAR/Xcp_ib_bswmd/BswModuleDescriptions/CanXcp_MainFunction</SD>
                                     <SD GID="605a4317-9900-4727-ae54-dbf2e5d0c350">/MICROSAR/Xcp_ib_bswmd/BswModuleDescriptions/Xcp/XcpBehavior</SD>
                                     <SD GID="1c6e15d7-79fd-43ab-abb0-cf9ebe4aeaa5">/MICROSAR/Xcp_ib_bswmd/BswModuleDescriptions/Xcp/XcpBehavior/CANXCP_EXCLUSIVE_AREA_0</SD>
@@ -1394,6 +2591,16 @@
                                     <SD GID="19cffbd3-fefe-4e9a-afd3-36cebe56c0f6">/MICROSAR/Xcp_ib_bswmd/BswModuleDescriptions/Xcp/XcpBehavior/Xcp_MainFunction</SD>
                                     <SD GID="40a9d5c5-9247-461c-96f8-3244872d88eb">/MICROSAR/Xcp_ib_bswmd/BswModuleDescriptions/Xcp/XcpBehavior/Xcp_MainFunctionTimingEvent0</SD>
                                     <SD GID="c55f90e6-cb83-4161-ab0b-a320a517de7f">/MICROSAR/Xcp_ib_bswmd/BswModuleDescriptions/Xcp_MainFunction</SD>
+                                    <SD GID="3D455574-4EE0-4B6C-B981-6906122F3E59">/PortInterfaces/SG_G_DbgForce</SD>
+                                    <SD GID="84963727-24D7-4B9D-B87E-080D8A6B943A">/PortInterfaces/SG_G_DbgForce/SG_G_DbgForce</SD>
+                                    <SD GID="A3CEA023-3985-420D-AC58-3DC8922D8413">/PortInterfaces/SG_G_DbgTemp</SD>
+                                    <SD GID="250FE690-BEDA-41E2-AE9C-8D3424E1A93E">/PortInterfaces/SG_G_DbgTemp/SG_G_DbgTemp</SD>
+                                    <SD GID="DF252B19-67BE-49CE-8F5A-167DB5FD873A">/PortInterfaces/SG_G_MotorFbk</SD>
+                                    <SD GID="74690A9E-4402-4D57-BBEC-8A81772CC7ED">/PortInterfaces/SG_G_MotorFbk/SG_G_MotorFbk</SD>
+                                    <SD GID="E859C4F6-2570-4978-90EE-2E06C5F1533B">/PortInterfaces/SG_G_TempSns</SD>
+                                    <SD GID="18BF5473-D640-4147-A6A0-3C50EF204858">/PortInterfaces/SG_G_TempSns/SG_G_TempSns</SD>
+                                    <SD GID="D0A23AAF-754C-4308-B756-200171ECDDBF">/PortInterfaces/SG_G_TstCmd</SD>
+                                    <SD GID="4F4809EA-FE7B-4642-88A8-F83170FE0037">/PortInterfaces/SG_G_TstCmd/SG_G_TstCmd</SD>
                                     <SD GID="{AF35D1D4-4362-4055-B014-780FA6F9E75B}">/Predefined_DEV/CompuMethods/Dem_UdsStatusByteType</SD>
                                     <SD GID="F2570AA0-D6E5-4217-80F7-5F60B8778133">/Predefined_DEV/CompuMethods/NvM_RequestResultType</SD>
                                     <SD GID="007B24D3-5C46-4986-B3CA-31D71FEDD510">/Predefined_DEV/CompuMethods/NvM_ServiceIdType</SD>

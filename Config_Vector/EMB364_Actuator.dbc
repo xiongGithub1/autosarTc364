@@ -1,0 +1,457 @@
+VERSION "1.0.0"
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: Tester SCDM MyECU
+
+VAL_TABLE_ EMB_WorkingState 3 "Reserved" 2 "Stop" 1 "Run" 0 "Init" ;
+VAL_TABLE_ EMB_BrakingState 4 "BrakeReleasing" 3 "BrakeReleased" 2 "BrakeAppling" 1 "BrakeApplied" 0 "None" ;
+VAL_TABLE_ EMB_ParkingState 5 "Reserve" 4 "Unparking" 3 "Unpark" 2 "Parking" 1 "Park" 0 "None" ;
+VAL_TABLE_ EMB_ParkReq 4 "Reserve" 3 "Reclamp" 2 "Unpark" 1 "Park" 0 "None" ;
+VAL_TABLE_ EMB_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+VAL_TABLE_ EMB_ModeReq 3 "Reserved" 2 "Stop" 1 "Run" 0 "None" ;
+VAL_TABLE_ MotorMode 7 "CalibrationSave" 6 "CalibrationErase" 5 "Calibration" 4 "OpenLoop" 3 "FocCurrent" 2 "FocSpeed" 1 "Stop" 0 "Idle" ;
+VAL_TABLE_ FaultFlag 1 "fault" 0 "none" ;
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+
+BO_ 384 SCDM_BrkCmd: 8 SCDM
+ SG_ SCDM_BrkCmdForce : 0|16@1+ (1,0) [0|65535] "N"  MyECU
+ SG_ SCDM_BrkCmdVld : 16|1@1+ (1,0) [0|1] ""  MyECU
+ SG_ SCDM_ParkReq : 17|3@1+ (1,0) [0|7] ""  MyECU
+ SG_ SCDM_ParkReqVld : 20|1@1+ (1,0) [0|1] ""  MyECU
+ SG_ SCDM_ModeReq : 24|4@1+ (1,0) [0|15] ""  MyECU
+ SG_ SCDM_RC : 40|4@1+ (1,0) [0|15] ""  MyECU
+ SG_ SCDM_CRC : 48|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 385 TST_MotorCmd: 8 Tester
+ SG_ TST_MotorModeReq : 0|8@1+ (1,0) [0|7] ""  MyECU
+ SG_ TST_OutputEnable : 8|1@1+ (1,0) [0|1] ""  MyECU
+ SG_ TST_TargetSpeed : 16|16@1- (1,0) [-32768|32767] "rpm"  MyECU
+ SG_ TST_TargetPos : 32|16@1- (1,0) [-32768|32767] "deg"  MyECU
+ SG_ TST_TargetIq : 48|8@1- (1,0) [-128|127] "A"  MyECU
+ SG_ TST_TargetId : 56|8@1- (1,0) [-128|127] "A"  MyECU
+
+BO_ 640 EMB_CtrlFbk: 24 MyECU
+ SG_ EMB_ID : 0|4@1+ (1,0) [0|15] ""  SCDM
+ SG_ EMB_WorkingState : 4|3@1+ (1,0) [0|7] ""  SCDM
+ SG_ EMB_BrkVld : 7|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_BrakingState : 8|3@1+ (1,0) [0|7] ""  SCDM
+ SG_ EMB_ParkingState : 11|3@1+ (1,0) [0|7] ""  SCDM
+ SG_ EMB_ParkValid : 14|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_ForceValid : 15|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FaultCode : 16|8@1+ (1,0) [0|255] ""  SCDM
+ SG_ EMB_ActualForce : 24|16@1+ (1,0) [0|65535] "N"  SCDM
+ SG_ EMB_SelfLearnState : 40|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_RC : 44|4@1+ (1,0) [0|15] ""  SCDM
+ SG_ EMB_CRC : 48|8@1+ (1,0) [0|255] ""  SCDM
+ SG_ EMB_ActualSpeed : 64|16@1- (1,0) [-32768|32767] "rpm"  SCDM
+ SG_ EMB_ActualPos : 80|16@1- (1,0) [-32768|32767] "deg"  SCDM
+ SG_ EMB_ActualIq : 96|16@1- (0.1,0) [-3276.8|3276.7] "A"  SCDM
+ SG_ EMB_ActualId : 112|16@1- (0.1,0) [-3276.8|3276.7] "A"  SCDM
+ SG_ EMB_Uq : 128|16@1- (0.01,0) [-327.68|327.67] "V"  SCDM
+ SG_ EMB_Ud : 144|16@1- (0.01,0) [-327.68|327.67] "V"  SCDM
+ SG_ EMB_Vbus : 160|16@1+ (0.01,0) [0|655.35] "V"  SCDM
+ SG_ EMB_ElectricAngle : 176|16@1- (0.001,0) [-32.768|32.767] "rad"  SCDM
+
+BO_ 642 EMB_CondFault: 16 MyECU
+ SG_ EMB_MosTemp : 0|8@1+ (1,-40) [-40|215] "degC"  SCDM
+ SG_ EMB_MCUTemp : 8|8@1+ (1,-40) [-40|215] "degC"  SCDM
+ SG_ EMB_MotorTemp : 16|8@1+ (1,-40) [-40|215] "degC"  SCDM
+ SG_ EMB_KL15_Vol : 32|16@1+ (0.01,0) [0|655.35] "V"  SCDM
+ SG_ EMB_KL30_Vol : 48|16@1+ (0.01,0) [0|655.35] "V"  SCDM
+ SG_ EMB_FAULT : 64|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_POWER_FAULT : 65|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_POWER_UV_FAULT : 66|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_POWER_OV_FAULT : 67|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_MOS_OVTEMP_FAULT : 68|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_MCU_OVTEMP_FAULT : 69|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_MOTOR_OVTEMP_FAULT : 70|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_OVTEMP_FAULT : 71|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_BLDC_FAULT : 72|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_GATEDRV_UV_FAULT : 73|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_GATEDRV_VDS_FAULT : 74|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_GATEDRV_VGS_FAULT : 75|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_GATEDRV_SHT_BAT_FAULT : 76|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_GATEDRV_SHT_GND_FAULT : 77|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_GATEDRV_SEN_OC_FAULT : 78|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_MOTOR_OPEN_FAULT : 79|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_FAULT : 80|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_CALI_FAULT : 81|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_TOUCHPOINT_FAULT : 82|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_APPLY_TIMEOUT_FLT : 83|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_RELEASE_TIMEOUT_FLT : 84|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_ZERO_SIGNAL_FAULT : 85|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_VALUE_INVALID_FLT : 86|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_FORCE_CRC_FAULT : 87|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_PARK_FAULT : 88|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_UNPARK_FAULT : 89|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_PARK_MOTOR_FAULT : 90|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_PARK_MOTOR_OPEN_FAULT : 91|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_PARK_MOTOR_OC_FAULT : 92|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_STUCK_FAULT : 93|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_SCREW_STUCK_FAULT : 94|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_PDB_SEQUENCE_FAULT : 95|1@1+ (1,0) [0|1] ""  SCDM
+ SG_ EMB_TLE9180_DiagA_Reg : 96|8@1+ (1,0) [0|255] ""  SCDM
+ SG_ EMB_TLE9180_DiagB_Reg : 104|8@1+ (1,0) [0|255] ""  SCDM
+ SG_ EMB_TLE9180_Fault_Reg : 112|8@1+ (1,0) [0|255] ""  SCDM
+
+BO_ 737 EMB_Dbg: 64 MyECU
+ SG_ EMB_Dbg_ID : 0|4@1+ (1,0) [0|15] ""  Tester
+ SG_ EMB_Dbg_MosTemp : 8|8@1+ (1,-40) [-40|215] "degC"  Tester
+ SG_ EMB_Dbg_MCUTemp : 16|8@1+ (1,-40) [-40|215] "degC"  Tester
+ SG_ EMB_Dbg_MotorTemp : 24|8@1+ (1,-40) [-40|215] "degC"  Tester
+ SG_ EMB_Dbg_Target_Force : 32|16@1+ (1,0) [0|65535] "N"  Tester
+ SG_ EMB_Dbg_ActualForce : 48|16@1+ (1,0) [0|65535] "N"  Tester
+ SG_ EMB_Dbg_TargetSpeed : 64|16@1- (1,0) [-32768|32767] "rpm"  Tester
+ SG_ EMB_Dbg_ActualSpeed : 80|16@1- (1,0) [-32768|32767] "rpm"  Tester
+ SG_ EMB_Dbg_TargetIq : 96|8@1- (1,0) [-128|127] "A"  Tester
+ SG_ EMB_Dbg_ActualIq : 104|8@1- (1,0) [-128|127] "A"  Tester
+ SG_ EMB_Dbg_TargetId : 112|8@1- (1,0) [-128|127] "A"  Tester
+ SG_ EMB_Dbg_ActualId : 120|8@1- (1,0) [-128|127] "A"  Tester
+ SG_ EMB_Dbg_Uq : 128|8@1- (0.1,0) [-12.7|12.8] "V"  Tester
+ SG_ EMB_Dbg_Ud : 136|8@1- (0.1,0) [-12.7|12.8] "V"  Tester
+ SG_ EMB_Dbg_TargetPos : 144|16@1- (1,0) [-32768|32767] "deg"  Tester
+ SG_ EMB_Dbg_ActualPos : 160|16@1- (1,0) [-32768|32767] "deg"  Tester
+ SG_ EMB_Dbg_FaultCode : 176|8@1+ (1,0) [0|255] ""  Tester
+ SG_ EMB_Dbg_ForceSensorAlive_Cnt : 184|16@1- (1,0) [-32768|32767] ""  Tester
+ SG_ EMB_Dbg_ForceSensorCRC_Cnt : 200|16@1+ (1,0) [0|65535] ""  Tester
+ SG_ EMB_Dbg_TLE9180_DiagA_Reg : 216|8@1+ (1,0) [0|255] ""  Tester
+ SG_ EMB_Dbg_TLE9180_DiagB_Reg : 224|8@1+ (1,0) [0|255] ""  Tester
+ SG_ EMB_Dbg_TLE9180_DiagC_Reg : 232|8@1+ (1,0) [0|255] ""  Tester
+ SG_ EMB_Dbg_TLE9180_Fault_Reg : 240|8@1+ (1,0) [0|255] ""  Tester
+ SG_ EMB_Dbg_en_pmsm_st : 248|8@1- (1,0) [-128|127] ""  Tester
+ SG_ EMB_Dbg_en_working_mode : 256|8@1- (1,0) [-128|127] ""  Tester
+ SG_ EMB_Dbg_run_ctrl : 264|8@1- (1,0) [-128|127] ""  Tester
+ SG_ EMB_Dbg_park_mode : 272|8@1+ (1,0) [0|255] ""  Tester
+ SG_ EMB_Dbg_parkMotor_OpenFault : 281|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_parkMotor_ShortBatFault : 282|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_parkMotor_ShortGNDFault : 283|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_parkMotor_VDSFault : 284|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_parkMotor_WorkOpenFault : 280|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_WheelSpeed : 296|16@1- (0.015625,0) [-512|512] "kph"  Tester
+ SG_ EMB_Dbg_WheelSpeed_Rpm : 312|32@1- (1,0) [-2147483648|2147483647] "rpm"  Tester
+ SG_ EMB_Dbg_FAULT : 344|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_POWER_FAULT : 345|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_OVTEMP_FAULT : 346|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_BLDC_FAULT : 347|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_FAULT : 348|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PARK_MOTOR_FAULT : 349|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_STUCK_FAULT : 350|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_POWER_OV_FAULT : 352|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_POWER_UV_FAULT : 353|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_MOS_OVTEMP_FAULT : 354|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_MCU_OVTEMP_FAULT : 355|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_MOTOR_OVTEMP_FAULT : 356|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PDB_SEQUENCE_FAULT : 357|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_GATEDRV_UV_FAULT : 358|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_GATEDRV_SHT_BAT_FAULT : 359|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_GATEDRV_SHT_GND_FAULT : 360|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_GATEDRV_VDS_FAULT : 361|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_GATEDRV_VGS_FAULT : 362|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_GATEDRV_SEN_OC_FAULT : 363|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_CALI_FAULT : 364|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_TOUCHPOINT_FAULT : 365|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_CRC_FAULT : 366|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_VALUE_INVALID_FLT : 367|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_ZERO_SIGNAL_FAULT : 368|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_APPLY_TIMEOUT_FLT : 369|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_FORCE_RELEASE_TIMEOUT_FLT : 370|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PARK_FAULT : 371|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_UNPARK_FAULT : 372|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PARK_MOTOR_OPEN_FAULT : 373|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PARK_MOTOR_SHORT_BAT_FLT : 374|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PARK_MOTOR_SHORT_GND_FLT : 375|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_PARK_MOTOR_OC_FAULT : 376|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_SCREW_STUCK_FAULT : 377|1@1+ (1,0) [0|1] ""  Tester
+ SG_ EMB_Dbg_KL15_Vol : 384|16@1+ (0.01,0) [0|655.35] "V"  Tester
+ SG_ EMB_Dbg_KL30_Vol : 400|16@1+ (0.01,0) [0|655.35] "V"  Tester
+ SG_ EMB_Dbg_Target_Gap : 416|16@1- (1,0) [-32768|32767] "deg"  Tester
+ SG_ EMB_Dbg_TargetPosCal : 432|16@1+ (1,0) [0|65535] ""  Tester
+ SG_ pressure1 : 448|16@1+ (1,0) [0|65535] "N"  Tester
+
+BO_ 1536 msg_nm_MyECU: 8 MyECU
+ SG_ Nm_MyECU_SNI : 0|8@1+ (1,0) [0|255] ""  SCDM
+ SG_ Nm_MyECU_CBV : 8|8@1+ (1,0) [0|255] ""  SCDM
+
+BO_ 1537 msg_nm_SCDM: 8 SCDM
+ SG_ Nm_SCDM_SNI : 0|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Nm_SCDM_CBV : 8|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 1868 msg_diag_Request_MyECU: 8 Tester
+ SG_ Signal_DiagRequestMyECU : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  MyECU
+
+BO_ 1884 msg_diag_Response_MyECU: 8 MyECU
+ SG_ Signal_DiagResponseMyECU : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  Tester
+
+BO_ 2015 msg_diag_RequestGlobal: 8 Tester
+ SG_ Signal_DiagRequestGlobal : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  MyECU
+
+
+
+CM_ "EMB actuator (single caliper) CAN FD matrix for last364. RX: SCDM_BrkCmd 0x180, TST_MotorCmd 0x181. TX packed: EMB_CtrlFbk 0x280 FD 24B (status+motor), EMB_CondFault 0x282 FD 16B (temp/supply+fault), EMB_Dbg 0x2E1 FD 64B (bench, includes former gap). Retired IDs: 0x281 EMB_MotorFbk, 0x283 EMB_Fault, 0x3F1 EMB_DbgGap. NM 0x600-0x6FF and UDS 0x74C/0x75C/0x7DF unchanged. IDs 0x6Ex intentionally NOT used (inside CanNm range).";
+CM_ BO_ 384 "SCDM -> EMB brake command, 10 ms. Target clamp force [N], park request, mode request, RC+CRC placeholders for E2E.";
+CM_ BO_ 385 "Tester -> EMB motor bench command, 10 ms. MotorModeReq aligns with MotorMode.h enum (0..7); targets used in OpenLoop/FocSpeed/FocCurrent/Calibration modes.";
+CM_ BO_ 640 "EMB -> SCDM fast feedback, 5 ms, CAN FD 24B. Byte0-6 status (was EMB_Status), byte8-23 motor (was EMB_MotorFbk). Byte7 reserved.";
+CM_ BO_ 642 "EMB -> SCDM slow frame, 100 ms, CAN FD 16B. Byte0-7 temp and KL15/KL30 (was EMB_TempVolt), byte8-14 fault bits and TLE9180 regs (was EMB_Fault).";
+CM_ BO_ 737 "Bench debug frame, 20 ms, CAN FD 64B. Layout follows CRRC Debug_EMB_xx_Message_2. Target_Gap and TargetPosCal appended at bit 416 (was EMB_DbgGap 0x3F1). pressure1 at bit 448 is PressureSensor channel 1 [N].";
+CM_ SG_ 737 pressure1 "Pressure sensor 1 clamp force. Maps PressureValues.PressureValue1 (kN) * 1000.";
+CM_ SG_ 385 TST_MotorModeReq "0 Idle, 1 Stop, 2 FocSpeed, 3 FocCurrent, 4 OpenLoop, 5 Calibration, 6 CalibrationErase, 7 CalibrationSave.";
+CM_ SG_ 640 EMB_FaultCode "0 NoFault, 1 PowerFault, 2 MosTempFault, 3 McuTempFault, 4 MotorTempFault, 5 ForceCaliTimeout, 6 TouchpointTimeout, 7 GateDriverFault, 8 PdbSequenceFault, 9 ForceFault, 10 ForceApplyTimeout, 11 ForceReleaseTimeout, 12 ParkFuncFail, 13 ParkMotorFault, 14 ParkFault, 15 UnparkFault.";
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ BO_  "GenMsgStartDelayTime" INT 0 100000;
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 1000;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 100;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 10000;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 100000;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "cyclicX","spontanX","cyclicIfActiveX","spontanWithDelay","cyclicAndSpontanX","cyclicAndSpontanWithDelay","spontanWithRepetition","cyclicIfActiveAndSpontanWD","cyclicIfActiveFast","cyclicWithRepeatOnDemand";
+BA_DEF_ SG_  "GenSigStartValue" INT 0 0;
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 0;
+BA_DEF_ SG_  "GenSigCycleTimeActive" INT 0 0;
+BA_DEF_ SG_  "GenSigCycleTime" INT 0 0;
+BA_DEF_ SG_  "GenSigSendType" ENUM  "cyclicX","spontanX","cyclicIfActiveX","spontanWithDelay","cyclicAndSpontanX","cyclicAndSpontanWithDelay","spontanWithRepetition","cyclicIfActiveAndSpontanWD","cyclicIfActiveFast","cyclicWithRepeatOnDemand","none","NotUsed","NotUsed";
+BA_DEF_  "Baudrate" INT 0 1000000;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "Manufacturer" STRING ;
+BA_DEF_  "DbName" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "NmType" STRING ;
+BA_DEF_  "NmAsrWaitBusSleepTime" INT 0 65535;
+BA_DEF_  "NmAsrTimeoutTime" INT 0 65535;
+BA_DEF_  "NmAsrRepeatMessageTime" INT 0 65535;
+BA_DEF_ BU_  "NmAsrNodeIdentifier" INT 0 255;
+BA_DEF_ BU_  "NmAsrNode" ENUM  "no","yes";
+BA_DEF_  "NmAsrMessageCount" INT 0 256;
+BA_DEF_ BO_  "NmAsrMessage" ENUM  "no","yes";
+BA_DEF_ BU_  "NmAsrCanMsgReducedTime" INT 0 65535;
+BA_DEF_  "NmAsrCanMsgCycleTime" INT 0 65535;
+BA_DEF_ BU_  "NmAsrCanMsgCycleOffset" INT 0 65535;
+BA_DEF_  "NmAsrBaseAddress" HEX 0 65535;
+BA_DEF_  "IlTxTimeout" INT 0 65535;
+BA_DEF_ BU_  "ILUsed" ENUM  "No","Yes";
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagConnection" INT 0 65535;
+BA_DEF_ BO_  "DiagRequest" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagResponse" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagUUDTResponse" ENUM  "No","Yes";
+BA_DEF_REL_ BU_SG_REL_  "GenSigTimeoutTime" INT 0 65535;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_DEF_DEF_  "GenMsgStartDelayTime" 0;
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "GenMsgSendType" "cyclicX";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigCycleTimeActive" 0;
+BA_DEF_DEF_  "GenSigCycleTime" 0;
+BA_DEF_DEF_  "GenSigSendType" "cyclicX";
+BA_DEF_DEF_  "Baudrate" 500000;
+BA_DEF_DEF_  "BusType" "CAN FD";
+BA_DEF_DEF_  "Manufacturer" "CLBT";
+BA_DEF_DEF_  "DbName" "EMB364_Actuator";
+BA_DEF_DEF_  "ProtocolType" "StandardCAN";
+BA_DEF_DEF_  "NmType" "";
+BA_DEF_DEF_  "NmAsrWaitBusSleepTime" 750;
+BA_DEF_DEF_  "NmAsrTimeoutTime" 1000;
+BA_DEF_DEF_  "NmAsrRepeatMessageTime" 400;
+BA_DEF_DEF_  "NmAsrNodeIdentifier" 0;
+BA_DEF_DEF_  "NmAsrNode" "yes";
+BA_DEF_DEF_  "NmAsrMessageCount" 256;
+BA_DEF_DEF_  "NmAsrMessage" "no";
+BA_DEF_DEF_  "NmAsrCanMsgReducedTime" 50;
+BA_DEF_DEF_  "NmAsrCanMsgCycleTime" 100;
+BA_DEF_DEF_  "NmAsrCanMsgCycleOffset" 0;
+BA_DEF_DEF_  "NmAsrBaseAddress" 1536;
+BA_DEF_DEF_  "IlTxTimeout" 0;
+BA_DEF_DEF_  "ILUsed" "Yes";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "GenMsgILSupport" "Yes";
+BA_DEF_DEF_  "DiagConnection" 0;
+BA_DEF_DEF_  "DiagRequest" "No";
+BA_DEF_DEF_  "DiagResponse" "No";
+BA_DEF_DEF_  "DiagUUDTResponse" "No";
+BA_DEF_DEF_REL_ "GenSigTimeoutTime" 0;
+
+BA_ "Manufacturer" "CLBT";
+BA_ "DbName" "EMB364_Actuator";
+BA_ "BusType" "CAN FD";
+BA_ "Baudrate" 500000;
+BA_ "ProtocolType" "StandardCAN";
+BA_ "NmType" "NmAsr";
+BA_ "NmAsrBaseAddress" 1536;
+BA_ "NmAsrMessageCount" 256;
+BA_ "NmAsrCanMsgCycleTime" 100;
+BA_ "NmAsrTimeoutTime" 1000;
+BA_ "NmAsrRepeatMessageTime" 400;
+BA_ "NmAsrWaitBusSleepTime" 750;
+
+BA_ "ILUsed" BU_ MyECU 1;
+BA_ "ILUsed" BU_ Tester 1;
+BA_ "ILUsed" BU_ SCDM 1;
+BA_ "NmAsrNode" BU_ Tester 0;
+BA_ "NmAsrNode" BU_ SCDM 1;
+BA_ "NmAsrNode" BU_ MyECU 1;
+BA_ "NmAsrNodeIdentifier" BU_ MyECU 0;
+BA_ "NmAsrNodeIdentifier" BU_ SCDM 1;
+BA_ "NmAsrCanMsgCycleOffset" BU_ MyECU 0;
+BA_ "NmAsrCanMsgReducedTime" BU_ MyECU 50;
+BA_ "NmAsrCanMsgCycleOffset" BU_ SCDM 0;
+BA_ "NmAsrCanMsgReducedTime" BU_ SCDM 50;
+
+BA_ "GenMsgILSupport" BO_ 384 1;
+BA_ "GenMsgSendType" BO_ 384 0;
+BA_ "GenMsgCycleTime" BO_ 384 10;
+BA_ "VFrameFormat" BO_ 384 0;
+
+BA_ "GenMsgILSupport" BO_ 385 1;
+BA_ "GenMsgSendType" BO_ 385 0;
+BA_ "GenMsgCycleTime" BO_ 385 10;
+BA_ "VFrameFormat" BO_ 385 0;
+
+BA_ "GenMsgILSupport" BO_ 640 1;
+BA_ "GenMsgSendType" BO_ 640 0;
+BA_ "GenMsgCycleTime" BO_ 640 5;
+BA_ "VFrameFormat" BO_ 640 14;
+
+BA_ "GenMsgILSupport" BO_ 642 1;
+BA_ "GenMsgSendType" BO_ 642 0;
+BA_ "GenMsgCycleTime" BO_ 642 100;
+BA_ "VFrameFormat" BO_ 642 14;
+
+BA_ "GenMsgILSupport" BO_ 737 1;
+BA_ "GenMsgSendType" BO_ 737 0;
+BA_ "GenMsgCycleTime" BO_ 737 20;
+BA_ "VFrameFormat" BO_ 737 14;
+
+BA_ "GenMsgILSupport" BO_ 1536 0;
+BA_ "NmAsrMessage" BO_ 1536 1;
+BA_ "VFrameFormat" BO_ 1536 0;
+BA_ "GenMsgSendType" BO_ 1536 0;
+BA_ "GenMsgCycleTime" BO_ 1536 100;
+
+BA_ "GenMsgILSupport" BO_ 1537 0;
+BA_ "NmAsrMessage" BO_ 1537 1;
+BA_ "VFrameFormat" BO_ 1537 0;
+BA_ "GenMsgSendType" BO_ 1537 0;
+BA_ "GenMsgCycleTime" BO_ 1537 100;
+
+BA_ "GenMsgILSupport" BO_ 1868 1;
+BA_ "VFrameFormat" BO_ 1868 0;
+BA_ "GenMsgSendType" BO_ 1868 1;
+BA_ "GenMsgCycleTime" BO_ 1868 0;
+BA_ "DiagConnection" BO_ 1868 57345;
+BA_ "DiagRequest" BO_ 1868 1;
+
+BA_ "GenMsgILSupport" BO_ 1884 1;
+BA_ "VFrameFormat" BO_ 1884 0;
+BA_ "GenMsgSendType" BO_ 1884 1;
+BA_ "GenMsgCycleTime" BO_ 1884 0;
+BA_ "DiagConnection" BO_ 1884 57345;
+BA_ "DiagResponse" BO_ 1884 1;
+
+BA_ "GenMsgILSupport" BO_ 2015 1;
+BA_ "VFrameFormat" BO_ 2015 0;
+BA_ "GenMsgSendType" BO_ 2015 1;
+BA_ "GenMsgCycleTime" BO_ 2015 0;
+BA_ "DiagConnection" BO_ 2015 57345;
+BA_ "DiagRequest" BO_ 2015 1;
+
+VAL_ 384 SCDM_ParkReq 4 "Reserve" 3 "Reclamp" 2 "Unpark" 1 "Park" 0 "None" ;
+VAL_ 384 SCDM_ModeReq 3 "Reserved" 2 "Stop" 1 "Run" 0 "None" ;
+VAL_ 385 TST_MotorModeReq 7 "CalibrationSave" 6 "CalibrationErase" 5 "Calibration" 4 "OpenLoop" 3 "FocCurrent" 2 "FocSpeed" 1 "Stop" 0 "Idle" ;
+VAL_ 640 EMB_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+VAL_ 640 EMB_WorkingState 3 "Reserved" 2 "Stop" 1 "Run" 0 "Init" ;
+VAL_ 640 EMB_BrakingState 4 "BrakeReleasing" 3 "BrakeReleased" 2 "BrakeAppling" 1 "BrakeApplied" 0 "None" ;
+VAL_ 640 EMB_ParkingState 5 "Reserve" 4 "Unparking" 3 "Unpark" 2 "Parking" 1 "Park" 0 "None" ;
+VAL_ 640 EMB_FaultCode 15 "UNPARK_FAULT" 14 "PARK_FAULT" 13 "PARK_MOTOR_FAULT" 12 "PARK_FUNC_FAIL" 11 "FORCE_RELEASE_TIMEOUT" 10 "FORCE_APPLY_TIMEOUT" 9 "FORCE_FAULT" 8 "PDB_SEQUENCE_FAULT" 7 "GATEDRV_FAULT" 6 "TOUCHPOINT_TIMEOUT" 5 "FORCE_CALI_TIMEOUT" 4 "MOTOR_TEMP_FAULT" 3 "MCU_TEMP_FAULT" 2 "MOS_TEMP_FAULT" 1 "PowerFault" 0 "NoFault" ;
+VAL_ 640 EMB_SelfLearnState 1 "SelfLearnDone" 0 "SelfLearnNone" ;
+VAL_ 642 EMB_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_POWER_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_POWER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_POWER_OV_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_MOS_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_MCU_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_MOTOR_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_BLDC_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_GATEDRV_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_GATEDRV_VDS_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_GATEDRV_VGS_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_GATEDRV_SHT_BAT_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_GATEDRV_SHT_GND_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_GATEDRV_SEN_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_MOTOR_OPEN_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_CALI_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_TOUCHPOINT_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_APPLY_TIMEOUT_FLT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_RELEASE_TIMEOUT_FLT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_ZERO_SIGNAL_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_VALUE_INVALID_FLT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_FORCE_CRC_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_PARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_UNPARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_PARK_MOTOR_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_PARK_MOTOR_OPEN_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_PARK_MOTOR_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_SCREW_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 642 EMB_PDB_SEQUENCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 EMB_Dbg_FaultCode 15 "UNPARK_FAULT" 14 "PARK_FAULT" 13 "PARK_MOTOR_FAULT" 12 "PARK_FUNC_FAIL" 11 "FORCE_RELEASE_TIMEOUT" 10 "FORCE_APPLY_TIMEOUT" 9 "FORCE_FAULT" 8 "PDB_SEQUENCE_FAULT" 7 "GATEDRV_FAULT" 6 "TOUCHPOINT_TIMEOUT" 5 "FORCE_CALI_TIMEOUT" 4 "MOTOR_TEMP_FAULT" 3 "MCU_TEMP_FAULT" 2 "MOS_TEMP_FAULT" 1 "PowerFault" 0 "NoFault" ;
+VAL_ 737 EMB_Dbg_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+
+SIG_GROUP_ 384 G_BrkCmd 1 : SCDM_BrkCmdForce SCDM_BrkCmdVld SCDM_ParkReq SCDM_ParkReqVld SCDM_ModeReq SCDM_RC SCDM_CRC;
+SIG_GROUP_ 385 G_TstCmd 1 : TST_MotorModeReq TST_OutputEnable TST_TargetSpeed TST_TargetPos TST_TargetIq TST_TargetId;
+SIG_GROUP_ 640 G_Status 1 : EMB_ID EMB_WorkingState EMB_BrkVld EMB_BrakingState EMB_ParkingState EMB_ParkValid EMB_ForceValid EMB_FaultCode EMB_ActualForce EMB_SelfLearnState EMB_RC EMB_CRC;
+SIG_GROUP_ 640 G_MotorFbk 1 : EMB_ActualSpeed EMB_ActualPos EMB_ElectricAngle EMB_ActualIq EMB_ActualId EMB_Uq EMB_Ud EMB_Vbus;
+SIG_GROUP_ 642 G_TempSns 1 : EMB_MosTemp EMB_MCUTemp EMB_MotorTemp;
+SIG_GROUP_ 642 G_PwrSup 1 : EMB_KL15_Vol EMB_KL30_Vol;
+SIG_GROUP_ 642 G_PwrTempFlt 1 : EMB_FAULT EMB_POWER_FAULT EMB_POWER_UV_FAULT EMB_POWER_OV_FAULT EMB_MOS_OVTEMP_FAULT EMB_MCU_OVTEMP_FAULT EMB_MOTOR_OVTEMP_FAULT EMB_OVTEMP_FAULT;
+SIG_GROUP_ 642 G_GateDrvFlt 1 : EMB_BLDC_FAULT EMB_GATEDRV_UV_FAULT EMB_GATEDRV_VDS_FAULT EMB_GATEDRV_VGS_FAULT EMB_GATEDRV_SHT_BAT_FAULT EMB_GATEDRV_SHT_GND_FAULT EMB_GATEDRV_SEN_OC_FAULT EMB_MOTOR_OPEN_FAULT;
+SIG_GROUP_ 642 G_ForceFlt 1 : EMB_FORCE_FAULT EMB_FORCE_CALI_FAULT EMB_FORCE_TOUCHPOINT_FAULT EMB_FORCE_APPLY_TIMEOUT_FLT EMB_FORCE_RELEASE_TIMEOUT_FLT EMB_FORCE_ZERO_SIGNAL_FAULT EMB_FORCE_VALUE_INVALID_FLT EMB_FORCE_CRC_FAULT;
+SIG_GROUP_ 642 G_ParkFlt 1 : EMB_PARK_FAULT EMB_UNPARK_FAULT EMB_PARK_MOTOR_FAULT EMB_PARK_MOTOR_OPEN_FAULT EMB_PARK_MOTOR_OC_FAULT EMB_STUCK_FAULT EMB_SCREW_STUCK_FAULT EMB_PDB_SEQUENCE_FAULT;
+SIG_GROUP_ 642 G_GateDrvReg 1 : EMB_TLE9180_DiagA_Reg EMB_TLE9180_DiagB_Reg EMB_TLE9180_Fault_Reg;
+SIG_GROUP_ 737 G_DbgState 1 : EMB_Dbg_ID EMB_Dbg_FaultCode EMB_Dbg_en_pmsm_st EMB_Dbg_en_working_mode EMB_Dbg_run_ctrl EMB_Dbg_park_mode;
+SIG_GROUP_ 737 G_DbgElec 1 : EMB_Dbg_Uq EMB_Dbg_Ud EMB_Dbg_TargetIq EMB_Dbg_TargetId EMB_Dbg_ActualIq EMB_Dbg_ActualId;
+SIG_GROUP_ 737 G_DbgMech 1 : EMB_Dbg_TargetSpeed EMB_Dbg_ActualSpeed EMB_Dbg_TargetPos EMB_Dbg_ActualPos EMB_Dbg_WheelSpeed EMB_Dbg_WheelSpeed_Rpm;
+SIG_GROUP_ 737 G_DbgForce 1 : EMB_Dbg_Target_Force EMB_Dbg_ActualForce EMB_Dbg_ForceSensorAlive_Cnt EMB_Dbg_ForceSensorCRC_Cnt pressure1;
+SIG_GROUP_ 737 G_DbgTemp 1 : EMB_Dbg_MosTemp EMB_Dbg_MCUTemp EMB_Dbg_MotorTemp;
+SIG_GROUP_ 737 G_DbgSupply 1 : EMB_Dbg_KL15_Vol EMB_Dbg_KL30_Vol;
+SIG_GROUP_ 737 G_DbgGap 1 : EMB_Dbg_Target_Gap EMB_Dbg_TargetPosCal;
+SIG_GROUP_ 737 G_DbgGateDrvReg 1 : EMB_Dbg_TLE9180_DiagA_Reg EMB_Dbg_TLE9180_DiagB_Reg EMB_Dbg_TLE9180_DiagC_Reg EMB_Dbg_TLE9180_Fault_Reg;
+SIG_GROUP_ 737 G_DbgFlt 1 : EMB_Dbg_parkMotor_OpenFault EMB_Dbg_parkMotor_ShortBatFault EMB_Dbg_parkMotor_ShortGNDFault EMB_Dbg_parkMotor_VDSFault EMB_Dbg_parkMotor_WorkOpenFault EMB_Dbg_FAULT EMB_Dbg_POWER_FAULT EMB_Dbg_OVTEMP_FAULT EMB_Dbg_BLDC_FAULT EMB_Dbg_FORCE_FAULT EMB_Dbg_PARK_MOTOR_FAULT EMB_Dbg_STUCK_FAULT EMB_Dbg_POWER_OV_FAULT EMB_Dbg_POWER_UV_FAULT EMB_Dbg_MOS_OVTEMP_FAULT EMB_Dbg_MCU_OVTEMP_FAULT EMB_Dbg_MOTOR_OVTEMP_FAULT EMB_Dbg_PDB_SEQUENCE_FAULT EMB_Dbg_GATEDRV_UV_FAULT EMB_Dbg_GATEDRV_SHT_BAT_FAULT EMB_Dbg_GATEDRV_SHT_GND_FAULT EMB_Dbg_GATEDRV_VDS_FAULT EMB_Dbg_GATEDRV_VGS_FAULT EMB_Dbg_GATEDRV_SEN_OC_FAULT EMB_Dbg_FORCE_CALI_FAULT EMB_Dbg_FORCE_TOUCHPOINT_FAULT EMB_Dbg_FORCE_CRC_FAULT EMB_Dbg_FORCE_VALUE_INVALID_FLT EMB_Dbg_FORCE_ZERO_SIGNAL_FAULT EMB_Dbg_FORCE_APPLY_TIMEOUT_FLT EMB_Dbg_FORCE_RELEASE_TIMEOUT_FLT EMB_Dbg_PARK_FAULT EMB_Dbg_UNPARK_FAULT EMB_Dbg_PARK_MOTOR_OPEN_FAULT EMB_Dbg_PARK_MOTOR_SHORT_BAT_FLT EMB_Dbg_PARK_MOTOR_SHORT_GND_FLT EMB_Dbg_PARK_MOTOR_OC_FAULT EMB_Dbg_SCREW_STUCK_FAULT;

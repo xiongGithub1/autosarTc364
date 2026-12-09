@@ -1,0 +1,61 @@
+﻿TLF35584
+State Machine  
+Data Sheet 93 Rev. 2.0, 2017-03-16
+ 
+11.2.5 SLEEP-state
+The SLEEP-state is a low powe r state which the 碌C may enter to redu ce the current cons umption when the
+application is not used (e.g. micro controller is in STOP mode). The 碌C may configure the status of regulators and
+the safety functions via SPI command in the previous state. The application is in a safe state
+Figure 30 SLEEP-state
+Table 11-5 SLEEP-state Settings
+Part/Function Value Description
+LDO_Stby SELECTED 鈥?The LDO_Stby is switched ON or O FF according to previous configuration.
+PreReg ON 鈥?The step down pre regulator is on
+鈥?Step up pre regulator is active depending on the input voltage and this 
+option is selected by pin STU
+LDO_碌C ON 鈥?The LDO_碌C is switched on
+鈥?In SLEEP-state the device is monitoring the output current of LDO_碌C: If 
+the LDO_碌C current exceeds a certain threshold ILDO_碌C,att, an interrupt will 
+be generated and the device will move to WAKE state
+LDO_Com SELECTED 鈥?The LDO_Com is switched ON or OFF depending on the configuration by 
+the state transition request to move into SLEEP and cannot be changed in 
+SLEEP state.
+Core_Sup adj. ADJUSTED 鈥?The Core_Sup adj. is switched ON or OFF depending on pin SEC 
+(SEC pin considered only during power-sequencing)
+Volt_Ref SELECTED 鈥?The Volt_Ref is switched ON or O FF depending on the configuration by the 
+state transition request to move into SLEEP and cannot be changed in 
+SLEEP state.
+Tr.1 & 2 SELECTED 鈥?The trackers are switched ON or OF F depending on the configuration by 
+the state transition request to move into SLEEP and cannot be changed in 
+SLEEP-state
+Wake-up-T. SELECTED 鈥?The wake-up timer is ON or OFF depending on its configuration
+Watchdogs SELECTED 鈥?The watchdogs are ON or OFF depend ing on their configuration for SLEEP
+Error monitoring SELECTED 鈥?The Error monitoring is ON or OFF depending on its configuration for 
+SLEEP
+RESET HIGH 鈥?The reset output is HIGH
+SSC, SS1&2 LOW 鈥?Both safe state signals are LOW and  the application is in safe state
+LDO_渭C
+ON
+LDO_Com
+SELECTED
+Tr 1 & 2
+SELECTED
+Core_Sup adj
+ADJUSTED
+LDO_Stby
+SELECTED
+Volt_Ref
+SELECTED
+PreReg
+ON
+WatchDogs
+SELECTED
+RESET
+HIGH
+Wakeup-T
+SELECTED
+SSC, SS1&2
+LOW
+SLEEP
+Error Monitoring
+SELECTED

@@ -1,0 +1,354 @@
+﻿==== 86 ====
+TLF35584
+State Machine  
+Data Sheet 86 Rev. 2.0, 2017-03-16
+ 
+11 State Machine
+11.1 Introduction
+The state machine describes the different states of operation, the device may get into. The following figure shows
+the state machine flow diagram, for detailed information please refer to following pages.
+Figure 25 Flow Diagram State Machine
+REACTION ON DETECTED FAULTS
+LDO_渭C
+OFF
+LDO_Com
+OFF
+Tr 1 & 2
+OFF
+Core_Sup adj
+OFF
+LDO_Stby
+SELECTED
+Volt_Ref
+OFF
+PreReg
+OFF
+WatchDogs
+OFF
+RESET
+LOW
+Wakeup-T
+SELECTED
+SSC, SS1&2
+LOW
+STANDBY
+Error Monitoring
+OFF
+LDO_渭C
+OFF
+LDO_Com
+OFF
+Tr 1 & 2
+OFF
+Core_Sup adj
+OFF
+LDO_Stby
+OFF
+Volt_Ref
+OFF
+PreReg
+OFF
+WatchDogs
+OFF
+RESET
+LOW
+Wakeup-T
+OFF
+SSC, SS1&2
+LOW
+FAILSAFE
+Error Monitoring
+OFF
+LDO_渭C
+ON
+LDO_Com
+ON*
+Tr 1 & 2
+ON*
+Core_Sup adj
+ADJUSTED
+LDO_Stby
+SELECTABLE**
+Volt_Ref
+ON*
+PreReg
+ON
+WatchDogs
+ON*
+RESET
+ACTIVE
+Wakeup-T
+OFF
+SSC, SS1&2
+LOW
+INIT
+Error Monitoring
+ON*
+LDO_渭C
+OFF
+LDO_Com
+OFF
+Tr 1 & 2
+OFF
+Core_Sup adj
+OFF
+LDO_Stby
+OFF
+Volt_Ref
+OFF
+PreReg
+OFF
+WatchDogs
+OFF
+RESET
+LOW
+Wakeup-T
+OFF
+SSC, SS1&2
+LOW
+POWERDOWN
+Error Monitoring
+OFF
+LDO_渭C
+ON
+LDO_Com
+SELECTABLE
+Tr 1 & 2
+SELECTABLE
+Core_Sup adj
+ADJUSTED
+LDO_Stby
+SELECTABLE
+Volt_Ref
+SELECTABLE
+PreReg
+ON
+WatchDogs
+SELECTABLE
+RESET
+HIGH
+Wakeup-T
+OFF
+SSC, SS1&2
+HIGH
+NORMAL
+Error Monitoring
+SELECTABLE
+LDO_渭C
+ON
+LDO_Com
+SELECTABLE
+Tr 1 & 2
+SELECTABLE
+Core_Sup adj
+ADJUSTED
+LDO_Stby
+SELECTABLE
+Volt_Ref
+SELECTABLE
+PreReg
+ON
+WatchDogs
+SELECTABLE
+RESET
+HIGH
+Wakeup-T
+OFF
+SSC, SS1&2
+LOW
+WAKE
+Error Monitoring
+SELECTABLE
+Move to FAILSAFE State
+ LDO_渭C:
+ CORE_Sup adj.: 
+ LDO_Stby:
+ Volt_Ref:
+ PreReg:
+ Three initialization failures consecutively
+ BIAS-current Monitor
+ TSD of Monitoring block
+ Monitor of fuse selection
+ Supply voltage (VS) above functional range 
+(except for STANDBY)
+OV, StG, TSD
+OV, StG
+OV, StG
+OV
+OV, TSD, StG 
+ LDO_渭C:
+ CORE_Sup adj.: 
+ LDO_Stby:
+ Watchdog Error 
+Counter (WWD/FWD) Overflow
+ Error Monitoring triggered
+ INIT timer expired  
+UV
+UV
+UV
+Move to INIT State Stay in current State
+ Volt_Ref:
+ Tr 1 & 2: 
+ LDO_Com:
+ PreReg:
+ LDO_Stby:
+ Watchdog Error Counter (WWD/FWD) 
+increased
+ Error Monitoring Recovery delay time active
+ TSD prewarning
+ Comp BG1 <-> BG2 > 4%
+UV, StG, OC
+OV, UV, StG
+OV,UV,StG, TSD
+UV
+OC
+Move to POWERDOWN
+ Internal Supplies
+ Supply VS    
+UV, OV
+UV  
+*   : Switched ON by entering the INIT state, then selectable via SPI
+** : Switched ON by default after POR, then selectable via SPI
+SPI: 
+Start ABIST
+-> Generate Interrupt
+SPI: 
+Go to NORMAL
+ENA = /WAK = 1
+Wakeup-Timer expired/ SPI: Go to 
+NORMAL
+ (config)
+Power-On-Reset 
+(POR) released.
+(int. supplies ok)
+ENA =  or
+ WAK = 1
+&
+SPI: Go to 
+STANDBY/
+渭C current not 
+below threshold
+-> Generate 
+RESET
+NO ENA    , 
+WAK = 0
+&
+SPI: Go to 
+STANDBY
+SPI: Go to 
+STANDBY
+ENA = /
+WAK = 1/
+Timer expired
+LDO_渭C
+ON
+LDO_Com
+SELECTED
+Tr 1 & 2
+SELECTED
+Core_Sup adj
+ADJUSTED
+LDO_Stby
+SELECTED
+Volt_Ref
+SELECTED
+PreReg
+ON
+WatchDogs
+SELECTED
+RESET
+HIGH
+Wakeup-T
+SELECTED
+SSC, SS1&2
+LOW
+SLEEP
+Error Monitoring
+SELECTED
+ENA = 1 or WAK = 1
+&
+SPI: Go to SLEEP/
+渭C current not below 
+threshold
+-> Generate Interrupt
+NO ENA = ,
+ WAK = 0
+&
+SPI: Go to 
+SLEEP
+ENA = 1or WAK = 1
+or
+SPI: Go to WAKE/
+Wakeup-Timer expired/
+渭C current  not below 
+threshold
+-> Generate Interrupt
+NO ENA    , WAK = 0 & SPI: Go to SLEEP
+
+==== 94 ====
+TLF35584
+State Machine  
+Data Sheet 94 Rev. 2.0, 2017-03-16
+ 
+11.2.6 WAKE-state
+The WAKE-state is an inte rmediate state between NO RMAL and the low power states SLEEP and STANDBY.
+This state provides the same functionality as the NORMAL  state, but shall ensure the application being in safe
+state by keeping low the safe state outputs. It should be used to prepare the system for a correct and safe reentry
+to the NORMAL state by servicing the watchdogs and the error monitoring (minimum 3 periods) according to the
+selected configuration. Furthermore it provides the possibility to move the device into the low power states SLEEP
+and STANDBY. 
+The TLF35584 moves fr om SLEEP or from the transition to SLEEP into WAKE state, if the output current from
+LDO_碌C exceeds a certain threshold ILDO_碌C,att, an valid ENA or WAK signal is recognized or the SPI command
+GoToWake is sent. Another transition into WAKE state is initiated by the usage of the ABIST in NORMAL state.
+By entering the state an interrupt is generated and the supervision functions (watchdogs and ERR monitoring) will
+become active according to  their previous configuration in NORMAL  state. Upon entering the WAKE-state the
+configuration of the LDOs resumes to the one of the previous NORMAL state. The application is in a safe state
+Figure 31 WAKE-state
+Table 11-6 WAKE-state Settings
+Part/Function Value Description
+LDO_Stby SELECTAB
+LE
+鈥?The LDO_Stby may be switched ON or OFF by SPI command.
+PreReg ON 鈥?The step down pre regulator is on
+鈥?Step up pre regulator is active depending on the input voltage and this 
+option is selected by pin STU.
+LDO_碌C ON 鈥?The LDO_碌C is on
+LDO_Com SELECTAB
+LE
+鈥?The LDO_Com will be switched ON or OFF depending on its configuration 
+in the NORMAL-state prior to SLEEP-state when entering WAKE-state
+鈥?It may be switched on of off by SPI command
+Core_Sup adj. ADJUSTED 鈥?The Core_Sup adj. is switched ON or OFF depending on pin SEC 
+(SEC pin considered only during power-sequencing)
+Volt_Ref SELECTAB
+LE
+鈥?The voltage reference will be switch ed ON or OFF depending on its 
+configuration in NORMAL-state prior to SLEEP-state when entering 
+WAKE-state
+鈥?It may be switched on of off by SPI command
+LDO_渭C
+ON
+LDO_Com
+SELECTABLE
+Tr 1 & 2
+SELECTABLE
+Core_Sup adj
+ADJUSTED
+LDO_Stby
+SELECTABLE
+Volt_Ref
+SELECTABLE
+PreReg
+ON
+WatchDogs
+SELECTABLE
+RESET
+ACTIVE
+Wakeup-T
+OFF
+SSC, SS1&2
+LOW
+WAKE
+Error Monitoring
+SELECTABLE
+

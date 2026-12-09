@@ -26,9 +26,9 @@
     </Environment>
     <Folders>
         <ECUC>.\Config\ECUC</ECUC>
-        <GenData>.\Appl\GenData</GenData>
-        <GenDataVtt>.\Appl\GenDataVtt</GenDataVtt>
-        <Source>.\Appl\Source</Source>
+        <GenData>F:\workFiles\TC367\TC367\workspace\last364\02_BSW\00_config\GenData</GenData>
+        <GenDataVtt>F:\workFiles\TC367\TC367\workspace\last364\02_BSW\00_config\GenDataVtt</GenDataVtt>
+        <Source>F:\workFiles\TC367\TC367\workspace\last364\02_BSW\00_config\Source</Source>
         <ServiceComponents>.\Config\ServiceComponents</ServiceComponents>
         <Logs>.\Log</Logs>
         <SIP>.\..\..\CBD2200508_D00\CBD2200508_D00</SIP>
@@ -210,10 +210,10 @@
         <OwnFileForEachInstance>true</OwnFileForEachInstance>
     </EcucSplitter>
     <Display LastVersion="5.25.37 SP2">
-        <FileSet Id="" CS="18aaa26">
-            <File Order="1" EcuInstance="MyECU" Hash="4c11f362fb7095070d6a6de8e5bf8468" FileCategory="legacy_communication_data">$(DpaProjectFolder)\Config_Vector\CANFD364.dbc</File>
+        <FileSet Id="" CS="4f5d33ec">
+            <File Order="1" EcuInstance="MyECU" Hash="556be5b11a19b626dedf8c9411dfe181" FileCategory="legacy_communication_data">$(DpaProjectFolder)\Config_Vector\EMB364_Actuator.dbc</File>
             <Diagnostic>
-                <Description Order="0" Hash="f2275f136be6b467d555e4ceadac1209">$(DpaProjectFolder)\Config_Vector\MyEcu.cdd</Description>
+                <Description Order="0" Hash="a1b3c9af6bb0430e3f5c46b2b4ce4772">$(DpaProjectFolder)\Config_Vector\MyEcu.cdd</Description>
                 <Ecu>MyEcu</Ecu>
                 <Variant>CommonDiagnostics</Variant>
                 <UseLegacySignalImport>false</UseLegacySignalImport>
@@ -269,6 +269,7 @@
                 <Setting Value="false" Name="Det"/>
                 <Setting Value="false" Name="Dio"/>
                 <Setting Value="false" Name="Dma"/>
+                <Setting Value="false" Name="Dsadc"/>
                 <Setting Value="false" Name="E2EXf"/>
                 <Setting Value="false" Name="EcuC"/>
                 <Setting Value="false" Name="EcuM"/>
@@ -281,11 +282,9 @@
                 <Setting Value="false" Name="MemMap"/>
                 <Setting Value="false" Name="Nm"/>
                 <Setting Value="false" Name="NvM"/>
-                <Setting Value="false" Name="Os"/>
                 <Setting Value="false" Name="PduR"/>
                 <Setting Value="false" Name="Port"/>
                 <Setting Value="false" Name="Pwm"/>
-                <Setting Value="false" Name="Rte"/>
                 <Setting Value="false" Name="Sbc"/>
                 <Setting Value="false" Name="Spi"/>
                 <Setting Value="false" Name="Uart"/>
@@ -489,7 +488,7 @@
                 </Settings>
             </Settings>
             <Settings Name="com.vector.cfg.gen.core.gencore.internal.aov.AutomaticOnDemandValidationConfigurationService">
-                <Setting Value="rO0ABXNyAGpjb20udmVjdG9yLmNmZy5nZW4uY29yZS5nZW5jb3JlLmludGVybmFsLmFvdi5BdXRv&#xA;bWF0aWNPbkRlbWFuZFZhbGlkYXRpb25Db25maWd1cmF0aW9uU2VydmljZSRQZXJzaXN0ZWREYXRh&#xA;pcjrmQ6cuakCAAJaAAlhY3RpdmF0ZWRMABJkZWFjdGl2YXRlZE1vZHVsZXN0ABZMamF2YS91dGls&#xA;L0NvbGxlY3Rpb247eHABc3IANmNvbS5nb29nbGUuY29tbW9uLmNvbGxlY3QuSW1tdXRhYmxlTGlz&#xA;dCRTZXJpYWxpemVkRm9ybQAAAAAAAAAAAgABWwAIZWxlbWVudHN0ABNbTGphdmEvbGFuZy9PYmpl&#xA;Y3Q7eHB1cgATW0xqYXZhLmxhbmcuT2JqZWN0O5DOWJ8QcylsAgAAeHAAAAAZc3IANWNvbS52ZWN0&#xA;b3IuY2ZnLm1vZGVsLmFjY2Vzcy5EZWZSZWYkU2VyaWFsaXphdGlvblByb3h5NnUB4bS2W7ACAAJM&#xA;AB5kZWZSZWZTdHJpbmdXaXRob3V0UGFja2FnZVBhcnR0ABJMamF2YS9sYW5nL1N0cmluZztMABlw&#xA;YWNrYWdlUGFydE9mRGVmUmVmU3RyaW5ncQB+AAl4cHQABUUyRVBXdAAJL01JQ1JPU0FSc3EAfgAI&#xA;dAAEdkJSU3EAfgAMc3EAfgAIdAAGTWVtTWFwcQB+AAxzcQB+AAh0AAVXZGdJZnEAfgAMc3EAfgAI&#xA;dAAEdlNldHEAfgAMc3EAfgAIdAADRGlvdAARL0FVUklYMkcvRWN1Y0RlZnNzcQB+AAh0AAVNZW1J&#xA;ZnEAfgAMc3EAfgAIdAADU3BpcQB+ABdzcQB+AAh0AANJcnFxAH4AF3NxAH4ACHQAB01jYWxMaWJx&#xA;AH4AF3NxAH4ACHQAA0RtYXEAfgAXc3EAfgAIdAAEVWFydHEAfgAXc3EAfgAIdAAERWN1Q3EAfgAM&#xA;c3EAfgAIdAADV2RncQB+ABdzcQB+AAh0AANQd21xAH4AF3NxAH4ACHQAA0RjbXEAfgAMc3EAfgAI&#xA;dAAEUG9ydHEAfgAXc3EAfgAIdAADQ2FudAAZL01JQ1JPU0FSL0Nhbl9NcGM1NzAwTWNhbnNxAH4A&#xA;CHQAA01jdXEAfgAXc3EAfgAIdAAEV2RnTXEAfgAMc3EAfgAIdAADU2JjdAAWL01JQ1JPU0FSL1Ni&#xA;Y19UbGYzNTU4NHNxAH4ACHQAA0NyY3EAfgAXc3EAfgAIdAADRmVlcQB+ABdzcQB+AAh0AANGbHNx&#xA;AH4AF3NxAH4ACHQAA0FkY3EAfgAX" Name="Data"/>
+                <Setting Value="rO0ABXNyAGpjb20udmVjdG9yLmNmZy5nZW4uY29yZS5nZW5jb3JlLmludGVybmFsLmFvdi5BdXRv&#xA;bWF0aWNPbkRlbWFuZFZhbGlkYXRpb25Db25maWd1cmF0aW9uU2VydmljZSRQZXJzaXN0ZWREYXRh&#xA;pcjrmQ6cuakCAAJaAAlhY3RpdmF0ZWRMABJkZWFjdGl2YXRlZE1vZHVsZXN0ABZMamF2YS91dGls&#xA;L0NvbGxlY3Rpb247eHABc3IANmNvbS5nb29nbGUuY29tbW9uLmNvbGxlY3QuSW1tdXRhYmxlTGlz&#xA;dCRTZXJpYWxpemVkRm9ybQAAAAAAAAAAAgABWwAIZWxlbWVudHN0ABNbTGphdmEvbGFuZy9PYmpl&#xA;Y3Q7eHB1cgATW0xqYXZhLmxhbmcuT2JqZWN0O5DOWJ8QcylsAgAAeHAAAAAac3IANWNvbS52ZWN0&#xA;b3IuY2ZnLm1vZGVsLmFjY2Vzcy5EZWZSZWYkU2VyaWFsaXphdGlvblByb3h5NnUB4bS2W7ACAAJM&#xA;AB5kZWZSZWZTdHJpbmdXaXRob3V0UGFja2FnZVBhcnR0ABJMamF2YS9sYW5nL1N0cmluZztMABlw&#xA;YWNrYWdlUGFydE9mRGVmUmVmU3RyaW5ncQB+AAl4cHQAA0FkY3QAES9BVVJJWDJHL0VjdWNEZWZz&#xA;c3EAfgAIdAADRmxzcQB+AAxzcQB+AAh0AANDYW50ABkvTUlDUk9TQVIvQ2FuX01wYzU3MDBNY2Fu&#xA;c3EAfgAIdAADRGlvcQB+AAxzcQB+AAh0AANJcnFxAH4ADHNxAH4ACHQAA1NwaXEAfgAMc3EAfgAI&#xA;dAAGTWVtTWFwdAAJL01JQ1JPU0FSc3EAfgAIdAAERWN1Q3EAfgAac3EAfgAIdAAEUG9ydHEAfgAM&#xA;c3EAfgAIdAAEV2RnTXEAfgAac3EAfgAIdAADRG1hcQB+AAxzcQB+AAh0AAR2QlJTcQB+ABpzcQB+&#xA;AAh0AAVXZGdJZnEAfgAac3EAfgAIdAADQ3JjcQB+AAxzcQB+AAh0AAVEc2FkY3EAfgAMc3EAfgAI&#xA;dAAFRTJFUFdxAH4AGnNxAH4ACHQAA1dkZ3EAfgAMc3EAfgAIdAADRGNtcQB+ABpzcQB+AAh0AAVN&#xA;ZW1JZnEAfgAac3EAfgAIdAAHTWNhbExpYnEAfgAMc3EAfgAIdAADRmVlcQB+AAxzcQB+AAh0AANN&#xA;Y3VxAH4ADHNxAH4ACHQABFVhcnRxAH4ADHNxAH4ACHQABHZTZXRxAH4AGnNxAH4ACHQAA1NiY3QA&#xA;Fi9NSUNST1NBUi9TYmNfVGxmMzU1ODRzcQB+AAh0AANQd21xAH4ADA==" Name="Data"/>
             </Settings>
             <Settings Name="com.vector.cfg.gui.pse.pages.generators">
                 <Settings Name="BuildVipProject"/>
@@ -513,11 +512,19 @@
         </A2LGenerator>
     </Miscellaneous>
     <SwctGeneration>
-        <Component Name="StartApp" GenerationEnabled="true"/>
-        <Component Name="MotorControll" GenerationEnabled="true"/>
+        <Component Name="StartApp" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core0\StartApp"/>
+        <Component Name="MotorControll" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core1\MotorControl"/>
         <Component Name="tle5012BD_CDD" GenerationEnabled="true"/>
         <Component Name="tle9183_CDD" GenerationEnabled="true"/>
-        <Component Name="MotorCdd" GenerationEnabled="true"/>
-        <Component Name="DigApp" GenerationEnabled="true"/>
+        <Component Name="MotorCdd" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core1\MotorCdd"/>
+        <Component Name="DigApp" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core0\DigApp"/>
+        <Component Name="PowerMgr" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core0\PowerMgr"/>
+        <Component Name="IoHwAb" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core0\IoHwAbs"/>
+        <Component Name="Mos2Temperature" GenerationEnabled="true"/>
+        <Component Name="MosTempSnsr" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core0\SensorActuatorS"/>
+        <Component Name="EmbCanTx" GenerationEnabled="true" TargetFolder="F:\workFiles\TC367\TC367\workspace\last364\00_ASW\Core0\EmbCanTx"/>
+        <Component Name="PressureSensor" GenerationEnabled="true"/>
+        <Component Name="IoHwAb_core1" GenerationEnabled="true"/>
+        <Component Name="IoHwAb_core0" GenerationEnabled="true"/>
     </SwctGeneration>
 </ProjectAssistant>

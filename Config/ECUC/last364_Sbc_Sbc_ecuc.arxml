@@ -41,6 +41,12 @@
                   <VALUE>0</VALUE>
                 </ECUC-NUMERICAL-PARAM-VALUE>
               </PARAMETER-VALUES>
+              <REFERENCE-VALUES>
+                <ECUC-REFERENCE-VALUE>
+                  <DEFINITION-REF DEST="ECUC-SYMBOLIC-NAME-REFERENCE-DEF">/MICROSAR/Sbc_Tlf35584/Sbc/SbcDevice/SbcPorWakeupSourceRef</DEFINITION-REF>
+                  <VALUE-REF DEST="ECUC-CONTAINER-VALUE">/ActiveEcuC/EcuM/EcuMConfiguration/EcuMCommonConfiguration/ECUM_WKSOURCE_SBC</VALUE-REF>
+                </ECUC-REFERENCE-VALUE>
+              </REFERENCE-VALUES>
               <SUB-CONTAINERS>
                 <ECUC-CONTAINER-VALUE UUID="f3c0a4fb-50e5-41a5-971f-5872d1d57c81">
                   <SHORT-NAME>SbcInitConfig</SHORT-NAME>
@@ -48,7 +54,7 @@
                   <PARAMETER-VALUES>
                     <ECUC-NUMERICAL-PARAM-VALUE>
                       <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/MICROSAR/Sbc_Tlf35584/Sbc/SbcDevice/SbcInitConfig/SbcErrPinMonitor</DEFINITION-REF>
-                      <VALUE>true</VALUE>
+                      <VALUE>false</VALUE>
                     </ECUC-NUMERICAL-PARAM-VALUE>
                     <ECUC-NUMERICAL-PARAM-VALUE>
                       <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/MICROSAR/Sbc_Tlf35584/Sbc/SbcDevice/SbcInitConfig/SbcErrPinMonitorRecovery</DEFINITION-REF>
@@ -56,7 +62,7 @@
                     </ECUC-NUMERICAL-PARAM-VALUE>
                     <ECUC-TEXTUAL-PARAM-VALUE>
                       <DEFINITION-REF DEST="ECUC-ENUMERATION-PARAM-DEF">/MICROSAR/Sbc_Tlf35584/Sbc/SbcDevice/SbcInitConfig/SbcErrPinRecoveryTime</DEFINITION-REF>
-                      <VALUE>ERREC_1_MS</VALUE>
+                      <VALUE>ERREC_10MS</VALUE>
                     </ECUC-TEXTUAL-PARAM-VALUE>
                     <ECUC-NUMERICAL-PARAM-VALUE>
                       <DEFINITION-REF DEST="ECUC-BOOLEAN-PARAM-DEF">/MICROSAR/Sbc_Tlf35584/Sbc/SbcDevice/SbcInitConfig/SbcErrPinMonitorInSleep</DEFINITION-REF>

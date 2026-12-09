@@ -88,8 +88,62 @@
               </PROVIDED-COM-SPECS>
               <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/PortInterfaces/Pp_MotorCdd_EnableInverter</PROVIDED-INTERFACE-TREF>
             </P-PORT-PROTOTYPE>
-            <R-PORT-PROTOTYPE UUID="810FFA4D-EAB9-444C-805E-54A81ADC4D63">
-              <SHORT-NAME>Pp_MotorCurrentRef</SHORT-NAME>
+            <P-PORT-PROTOTYPE UUID="DF49DEC5-EDC3-4B2C-84EF-4274EDB5FE02">
+              <SHORT-NAME>Pp_G_MotorFbk</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <NONQUEUED-SENDER-COM-SPEC>
+                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_MotorFbk/SG_G_MotorFbk</DATA-ELEMENT-REF>
+                  <INIT-VALUE>
+                    <RECORD-VALUE-SPECIFICATION>
+                      <FIELDS>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_ActualId</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_ActualIq</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_ActualPos</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_ActualSpeed</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_ElectricAngle</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_Ud</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_Uq</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>EMB_Vbus</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                      </FIELDS>
+                    </RECORD-VALUE-SPECIFICATION>
+                  </INIT-VALUE>
+                </NONQUEUED-SENDER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/SG_G_MotorFbk</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <R-PORT-PROTOTYPE UUID="DCD9AF58-33EF-40E8-8CEF-8A200F63C130">
+              <SHORT-NAME>IF_TstCmd</SHORT-NAME>
               <ADMIN-DATA>
                 <SDGS>
                   <SDG GID="DV:DEV">
@@ -99,7 +153,7 @@
               </ADMIN-DATA>
               <REQUIRED-COM-SPECS>
                 <NONQUEUED-RECEIVER-COM-SPEC>
-                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorCurrentRef/Iq_Ref</DATA-ELEMENT-REF>
+                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/IF_TstCmd/SG_G_TstCmd</DATA-ELEMENT-REF>
                   <ALIVE-TIMEOUT>0</ALIVE-TIMEOUT>
                   <ENABLE-UPDATE>false</ENABLE-UPDATE>
                   <FILTER>
@@ -107,72 +161,46 @@
                   </FILTER>
                   <HANDLE-NEVER-RECEIVED>false</HANDLE-NEVER-RECEIVED>
                   <INIT-VALUE>
-                    <NUMERICAL-VALUE-SPECIFICATION>
-                      <VALUE>0</VALUE>
-                    </NUMERICAL-VALUE-SPECIFICATION>
-                  </INIT-VALUE>
-                </NONQUEUED-RECEIVER-COM-SPEC>
-                <NONQUEUED-RECEIVER-COM-SPEC>
-                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorCurrentRef/Id_Ref</DATA-ELEMENT-REF>
-                  <ALIVE-TIMEOUT>0</ALIVE-TIMEOUT>
-                  <ENABLE-UPDATE>false</ENABLE-UPDATE>
-                  <FILTER>
-                    <DATA-FILTER-TYPE>ALWAYS</DATA-FILTER-TYPE>
-                  </FILTER>
-                  <HANDLE-NEVER-RECEIVED>false</HANDLE-NEVER-RECEIVED>
-                  <INIT-VALUE>
-                    <NUMERICAL-VALUE-SPECIFICATION>
-                      <VALUE>0</VALUE>
-                    </NUMERICAL-VALUE-SPECIFICATION>
-                  </INIT-VALUE>
-                </NONQUEUED-RECEIVER-COM-SPEC>
-              </REQUIRED-COM-SPECS>
-              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/Pp_MotorCurrentRef</REQUIRED-INTERFACE-TREF>
-            </R-PORT-PROTOTYPE>
-            <R-PORT-PROTOTYPE UUID="705495EB-8234-431D-B57A-011F28CE3A25">
-              <SHORT-NAME>Pp_MotorCtrlCmd</SHORT-NAME>
-              <ADMIN-DATA>
-                <SDGS>
-                  <SDG GID="DV:DEV">
-                    <SD GID="DV:ImportModePreset">Keep</SD>
-                  </SDG>
-                </SDGS>
-              </ADMIN-DATA>
-              <REQUIRED-COM-SPECS>
-                <NONQUEUED-RECEIVER-COM-SPEC>
-                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorCtrlCmd/MotorMode</DATA-ELEMENT-REF>
-                  <ALIVE-TIMEOUT>0</ALIVE-TIMEOUT>
-                  <ENABLE-UPDATE>false</ENABLE-UPDATE>
-                  <FILTER>
-                    <DATA-FILTER-TYPE>ALWAYS</DATA-FILTER-TYPE>
-                  </FILTER>
-                  <HANDLE-NEVER-RECEIVED>false</HANDLE-NEVER-RECEIVED>
-                  <INIT-VALUE>
-                    <NUMERICAL-VALUE-SPECIFICATION>
-                      <VALUE>0</VALUE>
-                    </NUMERICAL-VALUE-SPECIFICATION>
+                    <RECORD-VALUE-SPECIFICATION>
+                      <FIELDS>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>TST_MotorModeReq</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>TST_OutputEnable</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>TST_TargetId</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>TST_TargetIq</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>TST_TargetPos</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                        <NUMERICAL-VALUE-SPECIFICATION>
+                          <SHORT-LABEL>TST_TargetSpeed</SHORT-LABEL>
+                          <VALUE>0</VALUE>
+                        </NUMERICAL-VALUE-SPECIFICATION>
+                      </FIELDS>
+                    </RECORD-VALUE-SPECIFICATION>
                   </INIT-VALUE>
                 </NONQUEUED-RECEIVER-COM-SPEC>
               </REQUIRED-COM-SPECS>
-              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/Pp_MotorCtrlCmd</REQUIRED-INTERFACE-TREF>
-            </R-PORT-PROTOTYPE>
-            <R-PORT-PROTOTYPE UUID="29E2A940-C285-408B-B3E8-5DA08629AC4C">
-              <SHORT-NAME>Rp_AdcSampleReady</SHORT-NAME>
-              <ADMIN-DATA>
-                <SDGS>
-                  <SDG GID="DV:DEV">
-                    <SD GID="DV:ImportModePreset">Keep</SD>
-                  </SDG>
-                </SDGS>
-              </ADMIN-DATA>
-              <REQUIRED-INTERFACE-TREF DEST="TRIGGER-INTERFACE">/PortInterfaces/Rp_AdcSampleReady</REQUIRED-INTERFACE-TREF>
+              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/PortInterfaces/IF_TstCmd</REQUIRED-INTERFACE-TREF>
             </R-PORT-PROTOTYPE>
           </PORTS>
           <INTERNAL-BEHAVIORS>
             <SWC-INTERNAL-BEHAVIOR UUID="795A095A-7854-4B53-96E2-D9C3CB244971">
               <SHORT-NAME>MotorCdd_InternalBehavior</SHORT-NAME>
               <DATA-TYPE-MAPPING-REFS>
-                <DATA-TYPE-MAPPING-REF DEST="DATA-TYPE-MAPPING-SET">/ComponentTypes/DataTypeMappingSets/MotorDataTypeMappingSet</DATA-TYPE-MAPPING-REF>
+                <DATA-TYPE-MAPPING-REF DEST="DATA-TYPE-MAPPING-SET">/ComponentTypes/DataTypeMappingSets/UserDataTypeMappingSet</DATA-TYPE-MAPPING-REF>
+                <DATA-TYPE-MAPPING-REF DEST="DATA-TYPE-MAPPING-SET">/ComponentTypes/DataTypeMappingSets/defaultDataTypeMappingSet_CPFS</DATA-TYPE-MAPPING-REF>
               </DATA-TYPE-MAPPING-REFS>
               <EVENTS>
                 <INIT-EVENT UUID="C4B696F4-986D-415E-8BE8-5CF575C9F1C9">
@@ -187,14 +215,6 @@
                     <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/PortInterfaces/Pp_MotorCdd_EnableInverter/EnableInverter</TARGET-PROVIDED-OPERATION-REF>
                   </OPERATION-IREF>
                 </OPERATION-INVOKED-EVENT>
-                <EXTERNAL-TRIGGER-OCCURRED-EVENT UUID="82042913-C4B4-4AA3-A4AD-92BB597A22BB">
-                  <SHORT-NAME>EXTO_AdcSampleReady_Rp_AdcSampleReady_AdcSampleReady</SHORT-NAME>
-                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/MotorCdd/MotorCdd_InternalBehavior/AdcSampleReady</START-ON-EVENT-REF>
-                  <TRIGGER-IREF>
-                    <CONTEXT-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Rp_AdcSampleReady</CONTEXT-R-PORT-REF>
-                    <TARGET-TRIGGER-REF DEST="TRIGGER">/PortInterfaces/Rp_AdcSampleReady/AdcSampleReady</TARGET-TRIGGER-REF>
-                  </TRIGGER-IREF>
-                </EXTERNAL-TRIGGER-OCCURRED-EVENT>
                 <TIMING-EVENT UUID="88C7EB1C-56F1-4C53-B0C0-C3AF471060A0">
                   <SHORT-NAME>TMT_MotorCdd_MainFunction</SHORT-NAME>
                   <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/MotorCdd/MotorCdd_InternalBehavior/MotorCdd_MainFunction</START-ON-EVENT-REF>
@@ -215,36 +235,15 @@
                 <RUNNABLE-ENTITY UUID="EAA32CA4-C54C-4A6C-A44B-13B97FD5BE5A">
                   <SHORT-NAME>Pp_MotorCdd_EnableInverter_EnableInverter</SHORT-NAME>
                 </RUNNABLE-ENTITY>
-                <RUNNABLE-ENTITY UUID="4DE69B13-0DE2-41D1-9E82-8FDF77631396">
-                  <SHORT-NAME>AdcSampleReady</SHORT-NAME>
-                </RUNNABLE-ENTITY>
                 <RUNNABLE-ENTITY UUID="537DB497-2463-402E-BC4D-49E772BAEDB7">
                   <SHORT-NAME>MotorCdd_MainFunction</SHORT-NAME>
                   <DATA-RECEIVE-POINT-BY-ARGUMENTS>
-                    <VARIABLE-ACCESS UUID="987A0D46-B8F8-4A8A-AA6A-015F4D244233">
-                      <SHORT-NAME>REC_Pp_MotorCtrlCmd_MotorMode</SHORT-NAME>
+                    <VARIABLE-ACCESS UUID="EC8C7AD8-1B48-4206-AC3E-AE4904A01B7D">
+                      <SHORT-NAME>REC_IF_TstCmd_SG_G_TstCmd</SHORT-NAME>
                       <ACCESSED-VARIABLE>
                         <AUTOSAR-VARIABLE-IREF>
-                          <PORT-PROTOTYPE-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_MotorCtrlCmd</PORT-PROTOTYPE-REF>
-                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorCtrlCmd/MotorMode</TARGET-DATA-PROTOTYPE-REF>
-                        </AUTOSAR-VARIABLE-IREF>
-                      </ACCESSED-VARIABLE>
-                    </VARIABLE-ACCESS>
-                    <VARIABLE-ACCESS UUID="8FF01CD4-05A2-4ADE-8BB4-83C63B21BAED">
-                      <SHORT-NAME>REC_Pp_MotorCurrentRef_Id_Ref</SHORT-NAME>
-                      <ACCESSED-VARIABLE>
-                        <AUTOSAR-VARIABLE-IREF>
-                          <PORT-PROTOTYPE-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_MotorCurrentRef</PORT-PROTOTYPE-REF>
-                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorCurrentRef/Id_Ref</TARGET-DATA-PROTOTYPE-REF>
-                        </AUTOSAR-VARIABLE-IREF>
-                      </ACCESSED-VARIABLE>
-                    </VARIABLE-ACCESS>
-                    <VARIABLE-ACCESS UUID="21D6B007-F312-483A-BCF4-C167B7644334">
-                      <SHORT-NAME>REC_Pp_MotorCurrentRef_Iq_Ref</SHORT-NAME>
-                      <ACCESSED-VARIABLE>
-                        <AUTOSAR-VARIABLE-IREF>
-                          <PORT-PROTOTYPE-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_MotorCurrentRef</PORT-PROTOTYPE-REF>
-                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorCurrentRef/Iq_Ref</TARGET-DATA-PROTOTYPE-REF>
+                          <PORT-PROTOTYPE-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/IF_TstCmd</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/IF_TstCmd/SG_G_TstCmd</TARGET-DATA-PROTOTYPE-REF>
                         </AUTOSAR-VARIABLE-IREF>
                       </ACCESSED-VARIABLE>
                     </VARIABLE-ACCESS>
@@ -274,6 +273,15 @@
                         <AUTOSAR-VARIABLE-IREF>
                           <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_MotorFaultStatus</PORT-PROTOTYPE-REF>
                           <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/Pp_MotorFaultStatus/tle9180_Ov_Fault</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                    <VARIABLE-ACCESS UUID="E1A7BD12-ABBD-4CBE-BBB2-6D0F0BA63F1F">
+                      <SHORT-NAME>SEND_Pp_G_MotorFbk_SG_G_MotorFbk</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/MotorCdd/Pp_G_MotorFbk</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/PortInterfaces/SG_G_MotorFbk/SG_G_MotorFbk</TARGET-DATA-PROTOTYPE-REF>
                         </AUTOSAR-VARIABLE-IREF>
                       </ACCESSED-VARIABLE>
                     </VARIABLE-ACCESS>

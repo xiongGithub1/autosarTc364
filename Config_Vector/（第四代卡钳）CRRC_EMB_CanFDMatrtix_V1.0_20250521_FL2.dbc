@@ -1,0 +1,519 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+VAL_TABLE_ Fault_vale 1 "fault" 0 "none" ;
+VAL_TABLE_ ABS_State 1 "ABSActived" 0 "ABSInactive" ;
+VAL_TABLE_ RR_Park_Req 4 "Reserve" 3 "Reclamp" 2 "Unpark" 1 "Park" 0 "None" ;
+VAL_TABLE_ RL_Park_Req 4 "Reserve" 3 "Reclamp" 2 "Unpark" 1 "Park" 0 "None" ;
+VAL_TABLE_ EMB_WorkingState 3 "Reserved" 2 "Stop " 1 "Run" 0 "Init" ;
+VAL_TABLE_ EMB_ParkingState 5 "Reserve" 4 "Unparking" 3 "Unpark" 2 "Parking" 1 "Park" 0 "None" ;
+VAL_TABLE_ EMB_BrakingState 4 "BrakeReleasing" 3 "BrakeReleased" 2 "BrakeAppling" 1 "BrakeApplied" 0 "None" ;
+VAL_TABLE_ EMB_FaultCode 14 "Reserve" 13 "ParkFuctionFailure" 12 "PowerOnSelfTestFail" 11 "ForceReleaseTimeout" 10 "ForceApplyTimeout" 9 "BLDCMotorOpenFault" 8 "MosTempTooHigh" 7 "AmbientTempTooHigh" 6 "ParkCoilFault" 5 "MosTempSensorFault" 4 "AmbientTempSensorFault" 3 "ForceSensorFault" 2 "AngelSensorFault" 1 "PowerFault" 0 "NoFault " ;
+VAL_TABLE_ EMB_ParkValid 1 "ParkValid" 0 "ParkInvalid" ;
+VAL_TABLE_ EMB_ForceValid 1 "ForceValueValid" 0 "ForceValueInvalid" ;
+VAL_TABLE_ EMB_SelfLearnState 1 "SelfLearnDone" 0 "SelfLearnNone" ;
+VAL_TABLE_ EMB_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+
+
+BO_ 1012 RR_dbg_relase_gap: 8 Vector__XXX
+ SG_ RR_target_pos : 16|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_Target_Gap : 0|16@1- (1,0) [-32768|32768] "¡ã" Vector__XXX
+
+BO_ 1011 RL_dbg_relase_gap: 8 Vector__XXX
+ SG_ RL_target_pos : 16|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_Target_Gap : 0|16@1- (1,0) [-32768|32768] "¡ã" Vector__XXX
+
+BO_ 1010 FR_dbg_relase_gap: 8 Vector__XXX
+ SG_ FR_target_pos : 16|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_Target_Gap : 0|16@1- (1,0) [-32768|32768] "¡ã" Vector__XXX
+
+BO_ 740 Debug_EMB_RR_Message_2: 64 Vector__XXX
+ SG_ RR_KL30_Vol : 400|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ RR_KL15_Vol : 384|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ RR_EMB_UNPARK_FAULT : 372|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_STUCK_FAULT : 350|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_SCREW_STUCK_FAULT : 377|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_POWER_UV_FAULT : 353|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_POWER_OV_FAULT : 352|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_POWER_FAULT : 345|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PDB_SEQUENCE_FAULT : 357|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PARK_MOTOR_SHORT_GND_FLT : 375|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PARK_MOTOR_SHORT_BAT_FLT : 374|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PARK_MOTOR_OPEN_FAULT : 373|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PARK_MOTOR_OC_FAULT : 376|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PARK_MOTOR_FAULT : 349|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_PARK_FAULT : 371|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_OVTEMP_FAULT : 346|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_MOTOR_OVTEMP_FAULT : 356|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_MOS_OVTEMP_FAULT : 354|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_MCU_OVTEMP_FAULT : 355|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_ZERO_SIGNAL_FAULT : 368|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_VLAUE_INVALID_FAULT : 367|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_TOUCHPOINT_FAULT : 365|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_RELEASE_TIMEOUT_FLT : 370|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_FAULT : 348|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_CRC_FAULT : 366|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_CALI_FAULT : 364|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FORCE_APPLY_TIMEOUT_FAULT : 369|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_FAULT : 344|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_FAULT : 347|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_DRIVER_VGS_FAULT : 362|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_DRIVER_VDS_FAULT : 361|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_DRIVER_UV_FAULT : 358|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_DRIVER_SHT_GND_FAULT : 360|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_DRIVER_SHT_BAT_FAULT : 359|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_EMB_BLDC_DRIVER_SEN_OC_FAULT : 363|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_FaultCode : 176|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ RR_parkMotor_Diag_WorkOpenFault : 280|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_parkMotor_Diag_VDSFault : 284|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_parkMotor_Diag_ShortGNDFault : 283|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_parkMotor_Diag_ShortBatFault : 282|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_parkMotor_Diag_OpenFault : 281|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_park_mode : 272|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_run_ctrl : 264|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RR_en_working_mode : 256|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RR_en_pmsm_st : 248|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RR_drv8343_Fault_Reg : 240|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_drv8343_DiagC_Reg : 232|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_drv8343_DiagB_Reg : 224|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_dbg_drv8343_DiagA_Reg : 216|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_ForceSensorCRC_Cnt : 200|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RR_ForceSensorAlive_Cnt : 184|16@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RR_Target_Force : 32|16@1+ (1,0) [0|65535] "N" Vector__XXX
+ SG_ RR_WheelSpeed_Rpm : 312|32@1- (1,0) [-65535|65535] "rpm" Vector__XXX
+ SG_ RR_WheelSpeed : 296|16@1- (0.015625,0) [-512|512] "kph" Vector__XXX
+ SG_ RR_Uq : 128|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ RR_Ud : 136|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ RR_TargetSpeed : 64|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ RR_TargetPos : 144|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ RR_TargetIq : 96|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ RR_TargetId : 112|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ RR_MotorTemp : 24|8@1- (1,40) [-55|125] "" Vector__XXX
+ SG_ RR_MosTemp : 8|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ RR_MCUTemp : 16|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ RR_ID : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ RR_ActualSpeed : 80|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ RR_ActualPos : 160|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ RR_ActualIq : 104|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ RR_ActualId : 120|8@1- (1,0) [0|0] "A" Vector__XXX
+ SG_ RR_ActualForce : 48|16@1+ (1,0) [0|65535] "N" Vector__XXX
+
+BO_ 739 Debug_EMB_RL_Message_2: 64 Vector__XXX
+ SG_ RL_KL30_Vol : 400|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ RL_KL15_Vol : 384|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ RL_EMB_STUCK_FAULT : 350|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_UNPARK_FAULT : 372|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_SCREW_STUCK_FAULT : 377|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_POWER_UV_FAULT : 353|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_POWER_OV_FAULT : 352|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_POWER_FAULT : 345|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PDB_SEQUENCE_FAULT : 357|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PARK_MOTOR_SHORT_GND_FLT : 375|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PARK_MOTOR_SHORT_BAT_FLT : 374|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PARK_MOTOR_OPEN_FAULT : 373|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PARK_MOTOR_OC_FAULT : 376|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PARK_MOTOR_FAULT : 349|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_PARK_FAULT : 371|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_OVTEMP_FAULT : 346|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_MOTOR_OVTEMP_FAULT : 356|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_MOS_OVTEMP_FAULT : 354|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_MCU_OVTEMP_FAULT : 355|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_ZERO_SIGNAL_FAULT : 368|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_VLAUE_INVALID_FAULT : 367|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_TOUCHPOINT_FAULT : 365|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_RELEASE_TIMEOUT_FLT : 370|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_FAULT : 348|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_CRC_FAULT : 366|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_CALI_FAULT : 364|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FORCE_APPLY_TIMEOUT_FAULT : 369|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_FAULT : 344|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_FAULT : 347|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_DRIVER_VGS_FAULT : 362|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_DRIVER_VDS_FAULT : 361|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_DRIVER_UV_FAULT : 358|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_DRIVER_SHT_GND_FAULT : 360|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_DRIVER_SHT_BAT_FAULT : 359|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_EMB_BLDC_DRIVER_SEN_OC_FAULT : 363|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_FaultCode : 176|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ RL_parkMotor_Diag_WorkOpenFault : 280|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_parkMotor_Diag_VDSFault : 284|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_parkMotor_Diag_ShortGNDFault : 283|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_parkMotor_Diag_ShortBatFault : 282|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_parkMotor_Diag_OpenFault : 281|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_park_mode : 272|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_run_ctrl : 264|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RL_en_working_mode : 256|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RL_en_pmsm_st : 248|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RL_drv8343_Fault_Reg : 240|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_drv8343_DiagC_Reg : 232|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_drv8343_DiagB_Reg : 224|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_dbg_drv8343_DiagA_Reg : 216|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_ForceSensorCRC_Cnt : 200|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RL_ForceSensorAlive_Cnt : 184|16@1- (1,0) [0|0] "" Vector__XXX
+ SG_ RL_Target_Force : 32|16@1+ (1,0) [0|65535] "N" Vector__XXX
+ SG_ RL_WheelSpeed_Rpm : 312|32@1- (1,0) [-65535|65535] "rpm" Vector__XXX
+ SG_ RL_WheelSpeed : 296|16@1- (0.015625,0) [-512|512] "kph" Vector__XXX
+ SG_ RL_Uq : 128|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ RL_Ud : 136|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ RL_TargetSpeed : 64|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ RL_TargetPos : 144|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ RL_TargetIq : 96|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ RL_TargetId : 112|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ RL_MotorTemp : 24|8@1- (1,40) [-55|125] "" Vector__XXX
+ SG_ RL_MosTemp : 8|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ RL_MCUTemp : 16|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ RL_ID : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ RL_ActualSpeed : 80|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ RL_ActualPos : 160|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ RL_ActualIq : 104|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ RL_ActualId : 120|8@1- (1,0) [0|0] "A" Vector__XXX
+ SG_ RL_ActualForce : 48|16@1+ (1,0) [0|65535] "N" Vector__XXX
+
+BO_ 738 Debug_EMB_FR_Message_2: 64 Vector__XXX
+ SG_ FR_KL30_Vol : 400|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ FR_KL15_Vol : 384|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ FR_EMB_UNPARK_FAULT : 372|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_STUCK_FAULT : 350|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_SCREW_STUCK_FAULT : 377|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_POWER_UV_FAULT : 353|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_POWER_OV_FAULT : 352|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_POWER_FAULT : 345|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PDB_SEQUENCE_FAULT : 357|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PARK_MOTOR_SHORT_GND_FLT : 375|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PARK_MOTOR_SHORT_BAT_FLT : 374|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PARK_MOTOR_OPEN_FAULT : 373|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PARK_MOTOR_OC_FAULT : 376|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PARK_MOTOR_FAULT : 349|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_PARK_FAULT : 371|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_OVTEMP_FAULT : 346|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_MOTOR_OVTEMP_FAULT : 356|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_MOS_OVTEMP_FAULT : 354|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_MCU_OVTEMP_FAULT : 355|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_ZERO_SIGNAL_FAULT : 368|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_VLAUE_INVALID_FAULT : 367|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_TOUCHPOINT_FAULT : 365|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_RELEASE_TIMEOUT_FLT : 370|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_FAULT : 348|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_CRC_FAULT : 366|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_CALI_FAULT : 364|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FORCE_APPLY_TIMEOUT_FAULT : 369|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_FAULT : 344|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_FAULT : 347|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_DRIVER_VGS_FAULT : 362|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_DRIVER_VDS_FAULT : 361|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_DRIVER_UV_FAULT : 358|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_DRIVER_SHT_GND_FAULT : 360|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_DRIVER_SHT_BAT_FAULT : 359|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_EMB_BLDC_DRIVER_SEN_OC_FAULT : 363|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_FaultCode : 176|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ FR_parkMotor_Diag_WorkOpenFault : 280|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_parkMotor_Diag_VDSFault : 284|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_parkMotor_Diag_ShortGNDFault : 283|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_parkMotor_Diag_ShortBatFault : 282|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_parkMotor_Diag_OpenFault : 281|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_park_mode : 272|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_run_ctrl : 264|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FR_en_working_mode : 256|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FR_en_pmsm_st : 248|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FR_drv8343_Fault_Reg : 240|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_drv8343_DiagC_Reg : 232|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_drv8343_DiagB_Reg : 224|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_drv8343_DiagA_Reg : 216|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_ForceSensorCRC_Cnt : 200|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FR_ForceSensorAlive_Cnt : 184|16@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FR_Target_Force : 32|16@1+ (1,0) [0|65535] "N" Vector__XXX
+ SG_ FR_WheelSpeed_Rpm : 312|32@1- (1,0) [-65535|65535] "rpm" Vector__XXX
+ SG_ FR_WheelSpeed : 296|16@1- (0.015625,0) [-512|512] "kph" Vector__XXX
+ SG_ FR_Uq : 128|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ FR_Ud : 136|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ FR_TargetSpeed : 64|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ FR_TargetPos : 144|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ FR_TargetIq : 96|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ FR_TargetId : 112|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ FR_MotorTemp : 24|8@1- (1,40) [-55|125] "" Vector__XXX
+ SG_ FR_MosTemp : 8|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ FR_MCUTemp : 16|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ FR_ID : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ FR_ActualSpeed : 80|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ FR_ActualPos : 160|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ FR_ActualIq : 104|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ FR_ActualId : 120|8@1- (1,0) [0|0] "A" Vector__XXX
+ SG_ FR_ActualForce : 48|16@1+ (1,0) [0|65535] "N" Vector__XXX
+
+BO_ 1009 FL_dbg_relase_gap: 8 Vector__XXX
+ SG_ FL_target_pos : 16|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_Target_Gap : 0|16@1- (1,0) [-32768|32768] "¡ã" Vector__XXX
+
+BO_ 737 Debug_EMB_FL_Message_2: 64 Vector__XXX
+ SG_ FL_KL30_Vol : 400|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ FL_KL15_Vol : 384|16@1+ (0.01,0) [0|0] "V" Vector__XXX
+ SG_ FL_EMB_UNPARK_FAULT : 372|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_STUCK_FAULT : 350|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_SCREW_STUCK_FAULT : 377|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_POWER_UV_FAULT : 353|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_POWER_OV_FAULT : 352|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_POWER_FAULT : 345|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PDB_SEQUENCE_FAULT : 357|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PARK_MOTOR_SHORT_GND_FLT : 375|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PARK_MOTOR_SHORT_BAT_FLT : 374|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PARK_MOTOR_OPEN_FAULT : 373|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PARK_MOTOR_OC_FAULT : 376|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PARK_MOTOR_FAULT : 349|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_PARK_FAULT : 371|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_OVTEMP_FAULT : 346|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_MOTOR_OVTEMP_FAULT : 356|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_MOS_OVTEMP_FAULT : 354|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_MCU_OVTEMP_FAULT : 355|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_ZERO_SIGNAL_FAULT : 368|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_VLAUE_INVALID_FAULT : 367|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_TOUCHPOINT_FAULT : 365|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_RELEASE_TIMEOUT_FLT : 370|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_FAULT : 348|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_CRC_FAULT : 366|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_CALI_FAULT : 364|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FORCE_APPLY_TIMEOUT_FAULT : 369|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_FAULT : 344|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_FAULT : 347|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_DRIVER_VGS_FAULT : 362|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_DRIVER_VDS_FAULT : 361|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_DRIVER_UV_FAULT : 358|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_DRIVER_SHT_GND_FAULT : 360|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_DRIVER_SHT_BAT_FAULT : 359|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_EMB_BLDC_DRIVER_SEN_OC_FAULT : 363|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_FaultCode : 176|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ FL_parkMotor_Diag_WorkOpenFault : 280|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_parkMotor_Diag_VDSFault : 284|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_parkMotor_Diag_ShortGNDFault : 283|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_parkMotor_Diag_ShortBatFault : 282|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_parkMotor_Diag_OpenFault : 281|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_park_mode : 272|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_run_ctrl : 264|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FL_en_working_mode : 256|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FL_en_pmsm_st : 248|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FL_drv8343_Fault_Reg : 240|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_drv8343_DiagC_Reg : 232|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_drv8343_DiagB_Reg : 224|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_drv8343_DiagA_Reg : 216|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_ForceSensorCRC_Cnt : 200|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ FL_ForceSensorAlive_Cnt : 184|16@1- (1,0) [0|0] "" Vector__XXX
+ SG_ FL_Target_Force : 32|16@1+ (1,0) [0|65535] "N" Vector__XXX
+ SG_ FL_WheelSpeed_Rpm : 312|32@1- (1,0) [-65535|65535] "rpm" Vector__XXX
+ SG_ FL_WheelSpeed : 296|16@1- (0.015625,0) [-512|512] "kph" Vector__XXX
+ SG_ FL_Uq : 128|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ FL_Ud : 136|8@1- (0.1,0) [-12.7|12.8] "V" Vector__XXX
+ SG_ FL_TargetSpeed : 64|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ FL_TargetPos : 144|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ FL_TargetIq : 96|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ FL_TargetId : 112|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ FL_MotorTemp : 24|8@1- (1,40) [-55|125] "" Vector__XXX
+ SG_ FL_MosTemp : 8|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ FL_MCUTemp : 16|8@1- (1,40) [-55|150] "¡æ" Vector__XXX
+ SG_ FL_ID : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ FL_ActualSpeed : 80|16@1- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ FL_ActualPos : 160|16@1- (1,0) [-32768|32767] "¡ã" Vector__XXX
+ SG_ FL_ActualIq : 104|8@1- (1,0) [-128|127] "A" Vector__XXX
+ SG_ FL_ActualId : 120|8@1- (1,0) [0|0] "A" Vector__XXX
+ SG_ FL_ActualForce : 48|16@1+ (1,0) [0|65535] "N" Vector__XXX
+
+
+
+BA_DEF_ BO_  "CANFD_BRS" ENUM  "0","1";
+BA_DEF_  "DBName" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_DEF_  "CANFD_BRS" "1";
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_ "BusType" "CAN FD";
+BA_ "DBName" "EMB_CanFD_4_Caliper";
+BA_ "VFrameFormat" BO_ 740 14;
+BA_ "VFrameFormat" BO_ 739 14;
+BA_ "VFrameFormat" BO_ 738 14;
+BA_ "VFrameFormat" BO_ 737 14;
+VAL_ 740 RR_EMB_UNPARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_SCREW_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_POWER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_POWER_OV_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_POWER_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PDB_SEQUENCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PARK_MOTOR_SHORT_GND_FLT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PARK_MOTOR_SHORT_BAT_FLT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PARK_MOTOR_OPEN_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PARK_MOTOR_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PARK_MOTOR_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_PARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_MOTOR_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_MOS_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_MCU_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_ZERO_SIGNAL_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_VLAUE_INVALID_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_TOUCHPOINT_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_RELEASE_TIMEOUT_FLT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_CRC_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_CALI_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FORCE_APPLY_TIMEOUT_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_DRIVER_VGS_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_DRIVER_VDS_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_DRIVER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_DRIVER_SHT_GND_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_DRIVER_SHT_BAT_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_EMB_BLDC_DRIVER_SEN_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 740 RR_FaultCode 15 "UNPARK_FAULT" 14 "PARK_FAULT" 13 "PARK_MOTOR_FAULT" 12 "PARK_FUNC_FAIL" 11 "FORCE_RELEASE_TIMEOUT" 10 "FORCE_APPLY_TIMEOUT" 9 "FORCE_FAULT" 8 "PDB_SEQUENCE_FAULT" 7 "BLDC_DRIVER_FAULT" 6 "TOUCHPOINT_TIMEOUT" 5 "FORCE_CALI_TIMEOUT" 4 "MOTOR_TEMP_FAULT" 3 "MCU_TEMP_FAULT" 2 "MOS_TEMP_FAULT" 1 "PowerFault" 0 "NoFault " ;
+VAL_ 740 RR_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+VAL_ 739 RL_EMB_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_UNPARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_SCREW_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_POWER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_POWER_OV_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_POWER_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PDB_SEQUENCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PARK_MOTOR_SHORT_GND_FLT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PARK_MOTOR_SHORT_BAT_FLT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PARK_MOTOR_OPEN_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PARK_MOTOR_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PARK_MOTOR_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_PARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_MOTOR_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_MOS_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_MCU_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_ZERO_SIGNAL_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_VLAUE_INVALID_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_TOUCHPOINT_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_RELEASE_TIMEOUT_FLT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_CRC_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_CALI_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FORCE_APPLY_TIMEOUT_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_DRIVER_VGS_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_DRIVER_VDS_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_DRIVER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_DRIVER_SHT_GND_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_DRIVER_SHT_BAT_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_EMB_BLDC_DRIVER_SEN_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 739 RL_FaultCode 15 "UNPARK_FAULT" 14 "PARK_FAULT" 13 "PARK_MOTOR_FAULT" 12 "PARK_FUNC_FAIL" 11 "FORCE_RELEASE_TIMEOUT" 10 "FORCE_APPLY_TIMEOUT" 9 "FORCE_FAULT" 8 "PDB_SEQUENCE_FAULT" 7 "BLDC_DRIVER_FAULT" 6 "TOUCHPOINT_TIMEOUT" 5 "FORCE_CALI_TIMEOUT" 4 "MOTOR_TEMP_FAULT" 3 "MCU_TEMP_FAULT" 2 "MOS_TEMP_FAULT" 1 "PowerFault" 0 "NoFault " ;
+VAL_ 739 RL_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+VAL_ 738 FR_EMB_UNPARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_SCREW_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_POWER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_POWER_OV_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_POWER_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PDB_SEQUENCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PARK_MOTOR_SHORT_GND_FLT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PARK_MOTOR_SHORT_BAT_FLT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PARK_MOTOR_OPEN_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PARK_MOTOR_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PARK_MOTOR_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_PARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_MOTOR_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_MOS_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_MCU_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_ZERO_SIGNAL_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_VLAUE_INVALID_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_TOUCHPOINT_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_RELEASE_TIMEOUT_FLT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_CRC_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_CALI_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FORCE_APPLY_TIMEOUT_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_DRIVER_VGS_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_DRIVER_VDS_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_DRIVER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_DRIVER_SHT_GND_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_DRIVER_SHT_BAT_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_EMB_BLDC_DRIVER_SEN_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 738 FR_FaultCode 15 "UNPARK_FAULT" 14 "PARK_FAULT" 13 "PARK_MOTOR_FAULT" 12 "PARK_FUNC_FAIL" 11 "FORCE_RELEASE_TIMEOUT" 10 "FORCE_APPLY_TIMEOUT" 9 "FORCE_FAULT" 8 "PDB_SEQUENCE_FAULT" 7 "BLDC_DRIVER_FAULT" 6 "TOUCHPOINT_TIMEOUT" 5 "FORCE_CALI_TIMEOUT" 4 "MOTOR_TEMP_FAULT" 3 "MCU_TEMP_FAULT" 2 "MOS_TEMP_FAULT" 1 "PowerFault" 0 "NoFault " ;
+VAL_ 738 FR_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+VAL_ 737 FL_EMB_UNPARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_SCREW_STUCK_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_POWER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_POWER_OV_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_POWER_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PDB_SEQUENCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PARK_MOTOR_SHORT_GND_FLT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PARK_MOTOR_SHORT_BAT_FLT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PARK_MOTOR_OPEN_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PARK_MOTOR_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PARK_MOTOR_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_PARK_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_MOTOR_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_MOS_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_MCU_OVTEMP_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_ZERO_SIGNAL_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_VLAUE_INVALID_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_TOUCHPOINT_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_RELEASE_TIMEOUT_FLT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_CRC_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_CALI_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FORCE_APPLY_TIMEOUT_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_DRIVER_VGS_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_DRIVER_VDS_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_DRIVER_UV_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_DRIVER_SHT_GND_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_DRIVER_SHT_BAT_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_EMB_BLDC_DRIVER_SEN_OC_FAULT 1 "fault" 0 "none" ;
+VAL_ 737 FL_FaultCode 15 "UNPARK_FAULT" 14 "PARK_FAULT" 13 "PARK_MOTOR_FAULT" 12 "PARK_FUNC_FAIL" 11 "FORCE_RELEASE_TIMEOUT" 10 "FORCE_APPLY_TIMEOUT" 9 "FORCE_FAULT" 8 "PDB_SEQUENCE_FAULT" 7 "BLDC_DRIVER_FAULT" 6 "TOUCHPOINT_TIMEOUT" 5 "FORCE_CALI_TIMEOUT" 4 "MOTOR_TEMP_FAULT" 3 "MCU_TEMP_FAULT" 2 "MOS_TEMP_FAULT" 1 "PowerFault" 0 "NoFault " ;
+VAL_ 737 FL_ID 5 "Reserve" 4 "EMB_RR" 3 "EMB_RL" 2 "EMB_FR" 1 "EMB_FL" 0 "None" ;
+

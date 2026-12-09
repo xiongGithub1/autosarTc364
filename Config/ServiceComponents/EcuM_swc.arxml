@@ -61,22 +61,6 @@
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
                 </IMPLEMENTATION-DATA-TYPE>
-                <IMPLEMENTATION-DATA-TYPE UUID="49f750b9-fef5-4ff3-87fd-5b7ecb4c4e70">
-                  <SHORT-NAME>EcuM_ModeType</SHORT-NAME>
-                  <DESC>
-                    <L-2 L="FOR-ALL">ECU State Manager states.</L-2>
-                  </DESC>
-                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
-                  <SW-DATA-DEF-PROPS>
-                    <SW-DATA-DEF-PROPS-VARIANTS>
-                      <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/EcuM_swc/DataTypes/CompuMethods/EcuM_ModeType</COMPU-METHOD-REF>
-                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/EcuM_swc/DataTypes/DataConstrs/EcuM_ModeType_Constr</DATA-CONSTR-REF>
-                        <IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR_Platform/ImplementationDataTypes/uint8</IMPLEMENTATION-DATA-TYPE-REF>
-                      </SW-DATA-DEF-PROPS-CONDITIONAL>
-                    </SW-DATA-DEF-PROPS-VARIANTS>
-                  </SW-DATA-DEF-PROPS>
-                </IMPLEMENTATION-DATA-TYPE>
                 <IMPLEMENTATION-DATA-TYPE UUID="9ece383e-5fbe-45a8-9b30-832f2d5013be">
                   <SHORT-NAME>EcuM_TimeType</SHORT-NAME>
                   <CATEGORY>TYPE_REFERENCE</CATEGORY>
@@ -137,6 +121,22 @@
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
                 </IMPLEMENTATION-DATA-TYPE>
+                <IMPLEMENTATION-DATA-TYPE UUID="8ee87e6c-996b-4455-8c77-1061c9b8c18c">
+                  <SHORT-NAME>EcuM_ModeType</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">ECU State Manager states.</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/EcuM_swc/DataTypes/CompuMethods/EcuM_ModeType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/EcuM_swc/DataTypes/DataConstrs/EcuM_ModeType_Constr</DATA-CONSTR-REF>
+                        <IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR_Platform/ImplementationDataTypes/uint8</IMPLEMENTATION-DATA-TYPE-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                </IMPLEMENTATION-DATA-TYPE>
               </ELEMENTS>
               <AR-PACKAGES>
                 <AR-PACKAGE UUID="b47d634b-d3a5-4653-a12b-8de0e1e78940">
@@ -149,17 +149,6 @@
                           <INTERNAL-CONSTRS>
                             <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
                             <UPPER-LIMIT INTERVAL-TYPE="CLOSED">144</UPPER-LIMIT>
-                          </INTERNAL-CONSTRS>
-                        </DATA-CONSTR-RULE>
-                      </DATA-CONSTR-RULES>
-                    </DATA-CONSTR>
-                    <DATA-CONSTR UUID="26c28020-a2a6-4411-8520-13fd93dbeff6">
-                      <SHORT-NAME>EcuM_ModeType_Constr</SHORT-NAME>
-                      <DATA-CONSTR-RULES>
-                        <DATA-CONSTR-RULE>
-                          <INTERNAL-CONSTRS>
-                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
-                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</UPPER-LIMIT>
                           </INTERNAL-CONSTRS>
                         </DATA-CONSTR-RULE>
                       </DATA-CONSTR-RULES>
@@ -204,6 +193,17 @@
                           <INTERNAL-CONSTRS>
                             <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
                             <UPPER-LIMIT INTERVAL-TYPE="CLOSED">255</UPPER-LIMIT>
+                          </INTERNAL-CONSTRS>
+                        </DATA-CONSTR-RULE>
+                      </DATA-CONSTR-RULES>
+                    </DATA-CONSTR>
+                    <DATA-CONSTR UUID="0c6d0042-bcdd-4cb6-a752-93ab27235849">
+                      <SHORT-NAME>EcuM_ModeType_Constr</SHORT-NAME>
+                      <DATA-CONSTR-RULES>
+                        <DATA-CONSTR-RULE>
+                          <INTERNAL-CONSTRS>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</UPPER-LIMIT>
                           </INTERNAL-CONSTRS>
                         </DATA-CONSTR-RULE>
                       </DATA-CONSTR-RULES>
@@ -280,6 +280,14 @@
                             <UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</UPPER-LIMIT>
                             <COMPU-CONST>
                               <VT>EcuMConf_EcuMResetMode_ECUM_RESET_WDG</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <SHORT-LABEL>EcuMConf_EcuMSleepMode_EcuMOffMode</SHORT-LABEL>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>EcuMConf_EcuMSleepMode_EcuMOffMode</VT>
                             </COMPU-CONST>
                           </COMPU-SCALE>
                         </COMPU-SCALES>

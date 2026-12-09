@@ -1,0 +1,576 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: cqht_CAN_protocol
+
+
+BO_ 641 AccelerationData_281: 8 Vector__XXX
+ SG_ Reserved : 48|16@1- (1,0) [-32768|32767] ""  cqht_CAN_protocol
+ SG_ Zacceleration : 32|16@1- (0.01922607421875,0) [-630|9.99969482421875] "g"  cqht_CAN_protocol
+ SG_ Yacceleration : 16|16@1- (0.01922607421875,0) [-10|9.99969482421875] "g"  cqht_CAN_protocol
+ SG_ Xacceleration : 0|16@1- (0.01922607421875,0) [-10|9.99969482421875] "g"  cqht_CAN_protocol
+
+BO_ 385 AngelData_181: 8 Vector__XXX
+ SG_ Xaxis_rollangel : 0|16@1- (1,0) [-179.999997952|179.994504788] "degree"  cqht_CAN_protocol
+ SG_ Reserved : 48|16@1- (1,0) [-32767|32767] ""  cqht_CAN_protocol
+ SG_ Zaxis_yawangel : 32|8@1- (1,0) [-179.999997952|179.994504788] "degree"  cqht_CAN_protocol
+ SG_ Yaxis_pitchangel : 16|16@1- (1,0) [-179.999997952|179.994504788] "degree"  cqht_CAN_protocol
+
+BO_ 897 AngularData_381: 8 Vector__XXX
+ SG_ ZangularRate : 32|16@1- (1,0) [-630|629.980773925781] "dps"  cqht_CAN_protocol
+ SG_ YangularRate : 16|16@1- (1,0) [-630|629.980773925781] "dps"  cqht_CAN_protocol
+ SG_ XangularRate : 0|16@1- (1,0) [-630|629.980773925781] "dps"  cqht_CAN_protocol
+ SG_ Reserved : 48|16@1- (1,0) [-32768|32767] ""  cqht_CAN_protocol
+
+BO_ 182 VCU_B6: 8 Vector__XXX
+ SG_ VCU_RDrvRequestTorque : 0|16@1+ (0.1,-400) [-400|400] "Nm"  cqht_CAN_protocol
+ SG_ VCU_BrakePedalSts : 36|2@1+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ VCU_AccPedalValid : 38|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_ThrottlePosition : 40|8@1+ (0.393,0) [0|100] "%"  cqht_CAN_protocol
+ SG_ VCU_GearLevelPosSts : 56|2@1+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ VCU_GearLevelPosFault : 58|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_RollingCounter : 60|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+
+BO_ 256 VCU_100: 8 Vector__XXX
+ SG_ VCU_VehicleSts : 2|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ VCU_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 512 VCU_200: 8 Vector__XXX
+ SG_ VCU_VacuumDegree : 24|8@1+ (0.393,0) [0|100] "%"  cqht_CAN_protocol
+ SG_ VCU_RollingCounter : 60|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+
+BO_ 184 VCU_B8: 8 Vector__XXX
+ SG_ VCU_DriverRequireTorque : 0|16@1+ (0.1,-400) [-400|400] "Nm"  cqht_CAN_protocol
+ SG_ VCU_ACCTargetDec : 16|8@1+ (0.05,-5) [-5|7.75] ""  cqht_CAN_protocol
+ SG_ VCU_ACCTargetDecVD : 24|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_ACCMode : 25|3@1+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ VCU_Driveoff_Request : 28|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_DecToStop : 29|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_ParkingReqToEPB : 30|2@1+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ VCU_ESCTorqReqAvailability : 38|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ VCU_RollingCounter_EB : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ VCU_CheckSum_EA : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 203 RMCU_CB: 8 Vector__XXX
+ SG_ RMCU_DrvMotorRPM : 8|16@1+ (1,-17000) [-17000|17000] "rpm"  cqht_CAN_protocol
+ SG_ RMCU_ActualTorqueFB : 24|16@1+ (0.1,-400) [-400|400] "Nm"  cqht_CAN_protocol
+ SG_ RMCU_DrvMotorRPM_F : 40|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ RMCU_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ RMCU_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 220 FMCU_DC: 8 Vector__XXX
+ SG_ FMCU_DrvMotorRPM : 8|16@1+ (1,-17000) [-17000|17000] "rpm"  cqht_CAN_protocol
+ SG_ FMCU_ActualTorqueFB : 24|16@1+ (0.1,-400) [-400|400] "Nm"  cqht_CAN_protocol
+ SG_ FMCU_DrvMotorRPM_F : 40|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ FMCU_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ FMCU_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 656 BCM_290: 8 Vector__XXX
+ SG_ BCM_KeyPosition_ON3 : 4|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ BCM_RollingCounter_3B8 : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ BCM_CheckSum_3B8 : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 583 ICU_247: 8 Vector__XXX
+ SG_ ICU_TotalOdometerkm : 8|20@1+ (1,0) [0|999999] "km"  cqht_CAN_protocol
+ SG_ ICU_RollingCounter : 60|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+
+BO_ 817 IVI_331: 8 Vector__XXX
+ SG_ IVI_AutoHoldEnable : 0|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ IVI_ESCEnable : 1|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ IVI_HDCEnable : 2|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ IVI_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ IVI_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 944 GW_3B0: 8 Vector__XXX
+ SG_ GW_OutsideTemp : 24|8@1+ (0.5,-40) [-40|80] "¡æ"  cqht_CAN_protocol
+ SG_ GW_OutsideTempVD : 40|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ GW_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ GW_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 397 EPS_18D: 8 Vector__XXX
+ SG_ EPS_Fault : 0|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EPS_CalibrationSts : 1|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EPS_FailureSts : 2|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EPS_SteeringAngleValidData : 3|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EPS_SteeringAngleSpeedValidData : 4|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EPS_SteeringTorqueValidData : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EPS_Reserved : 6|2@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ EPS_SteerWheelAngle : 8|16@1+ (0.1,-900) [-900|900] "¡ã"  cqht_CAN_protocol
+ SG_ EPS_SteerWheelRotSpd : 24|8@1+ (4,0) [0|1016] "¡ã/s"  cqht_CAN_protocol
+ SG_ EPS_SteeringTorque : 32|12@1+ (0.008,-8) [-8|8] "Nm" Vector__XXX
+ SG_ EPS_Reserved : 44|4@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ EPS_SteeringModeSts : 48|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ EPS_LKAAvailable : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EPS_LKAActive : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EPS_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ EPS_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 308 ESCi_134: 8 cqht_CAN_protocol
+ SG_ ESCi_FLWheelSpeedKPH : 0|13@1+ (0.05625,0) [0|300.0375] "KPH" Vector__XXX
+ SG_ ESCi_FLWheelSpeedVD : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_FLWheelDirection : 14|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_FRWheelSpeedKPH : 16|13@1+ (0.05625,0) [0|300.0375] "KPH" Vector__XXX
+ SG_ ESCi_FRWheelSpeedVD : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_FRWheelDirection : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_Mcylinder_Pressure : 32|8@1+ (1,0) [0|254] "bar" Vector__XXX
+ SG_ ESCi_Mcylinder_PressureVD : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ESP_FailureLamp : 41|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_ABS_FailureLamp : 43|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_EBD_FailureLamp : 44|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AVH_FunctionLamp : 45|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AVH_FailureLamp : 46|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_HHC_FailureLamp : 47|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_Reserved : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 309 ESCi_135: 8 cqht_CAN_protocol
+ SG_ ESCi_RLWheelSpeedKPH : 0|13@1+ (0.05625,0) [0|300.0375] "KPH" Vector__XXX
+ SG_ ESCi_RLWheelSpeedVD : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_RLWheelDirection : 14|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_RRWheelSpeedKPH : 16|13@1+ (0.05625,0) [0|300.0375] "KPH" Vector__XXX
+ SG_ ESCi_RRWheelSpeedVD : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_RRWheelDirection : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_Reserved : 32|20@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 291 ESCi_123: 8 cqht_CAN_protocol
+ SG_ ESCi_FLWheelSpeedRC : 0|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ ESCi_FRWheelSpeedRC : 12|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ ESCi_RLWheelSpeedRC : 24|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ ESCi_RRWheelSpeedRC : 36|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ ESCi_Reserved0x123 : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 304 ESCi_130: 8 cqht_CAN_protocol
+ SG_ ESCi_Vehiclestandstill : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_EBDFailed : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ABSActive : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ABSFailed : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_TCSActive : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_TCSFailed : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ESCActive : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ESCFailed : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ESCFunctionStatus : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_BrakeForce : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_ABLActive : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_LdmBLC : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_Reserved : 14|2@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_CDPAvailable : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_CDPIntervention : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AEB_active : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AEBdecAvailable : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AVHStatus : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_AVHAvailable : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AVHFunctionStatus : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_HLAActive : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_HLA_ErrorStatus : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_CDD_Available_APS : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_CDD_Active_APS : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_Reserved : 28|1@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_CDD_Available_ACC : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_CDD_Active_ACC : 30|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_QDCACC : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_VehicleSpeed : 32|13@1+ (0.05625,0) [0|300.0375] "KPH" Vector__XXX
+ SG_ ESCi_VehicleSpeedVD : 45|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_Reserved : 46|2@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_HDCStatus : 48|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_HDCAvailable : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_HDCFunctionStatus : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 177 ESCi_B1: 8 cqht_CAN_protocol
+ SG_ ESCi_EngTorqDec_Rear : 0|10@1+ (1,-400) [-400|400] "" Vector__XXX
+ SG_ ESCi_EngTorqInc_Rear : 10|10@1+ (1,-400) [-400|400] "" Vector__XXX
+ SG_ ESCi_EngTorqDecActive_Rear : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_EngTorqIncActive_Rear : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_EngTorqDecActive_Front : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_EngTorqIncActive_Front : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_EngTorqDec_Front : 24|10@1+ (1,-400) [-400|400] "" Vector__XXX
+ SG_ ESCi_EngTorqInc_Front : 34|10@1+ (1,-400) [-400|400] "" Vector__XXX
+ SG_ Reserved : 44|8@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 563 ESCi_233: 8 cqht_CAN_protocol
+ SG_ ESCi_LateralAcce : 0|8@1+ (0.1,0) [-12.7|12.7] "m/s2" Vector__XXX
+ SG_ ESCi_LongitAcce : 8|10@1+ (0.03125,-16) [-16|15.90625] "m/s2" Vector__XXX
+ SG_ ESCi_LateralAcceValid : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_LongitAcceValid : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_Reserved : 20|4@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_YawRate : 24|14@1+ (0.01,0) [-81.91|81.92] "degree/s" Vector__XXX
+ SG_ ESCi_YawRateValid : 38|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_Reserved : 39|13@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 551 ESCi_227: 8 cqht_CAN_protocol
+ SG_ ESCi_FailStatus : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_Status : 2|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ ESCi_APAACCRequest_Available : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_BrakeOverHeat : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_DrumMode : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_AchievedClampForce : 8|5@1+ (1,0) [0|31] "KN" Vector__XXX
+ SG_ ESCi_SwitchPositionValid : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESCi_SwitchPosition : 14|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_FailureLamp : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_FunctionLamp : 18|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESCi_TextDisplay : 20|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_Reserved : 24|28@1+ (1,0) [-65535|65535] "" Vector__XXX
+ SG_ ESCi_RollingCounter : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESCi_CheckSum : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 131 ACC_83: 8 Vector__XXX
+ SG_ ADAS_ACCTargetDec : 0|8@1+ (0.05,-5) [-5|7.75] ""  cqht_CAN_protocol
+ SG_ ADAS_ACCTargetDecVD : 8|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_ACCMode : 9|3@1+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ ADAS_Driveoff_Request : 12|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_DecToStop : 13|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ ADAS_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 163 ACC_A3: 8 Vector__XXX
+ SG_ ADAS_AEBTargetDeceleration : 0|16@1+ (0.0005,-16) [-16|16] "m/s2"  cqht_CAN_protocol
+ SG_ ADAS_AEBDecCtrl : 16|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_ABAlevel : 17|2@1+ (1,0) [1|3] ""  cqht_CAN_protocol
+ SG_ ADAS_ABAavailable : 19|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_AWBlevel : 20|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ ADAS_AWBavailable : 24|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_AEBLVehilcehold : 25|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_ESPPrefill : 26|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ ADAS_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 168 APS_A8: 8 Vector__XXX
+ SG_ ADAS_APS_WorkSts : 1|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_APS_EmergenceBrake : 30|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_APS_TargetAcceleration : 40|8@1+ (0.05,-5) [-5|7.75] "m/s2"  cqht_CAN_protocol
+ SG_ ADAS_APS_TargetAccelerationValid : 48|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_APS_HSAHDForbidden : 49|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_APS_LSCAction : 50|1@1+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ ADAS_RollingCounter : 52|4@1+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ ADAS_CheckSum : 56|8@1+ (1,0) [0|255] ""  cqht_CAN_protocol
+
+BO_ 1762 EMB_FR_6E2: 12 Vector__XXX
+ SG_ EMB_BrkGradLmtBw_FR : 30|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_WSS_TmStp_FR : 55|18@0+ (1,0) [0|262143] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_PlsCtr_FR : 47|6@0+ (1,0) [0|63] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Dir_FR : 65|2@0+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Diag_FR : 79|8@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_Sts_FR : 39|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_RC_FR : 83|4@0+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ EMB_CRC_FR : 95|8@0+ (1,0) [0|255] ""  cqht_CAN_protocol
+ SG_ EMB_BrkVld_FR : 24|1@0+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EMB_BrkLmt_FR : 13|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_BrkGradLmtFw_FR : 19|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_BrkAct_FR : 7|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_MtrSt_FR : 35|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+
+BO_ 1761 EMB_FL_6E1: 12 Vector__XXX
+ SG_ EMB_BrkGradLmtBw_FL : 30|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_WSS_TmStp_FL : 55|18@0+ (1,0) [0|262143] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_PlsCtr_FL : 47|6@0+ (1,0) [0|63] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Dir_FL : 65|2@0+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Diag_FL : 79|8@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_RC_FL : 83|4@0+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ EMB_CRC_FL : 95|8@0+ (1,0) [0|255] ""  cqht_CAN_protocol
+ SG_ EMB_BrkGradLmtFw_FL : 19|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_MtrSt_FL : 35|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_BrkVld_FL : 24|1@0+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EMB_BrkLmt_FL : 13|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_BrkAct_FL : 7|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_Sts_FL : 39|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+
+BO_ 1764 EMB_RR_6E4: 12 Vector__XXX
+ SG_ EMB_BrkGradLmtBw_RR : 30|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_WSS_TmStp_RR : 55|18@0+ (1,0) [0|262143] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_PlsCtr_RR : 47|6@0+ (1,0) [0|63] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Dir_RR : 65|2@0+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Diag_RR : 79|8@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_Sts_RR : 39|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_RC_RR : 83|4@0+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ EMB_ParkSts_RR : 87|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_CRC_RR : 95|8@0+ (1,0) [0|255] ""  cqht_CAN_protocol
+ SG_ EMB_BrkVld_RR : 24|1@0+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EMB_BrkLmt_RR : 13|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_BrkGradLmtFw_RR : 19|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_BrkAct_RR : 7|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_MtrSt_RR : 35|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+
+BO_ 1763 EMB_RL_6E3: 12 Vector__XXX
+ SG_ EMB_BrkGradLmtBw_RL : 30|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_WSS_TmStp_RL : 55|18@0+ (1,0) [0|262143] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_PlsCtr_RL : 47|6@0+ (1,0) [0|63] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Dir_RL : 65|2@0+ (1,0) [0|3] ""  cqht_CAN_protocol
+ SG_ EMB_WSS_Diag_RL : 79|8@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_Sts_RL : 39|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_RC_RL : 83|4@0+ (1,0) [0|15] ""  cqht_CAN_protocol
+ SG_ EMB_CRC_RL : 95|8@0+ (1,0) [0|255] ""  cqht_CAN_protocol
+ SG_ EMB_BrkVld_RL : 24|1@0+ (1,0) [0|1] ""  cqht_CAN_protocol
+ SG_ EMB_BrkLmt_RL : 13|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_BrkGradLmtFw_RL : 19|5@0+ (20,0) [0|500] "KN/s"  cqht_CAN_protocol
+ SG_ EMB_BrkAct_RL : 7|10@0+ (0.1,-10) [-10|92.4] "KN"  cqht_CAN_protocol
+ SG_ EMB_MtrSt_RL : 35|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+ SG_ EMB_ParkSts_RL : 87|3@0+ (1,0) [0|7] ""  cqht_CAN_protocol
+
+BO_ 1760 SCDM_EMB_6E0: 16 cqht_CAN_protocol
+ SG_ SCDM_RC : 115|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ SCDM_CRC : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SCDM_BrkCmdVld_RR : 88|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCDM_BrkCmdVld_RL : 64|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCDM_BrkCmdVld_FR : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCDM_BrkCmdSrc_RR : 90|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ SCDM_BrkCmdSrc_RL : 66|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ SCDM_BrkCmdSrc_FR : 42|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ SCDM_BrkCmdSrc_FL : 18|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ SCDM_BrkCmd_RR : 79|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ SCDM_BrkCmd_RL : 55|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ SCDM_BrkCmd_FR : 31|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ SCDM_Sts : 99|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ SCDM_BrkCmdVld_FL : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCDM_ParkRequestVld : 100|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCDM_ParkRequest : 103|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ SCDM_BrkCmd_FL : 7|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+
+BO_ 1765 VMC_EMB_0x6E5: 12 cqht_CAN_protocol
+ SG_ VMC_Sts : 67|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ VMC_ParkRequestVld : 68|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VMC_ParkRequest : 71|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ VMC_BrkCmdVld_RR : 56|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VMC_BrkCmdVld_RL : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VMC_BrkCmdVld_FR : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VMC_BrkCmdVld_FL : 8|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VMC_BrkCmd_RR : 55|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ VMC_BrkCmd_RL : 39|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ VMC_BrkCmd_FR : 23|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ VMC_BrkCmd_FL : 7|10@0+ (0.1,-10) [-10|92.4] "KN" Vector__XXX
+ SG_ MC_VDCActive_Bo : 78|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ MC_TCSActive_RR : 76|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MC_ABSActive_RR : 72|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MC_ABSActive_RL : 73|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MC_ABSActive_FR : 74|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MC_VDCActive_state : 86|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ MC_TCSActive_RL : 77|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MC_ABSActive_FL : 75|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCDM_RC : 83|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ SCDM_CRC : 95|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BO_  "CANFD_BRS" ENUM  "0","1";
+BA_DEF_  "DBName" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "CANFD_BRS" "1";
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_ "BusType" "CAN FD";
+BA_ "DBName" "can";
+BA_ "VFrameFormat" BO_ 1762 14;
+BA_ "VFrameFormat" BO_ 1761 14;
+BA_ "VFrameFormat" BO_ 1764 14;
+BA_ "VFrameFormat" BO_ 1763 14;
+BA_ "VFrameFormat" BO_ 1760 14;
+BA_ "VFrameFormat" BO_ 1765 14;
+VAL_ 182 VCU_BrakePedalSts 3 "Error" 2 "Reserved" 1 "Pressed" 0 "Not_Pressed" ;
+VAL_ 182 VCU_AccPedalValid 1 "Invalid" 0 "Valid" ;
+VAL_ 182 VCU_GearLevelPosSts 3 "D" 2 "N" 1 "R" 0 "P_Reserved" ;
+VAL_ 182 VCU_GearLevelPosFault 1 "Fault" 0 "No_Fault" ;
+VAL_ 256 VCU_VehicleSts 1 "Ready" 0 "Not_Ready" ;
+VAL_ 184 VCU_ACCTargetDecVD 1 "Invalid" 0 "Valid" ;
+VAL_ 184 VCU_ACCMode 7 "Failure_mode" 6 "Reserved" 5 "Reserved_Override" 4 "Reserved_BrakeOnly_mode" 3 "ActiveControl_mode" 2 "StandBy_mode" 1 "Reserved_Passive_mode" 0 "OFF_mode" ;
+VAL_ 184 VCU_Driveoff_Request 1 "Request" 0 "No_request" ;
+VAL_ 184 VCU_DecToStop 1 "Request" 0 "No_request" ;
+VAL_ 184 VCU_ParkingReqToEPB 3 "Not_used" 2 "Lock_brake_request" 1 "Release_brake_request" 0 "No_request" ;
+VAL_ 184 VCU_ESCTorqReqAvailability 1 "Not_available" 0 "Available" ;
+VAL_ 203 RMCU_DrvMotorRPM_F 1 "Error" 0 "No_Error" ;
+VAL_ 220 FMCU_DrvMotorRPM_F 1 "Error" 0 "No_Error" ;
+VAL_ 656 BCM_KeyPosition_ON3 1 "ON" 0 "Off" ;
+VAL_ 817 IVI_AutoHoldEnable 1 "Enabled" 0 "Disabled" ;
+VAL_ 817 IVI_ESCEnable 1 "Enabled" 0 "Disabled" ;
+VAL_ 817 IVI_HDCEnable 1 "Enabled" 0 "Disabled" ;
+VAL_ 944 GW_OutsideTempVD 1 "Valid" 0 "Invalid" ;
+VAL_ 397 EPS_Fault 1 "Fault" 0 "No_Fault" ;
+VAL_ 397 EPS_CalibrationSts 1 "Sensor_calibrated" 0 "Sensor_not_calibrated" ;
+VAL_ 397 EPS_FailureSts 1 "Sensor_information_invalid" 0 "Sensor_information_valid" ;
+VAL_ 397 EPS_SteeringAngleValidData 1 "Invalid" 0 "Valid" ;
+VAL_ 397 EPS_SteeringAngleSpeedValidData 1 "Invalid" 0 "Valid" ;
+VAL_ 397 EPS_SteeringTorqueValidData 1 "Invalid" 0 "Valid" ;
+VAL_ 397 EPS_SteeringModeSts 2 "Sport_Mode" 1 "Comfortable_Mode" 0 "Normal_Mode" ;
+VAL_ 308 ESCi_FLWheelSpeedVD 1 "Invalid" 0 "Valid" ;
+VAL_ 308 ESCi_FLWheelDirection 3 "Invalid" 2 "Backward" 1 "Forward" 0 "Standstill" ;
+VAL_ 308 ESCi_FRWheelSpeedVD 1 "Invalid" 0 "Valid" ;
+VAL_ 308 ESCi_FRWheelDirection 3 "Invalid" 2 "Backward" 1 "Forward" 0 "Standstill" ;
+VAL_ 308 ESCi_Mcylinder_PressureVD 1 "Invalid" 0 "Valid" ;
+VAL_ 308 ESCi_ESP_FailureLamp 3 "Reserved" 2 "Blink" 1 "On" 0 "Off" ;
+VAL_ 308 ESCi_ABS_FailureLamp 1 "On" 0 "Off" ;
+VAL_ 308 ESCi_EBD_FailureLamp 1 "On" 0 "Off" ;
+VAL_ 308 ESCi_AVH_FunctionLamp 1 "On" 0 "Off" ;
+VAL_ 308 ESCi_AVH_FailureLamp 1 "On" 0 "Off" ;
+VAL_ 308 ESCi_HHC_FailureLamp 1 "On" 0 "Off" ;
+VAL_ 309 ESCi_RLWheelSpeedVD 1 "Invalid" 0 "Valid" ;
+VAL_ 309 ESCi_RLWheelDirection 3 "Invalid" 2 "Backward" 1 "Forward" 0 "Standstill" ;
+VAL_ 309 ESCi_RRWheelSpeedVD 1 "Invalid" 0 "Valid" ;
+VAL_ 309 ESCi_RRWheelDirection 3 "Invalid" 2 "Backward" 1 "Forward" 0 "Standstill" ;
+VAL_ 304 ESCi_Vehiclestandstill 1 "Standstill" 0 "Not_Standstill" ;
+VAL_ 304 ESCi_EBDFailed 1 "EBD_Failed" 0 "EBD_Normal" ;
+VAL_ 304 ESCi_ABSActive 1 "Active" 0 "Inactive" ;
+VAL_ 304 ESCi_ABSFailed 1 "ABS_Failed" 0 "ABS_Normal" ;
+VAL_ 304 ESCi_TCSActive 1 "TCS_Active" 0 "TCS_Inactive" ;
+VAL_ 304 ESCi_TCSFailed 1 "TCS_Failed" 0 "TCS_Normal" ;
+VAL_ 304 ESCi_ESCActive 1 "ESP_Active" 0 "ESP_Inactive" ;
+VAL_ 304 ESCi_ESCFailed 1 "ESP_Failed" 0 "ESP_Normal" ;
+VAL_ 304 ESCi_ESCFunctionStatus 1 "On" 0 "Off" ;
+VAL_ 304 ESCi_BrakeForce 1 "Have_brake_force" 0 "No_brake_force" ;
+VAL_ 304 ESCi_ABLActive 1 "Emergency_brake_light_on" 0 "Emergency_brake_light_off" ;
+VAL_ 304 ESCi_LdmBLC 1 "Active" 0 "Inactive" ;
+VAL_ 304 ESCi_CDPAvailable 1 "Available" 0 "Not_available" ;
+VAL_ 304 ESCi_CDPIntervention 1 "Active" 0 "Inactive" ;
+VAL_ 304 ESCi_AEB_active 1 "Active" 0 "Inactive" ;
+VAL_ 304 ESCi_AEBdecAvailable 1 "Available" 0 "Not_Available" ;
+VAL_ 304 ESCi_AVHStatus 3 "Error" 2 "Stand_by" 1 "Intervention" 0 "Off" ;
+VAL_ 304 ESCi_AVHAvailable 1 "Available" 0 "Not_available" ;
+VAL_ 304 ESCi_AVHFunctionStatus 1 "On" 0 "Off" ;
+VAL_ 304 ESCi_HLAActive 1 "Active" 0 "Inactive" ;
+VAL_ 304 ESCi_HLA_ErrorStatus 1 "Error" 0 "No_error" ;
+VAL_ 304 ESCi_CDD_Available_APS 1 "CDD_interface_available" 0 "CDD_interface_not_available" ;
+VAL_ 304 ESCi_CDD_Active_APS 1 "CDD_controller_active" 0 "CDD_controller_not_active" ;
+VAL_ 304 ESCi_CDD_Available_ACC 1 "CDD_interface_available" 0 "CDD_interface_not_available" ;
+VAL_ 304 ESCi_CDD_Active_ACC 1 "CDD_controller_active" 0 "CDD_controller_not_active" ;
+VAL_ 304 ESCi_QDCACC 1 "Error" 0 "No_error" ;
+VAL_ 304 ESCi_VehicleSpeedVD 1 "Invalid" 0 "Valid" ;
+VAL_ 304 ESCi_HDCStatus 3 "Error" 2 "Stand_by" 1 "ON" 0 "OFF" ;
+VAL_ 304 ESCi_HDCAvailable 1 "Available" 0 "Not_available" ;
+VAL_ 304 ESCi_HDCFunctionStatus 1 "On" 0 "Off" ;
+VAL_ 177 ESCi_EngTorqDecActive_Rear 1 "Invalid" 0 "Valid" ;
+VAL_ 177 ESCi_EngTorqIncActive_Rear 1 "Invalid" 0 "Valid" ;
+VAL_ 177 ESCi_EngTorqDecActive_Front 1 "Invalid" 0 "Valid" ;
+VAL_ 177 ESCi_EngTorqIncActive_Front 1 "Invalid" 0 "Valid" ;
+VAL_ 563 ESCi_LateralAcceValid 1 "Invalid" 0 "Valid" ;
+VAL_ 563 ESCi_LongitAcceValid 1 "Invalid" 0 "Valid" ;
+VAL_ 563 ESCi_YawRateValid 1 "Invalid" 0 "Valid" ;
+VAL_ 551 ESCi_FailStatus 3 "error" 2 "not_defined" 1 "not_defined" 0 "no_error" ;
+VAL_ 551 ESCi_Status 6 "unknown" 5 "Full_Released" 4 "both_brakes_in_releasing" 3 "Dynamic_braking_via_EPB" 2 "both_brakes_in_applying" 1 "brakes_applied" 0 "brakes_released" ;
+VAL_ 551 ESCi_APAACCRequest_Available 1 "available" 0 "not_available" ;
+VAL_ 551 ESCi_BrakeOverHeat 1 "temp_too_high" 0 "not_high" ;
+VAL_ 551 ESCi_DrumMode 1 "Active" 0 "Inactive" ;
+VAL_ 551 ESCi_SwitchPositionValid 1 "error_init_substitute_value" 0 "valid_full_function" ;
+VAL_ 551 ESCi_SwitchPosition 3 "Error" 2 "Apply_request" 1 "Release_request" 0 "no_request" ;
+VAL_ 551 ESCi_FailureLamp 3 "Invalid" 2 "Lamp_Flashing" 1 "Lamp_ON" 0 "Lamp_OFF" ;
+VAL_ 551 ESCi_FunctionLamp 3 "Invalid" 2 "Lamp_Flashing" 1 "Lamp_ON" 0 "Lamp_OFF" ;
+VAL_ 551 ESCi_TextDisplay 6 "Invalid" 5 "Press_brake_pedal" 4 "Open_park_brake_by_switch" 3 "Fasten_seatbelt" 2 "Clampforce_not_enough" 1 "Gradient_too_high" 0 "No_text_message" ;
+VAL_ 131 ADAS_ACCTargetDecVD 1 "Invalid" 0 "Valid" ;
+VAL_ 131 ADAS_ACCMode 7 "Failure_mode" 6 "Reserved" 5 "Reserved_Override" 4 "Reserved_BrakeOnly_mode" 3 "ActiveControl_mode" 2 "StandBy_mode" 1 "Reserved_Passive_mode" 0 "OFF_mode" ;
+VAL_ 131 ADAS_Driveoff_Request 1 "Request" 0 "No_request" ;
+VAL_ 131 ADAS_DecToStop 1 "Request" 0 "No_request" ;
+VAL_ 163 ADAS_AEBDecCtrl 1 "Request" 0 "No_request" ;
+VAL_ 163 ADAS_ABAlevel 3 "level_3" 2 "level_2" 1 "level_1" 0 "level_0" ;
+VAL_ 163 ADAS_ABAavailable 1 "Request" 0 "No_request" ;
+VAL_ 163 ADAS_AWBlevel 4 "level_4" 3 "level_3" 2 "level_2" 1 "level_1" 0 "no_level" ;
+VAL_ 163 ADAS_AWBavailable 1 "Request" 0 "No_request" ;
+VAL_ 163 ADAS_AEBLVehilcehold 1 "Request" 0 "No_request" ;
+VAL_ 163 ADAS_ESPPrefill 1 "Request" 0 "No_request" ;
+VAL_ 168 ADAS_APS_WorkSts 1 "ON" 0 "OFF" ;
+VAL_ 168 ADAS_APS_EmergenceBrake 1 "Request" 0 "No_request" ;
+VAL_ 168 ADAS_APS_TargetAccelerationValid 1 "Invalid" 0 "Valid" ;
+VAL_ 168 ADAS_APS_HSAHDForbidden 1 "Request" 0 "No_request" ;
+VAL_ 168 ADAS_APS_LSCAction 1 "ON" 0 "OFF" ;
+VAL_ 1762 EMB_WSS_Dir_FR 2 "WSS Reverse" 1 "WSS Forward" 0 "WSS Unknown" ;
+VAL_ 1762 EMB_Sts_FR 3 "Degrade" 2 "Failure" 1 "Normal" 0 "NotInit" ;
+VAL_ 1762 EMB_BrkVld_FR 1 "InValid" 0 "Valid" ;
+VAL_ 1762 EMB_MtrSt_FR 0 "Idle" 1 "Forward" 2 "Hold" 3 "Reverse" 4 "Failure" 5 "Released" ;
+VAL_ 1761 EMB_WSS_Dir_FL 2 "WSS Reverse" 1 "WSS Forward" 0 "WSS Unknown" ;
+VAL_ 1761 EMB_MtrSt_FL 0 "Idle" 1 "Forward" 2 "Hold" 3 "Reverse" 4 "Failure" 5 "Released" ;
+VAL_ 1761 EMB_BrkVld_FL 1 "InValid" 0 "Valid" ;
+VAL_ 1761 EMB_Sts_FL 3 "Degrade" 2 "Failure" 1 "Normal" 0 "NotInit" ;
+VAL_ 1764 EMB_WSS_Dir_RR 2 "WSS Reverse" 1 "WSS Forward" 0 "WSS Unknown" ;
+VAL_ 1764 EMB_Sts_RR 3 "Degrade" 2 "Failure" 1 "Normal" 0 "NotInit" ;
+VAL_ 1764 EMB_ParkSts_RR 5 "Releasing" 4 "Applying" 3 "CompletelyReleased" 2 "Released" 1 "ParkApplied" 0 "Unknown" ;
+VAL_ 1764 EMB_BrkVld_RR 1 "InValid" 0 "Valid" ;
+VAL_ 1764 EMB_MtrSt_RR 0 "Idle" 1 "Forward" 2 "Hold" 3 "Reverse" 4 "Failure" 5 "Released" ;
+VAL_ 1763 EMB_WSS_Dir_RL 2 "WSS Reverse" 1 "WSS Forward" 0 "WSS Unknown" ;
+VAL_ 1763 EMB_Sts_RL 3 "Degrade" 2 "Failure" 1 "Normal" 0 "NotInit" ;
+VAL_ 1763 EMB_BrkVld_RL 1 "InValid" 0 "Valid" ;
+VAL_ 1763 EMB_MtrSt_RL 0 "Idle" 1 "Forward" 2 "Hold" 3 "Reverse" 4 "Failure" 5 "Released" ;
+VAL_ 1763 EMB_ParkSts_RL 5 "Releasing" 4 "Applying" 3 "CompletelyReleased" 2 "Released" 1 "ParkApplied" 0 "Unknown" ;
+VAL_ 1760 SCDM_BrkCmdVld_RR 1 "InValid" 0 "Valid" ;
+VAL_ 1760 SCDM_BrkCmdVld_RL 1 "InValid" 0 "Valid" ;
+VAL_ 1760 SCDM_BrkCmdVld_FR 1 "InValid" 0 "Valid" ;
+VAL_ 1760 SCDM_BrkCmdSrc_RR 1 "Distance Command" 0 "Force Command" ;
+VAL_ 1760 SCDM_BrkCmdSrc_RL 1 "Distance Command" 0 "Force Command" ;
+VAL_ 1760 SCDM_BrkCmdSrc_FR 1 "Distance Command" 0 "Force Command" ;
+VAL_ 1760 SCDM_BrkCmdSrc_FL 1 "Distance Command" 0 "Force Command" ;
+VAL_ 1760 SCDM_Sts 3 "Degrade" 2 "Normal" 1 "Init" 0 "Failure" ;
+VAL_ 1760 SCDM_BrkCmdVld_FL 1 "InValid" 0 "Valid" ;
+VAL_ 1760 SCDM_ParkRequestVld 1 "InValid" 0 "Valid" ;
+VAL_ 1760 SCDM_ParkRequest 2 "Release" 1 "ParkApply" 0 "NoRequest" ;
+VAL_ 1765 VMC_Sts 3 "Degrade" 2 "Normal" 1 "Init" 0 "Failure" ;
+VAL_ 1765 VMC_ParkRequestVld 1 "InValid" 0 "Valid" ;
+VAL_ 1765 VMC_ParkRequest 2 "Release" 1 "ParkApply" 0 "NoRequest" ;
+VAL_ 1765 VMC_BrkCmdVld_RR 1 "InValid" 0 "Valid" ;
+VAL_ 1765 VMC_BrkCmdVld_RL 1 "InValid" 0 "Valid" ;
+VAL_ 1765 VMC_BrkCmdVld_FR 1 "InValid" 0 "Valid" ;
+VAL_ 1765 VMC_BrkCmdVld_FL 1 "InValid" 0 "Valid" ;
+VAL_ 1765 MC_VDCActive_state 4 "Right_OverSteer" 3 "Right_UnderSteer" 2 "Left_OverSteer" 1 "Left_UnderSteer" 0 "normal" ;
+SIG_GROUP_ 397 EPS_18D_Group 1 : EPS_CheckSum EPS_RollingCounter EPS_LKAActive EPS_LKAAvailable EPS_SteeringModeSts EPS_Reserved EPS_SteeringTorque EPS_SteerWheelRotSpd EPS_SteerWheelAngle EPS_Reserved EPS_SteeringTorqueValidData EPS_SteeringAngleSpeedValidData EPS_SteeringAngleValidData EPS_FailureSts EPS_CalibrationSts EPS_Fault;
+SIG_GROUP_ 308 ESCi_134_Group 1 : ESCi_CheckSum ESCi_RollingCounter ESCi_Reserved ESCi_HHC_FailureLamp ESCi_AVH_FailureLamp ESCi_AVH_FunctionLamp ESCi_EBD_FailureLamp ESCi_ABS_FailureLamp ESCi_ESP_FailureLamp ESCi_Mcylinder_PressureVD ESCi_Mcylinder_Pressure ESCi_FRWheelDirection ESCi_FRWheelSpeedVD ESCi_FRWheelSpeedKPH ESCi_FLWheelDirection ESCi_FLWheelSpeedVD ESCi_FLWheelSpeedKPH;
+SIG_GROUP_ 309 ESCi_135_Group 1 : ESCi_CheckSum ESCi_RollingCounter ESCi_Reserved ESCi_RRWheelDirection ESCi_RRWheelSpeedVD ESCi_RRWheelSpeedKPH ESCi_RLWheelDirection ESCi_RLWheelSpeedVD ESCi_RLWheelSpeedKPH;
+SIG_GROUP_ 291 ESCi_123_Group 1 : ESCi_CheckSum ESCi_RollingCounter ESCi_Reserved0x123 ESCi_RRWheelSpeedRC ESCi_RLWheelSpeedRC ESCi_FRWheelSpeedRC ESCi_FLWheelSpeedRC;
+SIG_GROUP_ 304 ESCi_130_Group 1 : ESCi_Reserved ESCi_Reserved ESCi_Reserved ESCi_CheckSum ESCi_RollingCounter ESCi_HDCFunctionStatus ESCi_HDCAvailable ESCi_HDCStatus ESCi_VehicleSpeedVD ESCi_VehicleSpeed ESCi_QDCACC ESCi_CDD_Active_ACC ESCi_CDD_Available_ACC ESCi_CDD_Active_APS ESCi_CDD_Available_APS ESCi_HLA_ErrorStatus ESCi_HLAActive ESCi_AVHFunctionStatus ESCi_AVHAvailable ESCi_AVHStatus ESCi_AEBdecAvailable ESCi_AEB_active ESCi_CDPIntervention ESCi_CDPAvailable ESCi_LdmBLC ESCi_ABLActive ESCi_BrakeForce ESCi_ESCFunctionStatus ESCi_ESCFailed ESCi_ESCActive ESCi_TCSFailed ESCi_TCSActive ESCi_ABSFailed ESCi_ABSActive ESCi_EBDFailed ESCi_Vehiclestandstill;
+SIG_GROUP_ 177 ESCi_B1_Group 1 : ESCi_CheckSum ESCi_RollingCounter Reserved ESCi_EngTorqInc_Front ESCi_EngTorqDec_Front ESCi_EngTorqIncActive_Front ESCi_EngTorqDecActive_Front ESCi_EngTorqIncActive_Rear ESCi_EngTorqDecActive_Rear ESCi_EngTorqInc_Rear ESCi_EngTorqDec_Rear;
+SIG_GROUP_ 563 ESCi_233_Group 1 : ESCi_CheckSum ESCi_RollingCounter ESCi_Reserved ESCi_YawRateValid ESCi_YawRate ESCi_Reserved ESCi_LongitAcceValid ESCi_LateralAcceValid ESCi_LongitAcce ESCi_LateralAcce;
+SIG_GROUP_ 551 ESCi_227_Group 1 : ESCi_CheckSum ESCi_RollingCounter ESCi_Reserved ESCi_TextDisplay ESCi_FunctionLamp ESCi_FailureLamp ESCi_SwitchPosition ESCi_SwitchPositionValid ESCi_AchievedClampForce ESCi_DrumMode ESCi_BrakeOverHeat ESCi_APAACCRequest_Available ESCi_Status ESCi_FailStatus;
+SIG_GROUP_ 1762 EMB_FR_6E2_Group 1 : EMB_MtrSt_FR EMB_BrkAct_FR EMB_BrkGradLmtFw_FR EMB_BrkLmt_FR EMB_BrkVld_FR EMB_CRC_FR EMB_RC_FR EMB_Sts_FR EMB_WSS_Diag_FR EMB_WSS_Dir_FR EMB_WSS_PlsCtr_FR EMB_WSS_TmStp_FR EMB_BrkGradLmtBw_FR;
+SIG_GROUP_ 1761 EMB_FL_6E1_Group 1 : EMB_Sts_FL EMB_BrkAct_FL EMB_BrkLmt_FL EMB_BrkVld_FL EMB_MtrSt_FL EMB_BrkGradLmtFw_FL EMB_CRC_FL EMB_RC_FL EMB_WSS_Diag_FL EMB_WSS_Dir_FL EMB_WSS_PlsCtr_FL EMB_WSS_TmStp_FL EMB_BrkGradLmtBw_FL;
+SIG_GROUP_ 1764 EMB_RR_6E4_Group 1 : EMB_MtrSt_RR EMB_BrkAct_RR EMB_BrkGradLmtFw_RR EMB_BrkLmt_RR EMB_BrkVld_RR EMB_CRC_RR EMB_ParkSts_RR EMB_RC_RR EMB_Sts_RR EMB_WSS_Diag_RR EMB_WSS_Dir_RR EMB_WSS_PlsCtr_RR EMB_WSS_TmStp_RR EMB_BrkGradLmtBw_RR;
+SIG_GROUP_ 1763 EMB_RL_6E3_Group 1 : EMB_ParkSts_RL EMB_MtrSt_RL EMB_BrkAct_RL EMB_BrkGradLmtFw_RL EMB_BrkLmt_RL EMB_BrkVld_RL EMB_CRC_RL EMB_RC_RL EMB_Sts_RL EMB_WSS_Diag_RL EMB_WSS_Dir_RL EMB_WSS_PlsCtr_RL EMB_WSS_TmStp_RL EMB_BrkGradLmtBw_RL;
+

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PowerMgr mode group + mode switch interface (Developer) -->
+<AUTOSAR xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd" xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="7144F4F3-1626-48FB-9267-E6612C33CFA6">
+      <SHORT-NAME>ModeDclrGroups</SHORT-NAME>
+      <ELEMENTS>
+        <MODE-DECLARATION-GROUP UUID="A1B2C3D4-E5F6-4701-8901-POWERMODE0002">
+          <SHORT-NAME>PowerMgr_Mode</SHORT-NAME>
+          <CATEGORY>ALPHABETIC_ORDER</CATEGORY>
+          <INITIAL-MODE-REF DEST="MODE-DECLARATION">/ModeDclrGroups/PowerMgr_Mode/RUN</INITIAL-MODE-REF>
+          <MODE-DECLARATIONS>
+            <MODE-DECLARATION UUID="A1B2C3D4-E5F6-4701-8901-POWERMODE0003">
+              <SHORT-NAME>RUN</SHORT-NAME>
+            </MODE-DECLARATION>
+            <MODE-DECLARATION UUID="A1B2C3D4-E5F6-4701-8901-POWERMODE0004">
+              <SHORT-NAME>GO_SLEEP</SHORT-NAME>
+            </MODE-DECLARATION>
+          </MODE-DECLARATIONS>
+        </MODE-DECLARATION-GROUP>
+      </ELEMENTS>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="8C78A0B4-D95D-4CE9-B32B-3FF44F26DBD4">
+      <SHORT-NAME>PortInterfaces</SHORT-NAME>
+      <ELEMENTS>
+        <MODE-SWITCH-INTERFACE UUID="A1B2C3D4-E5F6-4701-8901-POWERMODE0011">
+          <SHORT-NAME>IF_PowerMgr_Mode</SHORT-NAME>
+          <IS-SERVICE>false</IS-SERVICE>
+          <MODE-GROUP UUID="A1B2C3D4-E5F6-4701-8901-POWERMODE0012">
+            <SHORT-NAME>Mode</SHORT-NAME>
+            <TYPE-TREF DEST="MODE-DECLARATION-GROUP">/ModeDclrGroups/PowerMgr_Mode</TYPE-TREF>
+          </MODE-GROUP>
+        </MODE-SWITCH-INTERFACE>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
