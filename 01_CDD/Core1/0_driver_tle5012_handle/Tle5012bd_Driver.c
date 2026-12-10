@@ -1,5 +1,5 @@
 /**********************************************************************************************************************
- *  Tle5012bd_Driver.c — TLE5012B 角度传感器驱动（QSPI2 直读 SFR）
+ *  Tle5012bd_Driver.c — TLE5012B 角度传感器驱动（QSPI2 MCAL Spi Sync）
  *  -------------------------------------------------------------------------------------------------------------------
  *  数据约定（与 IPB 项目一致）：
  *    - Original_Angle : 15bit 机械角原始值（0..32767，含 ANG_BASE 偏置）
@@ -48,9 +48,10 @@ void Tle5012bd_Driver_Init(void)
   Tle5012bd_AngleReadFailCount = 0U;
   Tle5012bd_AngleLastResult = E_NOT_OK;
 
-  /* Spi_Init must already have run (EcuM). Program QSPI2 ECON for SFR path. */
-  Tle5012bd_SpiHwInit();
-
+  /* Core1 Spi_Init already ran in EcuM. Smoke may fail (FailStep); still READY
+   * so FOC keeps calling MCAL Exchange for live UDE diagnosis. */
+  (void)Tle5012bd_SpiInit();
+  Tle5012bd_AngleLastResult = Tle5012bd_SpiLastResult;
   Tle5012bd_State = TLE5012BD_STATE_READY;
 }
 

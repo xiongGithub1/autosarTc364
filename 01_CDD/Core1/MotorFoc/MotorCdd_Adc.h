@@ -44,6 +44,19 @@ extern volatile uint32 MotorCdd_AdcTriggerTick;
 extern volatile uint32 MotorCdd_AdcTriggerTickApplied;
 extern volatile uint32 MotorCdd_AdcPwmCounterSyncCount;
 
+/* UDE: watch MotorCdd_AdcIsrObs — STM timing of MotorCdd_AdcGroup0Notification */
+typedef struct
+{
+  uint32 stmNsPerTick;
+  uint32 lastTicks;
+  uint32 lastUs;
+  uint32 minTicks;
+  uint32 maxTicks;
+  uint32 callCount;
+} MotorCdd_AdcIsrObsType;
+
+extern volatile MotorCdd_AdcIsrObsType MotorCdd_AdcIsrObs;
+
 void MotorCdd_AdcInit(void);
 void MotorCdd_AdcHwTriggerInit(void);
 void MotorCdd_AdcSetTriggerTick(uint32 triggerTick);

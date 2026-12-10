@@ -15,7 +15,7 @@
 **                                                                            **
 **  VERSION   : 17.0.0                                                        **
 **                                                                            **
-**  DATE, TIME: 2026-11-26, 15:44:22  !!!IGNORE-LINE!!!                   **
+**  DATE, TIME: 2024-12-09, 16:14:40  !!!IGNORE-LINE!!!                   **
 **                                                                            **
 **  GENERATOR : Build b191017-0938      !!!IGNORE-LINE!!!                   **
 **                                                                            **
@@ -412,17 +412,17 @@ static const Spi_JobConfigType Spi_kJobConfig_Core1[] =
   /* Job:SpiJob_5012BD */
   {
     SpiConf_SpiJob_SpiJob_5012BD,
-    Spi_BaudRateAndClockParam(  /* Baudrate = 4000000.0Hz */
-    (0x04U), (0x00U),          /* TQ , LoopBack */
-    (0x01U), (0x00U),          /*  Q , A        */
+    Spi_BaudRateAndClockParam(  /* Baudrate = 8000000.0Hz */
+    (0x00U), (0x00U),          /* TQ , LoopBack */
+    (0x04U), (0x00U),          /*  Q , A        */
     (0x00U), (0x01U),          /*  B , C        */
     (0x01U), (0x00U),          /*  CPH , CPOL   */
     (0x00U)                    /*  PAREN        */
     ),
     Spi_IdleLeadTrailParam(
-    (2U), (2U), /* IPRE,IDLE:   IdleA/B delay = 6.0E-7s */
-    (2U), (2U), /* LPRE,LEAD:   Lead delay    = 6.0E-7s */
-    (2U), (2U),/* TPRE, TRAIL: Trail delay   = 6.0E-7s */
+    (3U), (0U), /* IPRE,IDLE:   IdleA/B delay = 8.0E-7s */
+    (2U), (0U), /* LPRE,LEAD:   Lead delay    = 2.0E-7s */
+    (2U), (0U),/* TPRE, TRAIL: Trail delay   = 2.0E-7s */
     (1U)
     ),
     SpiJob_5012BD_ChannelLinkPtr_Physical, /* Channel linked list Physical*/

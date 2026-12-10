@@ -1,128 +1,191 @@
 /**********************************************************************************************************************
- * TLE5012BD QSPI2 direct SFR transfer (bypasses Spi_SetupEB / Spi_SyncTransmit)
+ * TLE5012BD QSPI2 MCAL transfer (Spi_SetupEB + Spi_SyncTransmit)
+ * Same pattern as Tle9180_AutosarPort (Sync Level0, Core1).
  **********************************************************************************************************************/
 #include "Tle5012bd_Spi.h"
-#include "IfxQspi_reg.h"
-#include "IfxQspi_bf.h"
-#include "IfxQspi_regdef.h"
+#include "Spi.h"
+#include "Spi_Cfg.h"
+#include "McalLib.h"
 
-uint32 Tle5012bd_SpiLastTxWord = 0U;
-uint32 Tle5012bd_SpiLastRxWord = 0U;
-Std_ReturnType Tle5012bd_SpiLastResult = E_NOT_OK;
-
-/*
- * QSPI2 / SLSO2 / 32-bit MSB frame. ECON=0x00001544 (last364 proven SFR).
- */
-#define TLE5012BD_QSPI2_ECON_VAL              (0x00001544UL)
-#define TLE5012BD_QSPI2_ECON_INDEX            (2U)
-#define TLE5012BD_QSPI2_SSOC_VAL              (0x00040000UL)
-#define TLE5012BD_QSPI2_GLOBALCON_VAL         (0x21203C00UL)
-#define TLE5012BD_QSPI2_GLOBALCON1_VAL        (0x17000000UL)
-#define TLE5012BD_SPI_TXF_RXFIFO_MASK         (0x00380200UL)
-#define TLE5012BD_SPI_TXF_RXFIFO_1_SET        (0x00080200UL)
-#define TLE5012BD_SPI_HW_ERROR_MASK           (0x0000007FUL)
-#define TLE5012BD_SPI_FLAGSCLEAR_VAL          (0x00000FFFUL)
-#define TLE5012BD_SPI_POLL_TIMEOUT            (20000UL)
-
-static uint32 Tle5012bd_SpiBaconLast = 0UL;
-static uint8 Tle5012bd_SpiHwReady = 0U;
-
-static uint32 Tle5012bd_SpiBuildBaconLast(void)
+volatile Tle5012bd_SpiObsType Tle5012bd_SpiObs =
 {
-  Ifx_QSPI_BACON bacon;
+  0U, 0U, E_NOT_OK, E_NOT_OK, E_NOT_OK,
+  0U, 0U, 0U,
+  0U, 0U, 0U, 0xFFFFFFFFUL, 0U, 0U
+};
 
-  bacon.U = 0UL;
-  bacon.B.LAST = 1U;
-  bacon.B.IPRE = 1U;
-  bacon.B.IDLE = 5U;
-  bacon.B.LPRE = 1U;
-  bacon.B.LEAD = 5U;
-  bacon.B.TPRE = 1U;
-  bacon.B.TRAIL = 5U;
-  bacon.B.PARTYP = 0U;
-  bacon.B.UINT = 1U;
-  bacon.B.MSB = 1U;
-  bacon.B.BYTE = 0U;
-  bacon.B.DL = 31U;
-  bacon.B.CS = 2U;
-  return bacon.U;
+static uint32 Tle5012bd_SpiTxBuf;
+static uint32 Tle5012bd_SpiRxBuf;
+static uint8 Tle5012bd_SpiReady = 0U;
+
+#define TLE5012BD_CMD_READ_AVAL (0x8020FFFFUL)
+
+static uint32 Tle5012bd_SpiStmNsPerTick(void)
+{
+  uint32 resolution = Mcal_DelayTickResolution();
+
+  if (resolution == 0U)
+  {
+    resolution = Mcal_DelayResetTickCalibration();
+  }
+  if (resolution == 0U)
+  {
+    resolution = 10U; /* STM ~100 MHz fallback */
+  }
+  return resolution;
 }
 
-void Tle5012bd_SpiHwInit(void)
+static uint32 Tle5012bd_SpiTicksToUs(uint32 ticks, uint32 nsPerTick)
 {
-  Tle5012bd_SpiBaconLast = Tle5012bd_SpiBuildBaconLast();
+  if (nsPerTick == 0U)
+  {
+    return 0U;
+  }
+  return (ticks / 1000U) * nsPerTick + ((ticks % 1000U) * nsPerTick) / 1000U;
+}
 
-  MODULE_QSPI2.GLOBALCON.U = TLE5012BD_QSPI2_GLOBALCON_VAL;
-  MODULE_QSPI2.GLOBALCON1.U = TLE5012BD_QSPI2_GLOBALCON1_VAL;
-  MODULE_QSPI2.ECON[TLE5012BD_QSPI2_ECON_INDEX].U = TLE5012BD_QSPI2_ECON_VAL;
-  MODULE_QSPI2.SSOC.U = TLE5012BD_QSPI2_SSOC_VAL;
-  MODULE_QSPI2.FLAGSCLEAR.U = TLE5012BD_SPI_FLAGSCLEAR_VAL;
+static void Tle5012bd_SpiUpdateStmTiming(uint32 t0, uint32 t1)
+{
+  uint32 ticks = t1 - t0;
+  uint32 nsPerTick = Tle5012bd_SpiObs.stmNsPerTick;
 
-  Tle5012bd_SpiHwReady = 1U;
+  if (nsPerTick == 0U)
+  {
+    nsPerTick = Tle5012bd_SpiStmNsPerTick();
+    Tle5012bd_SpiObs.stmNsPerTick = nsPerTick;
+  }
+
+  Tle5012bd_SpiObs.lastTicks = ticks;
+  Tle5012bd_SpiObs.lastUs = Tle5012bd_SpiTicksToUs(ticks, nsPerTick);
+  if (ticks < Tle5012bd_SpiObs.minTicks)
+  {
+    Tle5012bd_SpiObs.minTicks = ticks;
+  }
+  if (ticks > Tle5012bd_SpiObs.maxTicks)
+  {
+    Tle5012bd_SpiObs.maxTicks = ticks;
+  }
+  if (Tle5012bd_SpiObs.callCount < 0xFFFFFFFFUL)
+  {
+    Tle5012bd_SpiObs.callCount++;
+  }
 }
 
 Std_ReturnType Tle5012bd_SpiExchangeU32(uint32 txWord, uint32 *rxWord)
 {
-  uint32 timeout;
-  uint32 status;
-  Ifx_QSPI *qspi = &MODULE_QSPI2;
+  Spi_StatusType spiSt;
+  uint32 t0;
+  uint32 t1;
 
-  Tle5012bd_SpiLastTxWord = txWord;
-  Tle5012bd_SpiLastRxWord = 0U;
-  Tle5012bd_SpiLastResult = E_NOT_OK;
+  t0 = Mcal_DelayGetTick(); /* STM0_TIM0 start */
 
-  if ((rxWord == NULL_PTR) || (Tle5012bd_SpiHwReady == 0U))
+  if (rxWord == NULL_PTR)
+  {
+    Tle5012bd_SpiObs.failStep = 2U;
+    Tle5012bd_SpiObs.lastResult = E_NOT_OK;
+    t1 = Mcal_DelayGetTick();
+    Tle5012bd_SpiUpdateStmTiming(t0, t1);
+    return E_NOT_OK;
+  }
+
+  if (Tle5012bd_SpiReady == 0U)
+  {
+    Tle5012bd_SpiObs.failStep = 1U;
+    Tle5012bd_SpiObs.lastResult = E_NOT_OK;
+    t1 = Mcal_DelayGetTick();
+    Tle5012bd_SpiUpdateStmTiming(t0, t1);
+    return E_NOT_OK;
+  }
+
+  spiSt = Spi_GetStatus();
+  Tle5012bd_SpiObs.statusSnap = (uint8)spiSt;
+  if (spiSt == SPI_UNINIT)
+  {
+    Tle5012bd_SpiObs.failStep = 1U;
+    Tle5012bd_SpiObs.lastResult = E_NOT_OK;
+    t1 = Mcal_DelayGetTick();
+    Tle5012bd_SpiUpdateStmTiming(t0, t1);
+    return E_NOT_OK;
+  }
+
+  Tle5012bd_SpiObs.lastTxWord = txWord;
+  Tle5012bd_SpiObs.lastRxWord = 0U;
+  Tle5012bd_SpiObs.lastResult = E_NOT_OK;
+  Tle5012bd_SpiTxBuf = txWord;
+  Tle5012bd_SpiRxBuf = 0U;
+
+  Tle5012bd_SpiObs.lastSetupResult = Spi_SetupEB(
+      SpiConf_SpiChannel_SpiChannel_5012BD1,
+      (const Spi_DataBufferType *)&Tle5012bd_SpiTxBuf,
+      (Spi_DataBufferType *)&Tle5012bd_SpiRxBuf,
+      1U);
+  if (Tle5012bd_SpiObs.lastSetupResult != E_OK)
+  {
+    Tle5012bd_SpiObs.failStep = 2U;
+    t1 = Mcal_DelayGetTick();
+    Tle5012bd_SpiUpdateStmTiming(t0, t1);
+    return E_NOT_OK;
+  }
+
+  Tle5012bd_SpiObs.lastTransmitResult = Spi_SyncTransmit(SpiConf_SpiSequence_SpiSequence_5012BD);
+  if (Tle5012bd_SpiObs.lastTransmitResult != E_OK)
+  {
+    Tle5012bd_SpiObs.failStep = 3U;
+    t1 = Mcal_DelayGetTick();
+    Tle5012bd_SpiUpdateStmTiming(t0, t1);
+    return E_NOT_OK;
+  }
+
+  *rxWord = Tle5012bd_SpiRxBuf;
+  Tle5012bd_SpiObs.lastRxWord = Tle5012bd_SpiRxBuf;
+  Tle5012bd_SpiObs.lastResult = E_OK;
+  Tle5012bd_SpiObs.failStep = 0U;
+
+  t1 = Mcal_DelayGetTick(); /* STM0_TIM0 end */
+  Tle5012bd_SpiUpdateStmTiming(t0, t1);
+  return E_OK;
+}
+
+Std_ReturnType Tle5012bd_SpiInit(void)
+{
+  uint32 rxWord = 0U;
+
+  Tle5012bd_SpiObs.smokeOk = 0U;
+  Tle5012bd_SpiReady = 0U;
+  Tle5012bd_SpiObs.failStep = 0U;
+  Tle5012bd_SpiObs.lastResult = E_NOT_OK;
+  Tle5012bd_SpiObs.lastSetupResult = E_NOT_OK;
+  Tle5012bd_SpiObs.lastTransmitResult = E_NOT_OK;
+  Tle5012bd_SpiObs.lastTxWord = 0U;
+  Tle5012bd_SpiObs.lastRxWord = 0U;
+  Tle5012bd_SpiObs.stmNsPerTick = Tle5012bd_SpiStmNsPerTick();
+  Tle5012bd_SpiObs.lastTicks = 0U;
+  Tle5012bd_SpiObs.lastUs = 0U;
+  Tle5012bd_SpiObs.minTicks = 0xFFFFFFFFUL;
+  Tle5012bd_SpiObs.maxTicks = 0U;
+  Tle5012bd_SpiObs.callCount = 0U;
+
+  Tle5012bd_SpiObs.statusSnap = (uint8)Spi_GetStatus();
+  if (Tle5012bd_SpiObs.statusSnap == (uint8)SPI_UNINIT)
+  {
+    Tle5012bd_SpiObs.failStep = 1U;
+    return E_NOT_OK;
+  }
+
+  Tle5012bd_SpiReady = 1U;
+
+  if (Tle5012bd_SpiExchangeU32(TLE5012BD_CMD_READ_AVAL, &rxWord) != E_OK)
   {
     return E_NOT_OK;
   }
 
-  timeout = 8UL;
-  while ((qspi->STATUS.B.RXFIFOLEVEL != 0U) && (timeout > 0UL))
+  if ((rxWord == 0UL) || (rxWord == 0xFFFFFFFFUL))
   {
-    (void)qspi->RXEXIT.U;
-    timeout--;
-  }
-
-  qspi->FLAGSCLEAR.U = TLE5012BD_SPI_FLAGSCLEAR_VAL;
-  qspi->BACONENTRY.U = Tle5012bd_SpiBaconLast;
-  qspi->DATAENTRY[0].U = txWord;
-
-  timeout = TLE5012BD_SPI_POLL_TIMEOUT;
-  do
-  {
-    status = qspi->STATUS.U;
-    if ((status & TLE5012BD_SPI_HW_ERROR_MASK) != 0UL)
-    {
-      qspi->FLAGSCLEAR.U = TLE5012BD_SPI_FLAGSCLEAR_VAL;
-      return E_NOT_OK;
-    }
-    if ((status & TLE5012BD_SPI_TXF_RXFIFO_MASK) == TLE5012BD_SPI_TXF_RXFIFO_1_SET)
-    {
-      break;
-    }
-    timeout--;
-  } while (timeout > 0UL);
-
-  if (timeout == 0UL)
-  {
-    qspi->FLAGSCLEAR.U = TLE5012BD_SPI_FLAGSCLEAR_VAL;
+    Tle5012bd_SpiObs.failStep = 4U;
+    Tle5012bd_SpiObs.lastResult = E_NOT_OK;
     return E_NOT_OK;
   }
 
-  *rxWord = qspi->RXEXIT.U;
-  Tle5012bd_SpiLastRxWord = *rxWord;
-
-  timeout = TLE5012BD_SPI_POLL_TIMEOUT;
-  while ((qspi->STATUS.B.PHASE != 0U) && (timeout > 0UL))
-  {
-    if ((qspi->STATUS.U & TLE5012BD_SPI_HW_ERROR_MASK) != 0UL)
-    {
-      qspi->FLAGSCLEAR.U = TLE5012BD_SPI_FLAGSCLEAR_VAL;
-      return E_NOT_OK;
-    }
-    timeout--;
-  }
-
-  Tle5012bd_SpiLastResult = E_OK;
+  Tle5012bd_SpiObs.smokeOk = 1U;
   return E_OK;
 }

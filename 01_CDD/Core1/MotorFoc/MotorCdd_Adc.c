@@ -21,6 +21,7 @@
 #include "IfxGtm_reg.h"
 #include "IfxEvadc_reg.h"
 #include "IfxSrc_reg.h"
+#include "McalLib.h"
 #include "string.h"
 #include "Dio.h"
 #include "Os.h"
@@ -90,11 +91,64 @@ volatile uint8 MotorCdd_AdcReconstructPhase = 2U;
 volatile uint32 MotorCdd_AdcTriggerTick = MOTORCDD_ADC_TRIGGER_DEFAULT_TICKS;
 volatile uint32 MotorCdd_AdcTriggerTickApplied = 0U;
 volatile uint32 MotorCdd_AdcPwmCounterSyncCount = 0U;
+volatile MotorCdd_AdcIsrObsType MotorCdd_AdcIsrObs =
+{
+  0U, 0U, 0U, 0xFFFFFFFFUL, 0U, 0U
+};
 static sint32 MotorCdd_AdcOffsetSumVo1 = 0;
 static sint32 MotorCdd_AdcOffsetSumVo2 = 0;
 static sint32 MotorCdd_AdcOffsetSumVo3 = 0;
 
+static uint32 MotorCdd_AdcStmNsPerTick(void)
+{
+  uint32 resolution = Mcal_DelayTickResolution();
 
+  if (resolution == 0U)
+  {
+    resolution = Mcal_DelayResetTickCalibration();
+  }
+  if (resolution == 0U)
+  {
+    resolution = 10U; /* STM ~100 MHz */
+  }
+  return resolution;
+}
+
+static uint32 MotorCdd_AdcTicksToUs(uint32 ticks, uint32 nsPerTick)
+{
+  if (nsPerTick == 0U)
+  {
+    return 0U;
+  }
+  return (ticks / 1000U) * nsPerTick + ((ticks % 1000U) * nsPerTick) / 1000U;
+}
+
+static void MotorCdd_AdcUpdateIsrTiming(uint32 t0, uint32 t1)
+{
+  uint32 ticks = t1 - t0;
+  uint32 nsPerTick = MotorCdd_AdcIsrObs.stmNsPerTick;
+
+  if (nsPerTick == 0U)
+  {
+    nsPerTick = MotorCdd_AdcStmNsPerTick();
+    MotorCdd_AdcIsrObs.stmNsPerTick = nsPerTick;
+  }
+
+  MotorCdd_AdcIsrObs.lastTicks = ticks;
+  MotorCdd_AdcIsrObs.lastUs = MotorCdd_AdcTicksToUs(ticks, nsPerTick);
+  if (ticks < MotorCdd_AdcIsrObs.minTicks)
+  {
+    MotorCdd_AdcIsrObs.minTicks = ticks;
+  }
+  if (ticks > MotorCdd_AdcIsrObs.maxTicks)
+  {
+    MotorCdd_AdcIsrObs.maxTicks = ticks;
+  }
+  if (MotorCdd_AdcIsrObs.callCount < 0xFFFFFFFFUL)
+  {
+    MotorCdd_AdcIsrObs.callCount++;
+  }
+}
 
 void Adc_9183SenseVo1andVro_Notification(void)
 {
@@ -361,6 +415,10 @@ void MotorCdd_AdcRunFastLoop(void)
    采样与 FOC 在同一中断内完成，保证电流与 PWM 同拍。 */
 void MotorCdd_AdcGroup0Notification(void)
 {
+  uint32 t0;
+  uint32 t1;
+
+  t0 = Mcal_DelayGetTick(); /* STM0_TIM0 */
 
 //  Dio_WriteChannel(DioConf_DioChannel_DioChannel_test2, STD_LOW);
 //  Dio_FlipChannel(DioConf_DioChannel_DioChannel_test2);
@@ -374,7 +432,8 @@ void MotorCdd_AdcGroup0Notification(void)
 //                 Rte_Ev_Run_MotorCdd_AdcSampleReady_Rp_AdcSampleReady_AdcSampleReady);
 //  Dio_WriteChannel(DioConf_DioChannel_DioChannel_test2, STD_LOW);
 
-
+  t1 = Mcal_DelayGetTick();
+  MotorCdd_AdcUpdateIsrTiming(t0, t1);
 }
 
 
